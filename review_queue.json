@@ -2,9 +2,9 @@
   "schema_version": 1,
   "candidates": [
     {
-      "title": "LEGO Star Wars 75432 V-19 Torrent Starfighter Set - Free C&C",
-      "url": "https://www.hotukdeals.com/deals/lego-star-wars-75432-v-19-torrent-starfighter-set-5052745",
-      "policy_key": "84e3434c8884ff73fb957a83",
+      "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
+      "url": "https://www.hotukdeals.com/deals/lego-retro-sets-5052759",
+      "policy_key": "c129be09264e055863165759",
       "category": "lego",
       "source": "hotukdeals",
       "price_basis": "rss_merchant_price",
@@ -12,22 +12,22 @@
       "primary_offer_status": null,
       "secondary_offer_note": null,
       "offer_ambiguity": null,
-      "merchant": "Currys",
-      "item_price": 36.76,
+      "merchant": "Amazon",
+      "item_price": 11.99,
       "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/150x150/qt/55/5052745_1.jpg"
+        "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/150x150/qt/55/5052759_1.jpg"
       ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
+      "thumb": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
       "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-star-wars-75432-v-19-torrent-starfighter-set-5052745",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-retro-sets-5052759",
       "landed_cost": null,
-      "breakeven_sell": 50.94,
-      "sell_for_minimum_profit": 68.55,
+      "breakeven_sell": 21.27,
+      "sell_for_minimum_profit": 30.85,
       "outbound_transport_status": "configured rate; verify acceptance",
       "cost_basis": "item-only lower bound; delivery unknown",
       "blockers": [
@@ -35,39 +35,42 @@
         "Inbound delivery unknown"
       ],
       "priority": 20,
-      "first_seen": "2026-11-30T16:34:12+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Star+Wars+75432+V-19+Torrent+Starfighter+Set&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "small_sample",
+      "first_seen": "2026-11-30T17:10:00+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Creator+3in1+Retro+Gaming+Console+31380&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "wide_spread",
       "ask_context": {
         "kind": "active_ask",
-        "query": "LEGO 75432",
+        "query": "LEGO 31380",
         "category": "lego",
         "name_terms": [
-          "19",
-          "starfighter",
-          "torrent"
+          "3in1",
+          "console",
+          "creator",
+          "gaming",
+          "retro"
         ],
         "identity": {
           "condition": "new"
         },
-        "observed_at": "2026-11-30T16:34:14+00:00",
+        "observed_at": "2026-11-30T17:10:02+00:00",
         "date": "2026-11-30",
-        "sample_count": 1,
-        "listed_total_low": 20.43,
-        "listed_total_p25": 20.43,
-        "listed_total_median": 20.43,
-        "listed_total_p75": 20.43,
-        "listed_total_high": 20.43,
-        "status": "small_sample",
+        "sample_count": 42,
+        "listed_total_low": 14.13,
+        "listed_total_p25": 16.78,
+        "listed_total_median": 19.87,
+        "listed_total_p75": 22.99,
+        "listed_total_high": 42.64,
+        "status": "wide_spread",
         "warnings": [
           "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
+          "Wide spread: variants/outliers may remain; no values silently discarded."
         ],
         "offers": [
           {
-            "item_id": "v1|376599192262|0",
-            "seller": "pyramidbricksinc",
-            "image": "https://i.ebayimg.com/images/g/bU0AAeSwI29o4nIN/s-l225.jpg",
+            "item_id": "v1|128223582816|0",
+            "seller": "laureashwort_9",
+            "image": "https://i.ebayimg.com/images/g/UP0AAeSwoiNrDClc/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -80,103 +83,17 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/376599192262",
-            "title": "LEGO Star Wars - Clone Pilot   sw1425 - From V-19 Torrent 75432 - Brand New",
+            "url": "https://www.ebay.co.uk/itm/128223582816",
+            "title": "LEGO Creator 3 in 1 Retro Gaming Console Building Toy (31380)",
             "declared_condition": "new",
-            "item_price": 20.43,
-            "shipping": 0.0,
-            "listed_total": 20.43
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 49
-        },
-        "query_aliases": [
-          "LEGO Star Wars 75432 V-19 Torrent Starfighter Set - Free C&C"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "lego",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "LEGO 75432",
-        "observed_at": "2026-11-30T16:34:14+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 1,
-        "seller_count": 1,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 1,
-        "confidence": "low",
-        "wide_spread": false,
-        "competition_low": 20.43,
-        "competition_high": 20.43,
-        "estimated_resale": 19.81,
-        "estimated_range": [
-          18.38,
-          20.43
-        ],
-        "suggested_listing": 20.42,
-        "quick_sale_model": 18.38,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": true,
-        "discount_note": "Same promotion or equally cheap competition exists; no exclusive edge implied",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 36.76,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": -25.98,
-        "max_landed_buy": 2.77,
-        "max_item_buy": null,
-        "delivery_headroom": -33.99,
-        "fees": 3.15,
-        "outbound_postage": 4.79,
-        "packaging": 0.5,
-        "returns_allowance": 0.59,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 17.82,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 0.77,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
+            "item_price": 11.87,
+            "shipping": 2.26,
+            "listed_total": 14.13
+          },
           {
-            "item_id": "v1|376599192262|0",
-            "seller": "pyramidbricksinc",
-            "image": "https://i.ebayimg.com/images/g/bU0AAeSwI29o4nIN/s-l225.jpg",
+            "item_id": "v1|227519493130|0",
+            "seller": "yonli_79",
+            "image": "https://i.ebayimg.com/images/g/lVMAAeSwmxBq~rOh/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -189,92 +106,17 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/376599192262",
-            "title": "LEGO Star Wars - Clone Pilot   sw1425 - From V-19 Torrent 75432 - Brand New",
+            "url": "https://www.ebay.co.uk/itm/227519493130",
+            "title": "LEGO 31380 Creator 3in1 Retro Gaming Console 31380,New and Sealed",
             "declared_condition": "new",
-            "item_price": 20.43,
-            "shipping": 0.0,
-            "listed_total": 20.43,
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "fewer_than_three_exact_independent_comparators"
-      }
-    },
-    {
-      "title": "LEGO City Police Prisoner Transport Van Toy 60479 - With Code",
-      "url": "https://www.hotukdeals.com/deals/lego-city-police-prisoner-transport-van-toy-60479-ps1079-5047304",
-      "policy_key": "373ca443d02d89ebd50204ad",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Very",
-      "item_price": 10.79,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/rfVbX/5047304_1/re/300x300/qt/55/5047304_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/rfVbX/5047304_1/re/300x300/qt/55/5047304_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/rfVbX/5047304_1/re/150x150/qt/55/5047304_1.jpg",
-        "https://i.ebayimg.com/images/g/tZIAAeSwvnpqdeBm/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/kogAAeSwIuxq~cuq/s-l225.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/rfVbX/5047304_1/re/300x300/qt/55/5047304_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-city-police-prisoner-transport-van-toy-60479-ps1079-5047304",
-      "landed_cost": null,
-      "breakeven_sell": 19.83,
-      "sell_for_minimum_profit": 29.41,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-25T23:39:20+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+City+Police+Prisoner+Transport+Van+Toy+60479&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "indicative_only",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "LEGO 60479",
-        "category": "lego",
-        "name_terms": [
-          "city",
-          "police",
-          "prisoner",
-          "transport",
-          "van"
-        ],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T11:00:44+00:00",
-        "date": "2026-11-30",
-        "sample_count": 4,
-        "listed_total_low": 11.99,
-        "listed_total_p25": 12.0,
-        "listed_total_median": 12.5,
-        "listed_total_p75": 13.11,
-        "listed_total_high": 13.42,
-        "status": "indicative_only",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [
+            "item_price": 11.5,
+            "shipping": 2.94,
+            "listed_total": 14.44
+          },
           {
-            "item_id": "v1|377401453960|0",
+            "item_id": "v1|377387485288|0",
             "seller": "edgeb_14",
-            "image": "https://i.ebayimg.com/images/g/tZIAAeSwvnpqdeBm/s-l225.jpg",
+            "image": "https://i.ebayimg.com/images/g/wO4AAeSwbG9qboDS/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -286,17 +128,39 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377401453960",
-            "title": "LEGO City:Police Prisoner Transport Van (60479)6+ New&sealed 198pcs",
+            "url": "https://www.ebay.co.uk/itm/377387485288",
+            "title": "Lego Creator : Retro Gaming Console 268pcs (31380)8+ New&sealed",
             "declared_condition": "new",
-            "item_price": 11.99,
+            "item_price": 14.5,
             "shipping": 0.0,
-            "listed_total": 11.99
+            "listed_total": 14.5
           },
           {
-            "item_id": "v1|128203113274|0",
-            "seller": "ckkeyclearance",
-            "image": "https://i.ebayimg.com/images/g/kogAAeSwIuxq~cuq/s-l225.jpg",
+            "item_id": "v1|377648494807|0",
+            "seller": "toyfindsuk",
+            "image": "https://i.ebayimg.com/images/g/Z5sAAeSwmPlq-YIt/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377648494807",
+            "title": "LEGO Creator 3 in 1 31380 Retro Game Console Set New Sealed",
+            "declared_condition": "new",
+            "item_price": 14.99,
+            "shipping": 0.0,
+            "listed_total": 14.99
+          },
+          {
+            "item_id": "v1|820315071745|0",
+            "seller": "orvil7642",
+            "image": "https://i.ebayimg.com/images/g/WOQAAeSwfgdq6zCC/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -309,17 +173,39 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/128203113274",
-            "title": "LEGO City Police Prisoner Transport Van 60479",
+            "url": "https://www.ebay.co.uk/itm/820315071745",
+            "title": "LEGO Creator Retro Gaming Console 31380 3 in 1 Complete Set 268 pcs 8+",
+            "declared_condition": "new",
+            "item_price": 12.94,
+            "shipping": 2.26,
+            "listed_total": 15.2
+          },
+          {
+            "item_id": "v1|237171871464|0",
+            "seller": "teamsmash87",
+            "image": "https://i.ebayimg.com/images/g/EnUAAeSwzARq8NLs/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/237171871464",
+            "title": "LEGO Creator 3-in-1 31380 Retro Gaming Console Set, 268 Pieces, Age 8+",
             "declared_condition": "new",
             "item_price": 12.0,
-            "shipping": 0.0,
-            "listed_total": 12.0
+            "shipping": 3.71,
+            "listed_total": 15.71
           },
           {
-            "item_id": "v1|940020573382|0",
-            "seller": "supercrazykids",
-            "image": "https://i.ebayimg.com/images/g/qbsAAeSwi0hq03y-/s-l225.jpg",
+            "item_id": "v1|227572439811|0",
+            "seller": "i-got-to-have-that",
+            "image": "https://i.ebayimg.com/images/g/D60AAeSwKhBq-kBF/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -331,17 +217,40 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/940020573382",
-            "title": "Lego City Police Prisoner Transport Van 60479 Xmas Gift Ideas",
+            "url": "https://www.ebay.co.uk/itm/227572439811",
+            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
             "declared_condition": "new",
-            "item_price": 13.0,
+            "item_price": 15.99,
             "shipping": 0.0,
-            "listed_total": 13.0
+            "listed_total": 15.99
           },
           {
-            "item_id": "v1|407388223110|0",
-            "seller": "loustoyshack",
-            "image": "https://i.ebayimg.com/images/g/tycAAeSwhk9rBuXZ/s-l225.jpg",
+            "item_id": "v1|307309825686|0",
+            "seller": "fortivance",
+            "image": "https://i.ebayimg.com/images/g/wi0AAeSwukRrDMR9/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/307309825686",
+            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
+            "declared_condition": "new",
+            "item_price": 15.99,
+            "shipping": 0.0,
+            "listed_total": 15.99
+          },
+          {
+            "item_id": "v1|287696507179|0",
+            "seller": "darren0800",
+            "image": "https://i.ebayimg.com/images/g/GQ4AAeSwD0Rq5xs~/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -353,19 +262,759 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/407388223110",
-            "title": "LEGO City Police Prisoner Transport Van 60479",
+            "url": "https://www.ebay.co.uk/itm/287696507179",
+            "title": "Lego Creator 31380 Retro Gaming Console 268pcs 3in1 New & Factory Sealed",
             "declared_condition": "new",
-            "item_price": 10.8,
+            "item_price": 13.47,
             "shipping": 2.62,
-            "listed_total": 13.42
+            "listed_total": 16.09
+          },
+          {
+            "item_id": "v1|128089736909|0",
+            "seller": "aileenmcmillanxoxo",
+            "image": "https://i.ebayimg.com/images/g/-mUAAeSwN1lqsCA6/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/128089736909",
+            "title": "LEGO  31380 Retro Gaming Console",
+            "declared_condition": "new",
+            "item_price": 16.14,
+            "shipping": 0.0,
+            "listed_total": 16.14
+          },
+          {
+            "item_id": "v1|840134628021|0",
+            "seller": "jameric-58",
+            "image": "https://i.ebayimg.com/images/g/8k4AAeSwEPdq-wWs/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/840134628021",
+            "title": "LEGO Creator 31380 3-in-1 Retro Gaming Console Set",
+            "declared_condition": "new",
+            "item_price": 14.0,
+            "shipping": 2.62,
+            "listed_total": 16.62
+          },
+          {
+            "item_id": "v1|168809487521|0",
+            "seller": "coos_clothes_and_curios",
+            "image": "https://i.ebayimg.com/images/g/65UAAeSwHuRq2ePi/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168809487521",
+            "title": "LEGO Creator 3-in-1 Retro Gaming Console Set 31380 268 pcs Age 8+",
+            "declared_condition": "new",
+            "item_price": 15.0,
+            "shipping": 2.26,
+            "listed_total": 17.26
+          },
+          {
+            "item_id": "v1|920115339672|0",
+            "seller": "harley_4546",
+            "image": "https://i.ebayimg.com/images/g/QNsAAeSwzytq7yPW/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/920115339672",
+            "title": "LEGO Creator 31380 Retro Gaming Console 3 in 1 268 pcs Age 8+",
+            "declared_condition": "new",
+            "item_price": 15.08,
+            "shipping": 2.26,
+            "listed_total": 17.34
+          },
+          {
+            "item_id": "v1|377358618396|0",
+            "seller": "si_517",
+            "image": "https://i.ebayimg.com/images/g/28oAAeSwqrFqX0ra/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377358618396",
+            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
+            "declared_condition": "new",
+            "item_price": 15.08,
+            "shipping": 2.26,
+            "listed_total": 17.34
+          },
+          {
+            "item_id": "v1|920199586138|0",
+            "seller": "kh-4617",
+            "image": "https://i.ebayimg.com/images/g/qgQAAeSw1FJrDMJd/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/920199586138",
+            "title": "LEGO Creator 31380 Retro Gaming Console 708pc 3 in 1 Set Age 8+",
+            "declared_condition": "new",
+            "item_price": 15.08,
+            "shipping": 2.26,
+            "listed_total": 17.34
+          },
+          {
+            "item_id": "v1|147671681443|0",
+            "seller": "cla_993328",
+            "image": "https://i.ebayimg.com/images/g/rZAAAeSw5nhq8Dw8/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147671681443",
+            "title": "LEGO Creator 3 in 1 Retro Gaming Console Toy 31380 -Brand New",
+            "declared_condition": "new",
+            "item_price": 16.15,
+            "shipping": 2.26,
+            "listed_total": 18.41
+          },
+          {
+            "item_id": "v1|147515125575|0",
+            "seller": "istarr01",
+            "image": "https://i.ebayimg.com/images/g/A3sAAeSw2bhqhaa8/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147515125575",
+            "title": "31380 LEGO Creator 3 In 1 Retro Gaming Console Brand New Sealed",
+            "declared_condition": "new",
+            "item_price": 16.15,
+            "shipping": 2.26,
+            "listed_total": 18.41
+          },
+          {
+            "item_id": "v1|147700844920|0",
+            "seller": "collectablesuk1983",
+            "image": "https://i.ebayimg.com/images/g/s3YAAeSwhhJrCZhW/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147700844920",
+            "title": "LEGO 3 In 1 Retro Gaming Console Building Kit 31380 Brand New and Sealed",
+            "declared_condition": "new",
+            "item_price": 16.15,
+            "shipping": 2.62,
+            "listed_total": 18.77
+          },
+          {
+            "item_id": "v1|277782405186|0",
+            "seller": "bricking_it",
+            "image": "https://i.ebayimg.com/images/g/pAoAAeSwJNBprEFb/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/277782405186",
+            "title": "LEGO Creator 31380 Retro Gaming Console 3 In 1 Set Brand New & Sealed",
+            "declared_condition": "new",
+            "item_price": 16.99,
+            "shipping": 2.26,
+            "listed_total": 19.25
+          },
+          {
+            "item_id": "v1|358904402345|0",
+            "seller": "nafizamanipou_0",
+            "image": "https://i.ebayimg.com/images/g/5-MAAeSw0KxqeH-J/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/358904402345",
+            "title": "Lego Creator Retro Gaming Console 31380 - RRP \u00a318",
+            "declared_condition": "new",
+            "item_price": 16.5,
+            "shipping": 2.94,
+            "listed_total": 19.44
+          },
+          {
+            "item_id": "v1|366438165821|0",
+            "seller": "wwsm2006",
+            "image": "https://i.ebayimg.com/images/g/6oAAAeSw1uFqVgeJ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "advertised_discount",
+            "advertised_original_total": 21.99,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/366438165821",
+            "title": "LEGO Creator 3 in 1 Retro Gaming Console Set 31380 Classic Gamer Toy",
+            "declared_condition": "new",
+            "item_price": 19.79,
+            "shipping": 0.0,
+            "listed_total": 19.79
+          },
+          {
+            "item_id": "v1|206287999584|0",
+            "seller": "lithium147",
+            "image": "https://i.ebayimg.com/images/g/RrIAAeSw37VqDkdm/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/206287999584",
+            "title": "Lego Creator Retro Gaming Console 31380 - RRP \u00a318",
+            "declared_condition": "new",
+            "item_price": 17.0,
+            "shipping": 2.94,
+            "listed_total": 19.94
+          },
+          {
+            "item_id": "v1|306797282323|0",
+            "seller": "chrisk752009",
+            "image": "https://i.ebayimg.com/images/g/3a4AAeSwc-JppE9H/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/306797282323",
+            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
+            "declared_condition": "new",
+            "item_price": 18.24,
+            "shipping": 2.26,
+            "listed_total": 20.5
+          },
+          {
+            "item_id": "v1|358642219114|0",
+            "seller": "gmac_online",
+            "image": "https://i.ebayimg.com/images/g/ZGQAAeSwYe5qIv9~/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/358642219114",
+            "title": "LEGO Creator 3in1 Retro Gaming Console Building Toy 31380",
+            "declared_condition": "new",
+            "item_price": 19.36,
+            "shipping": 2.26,
+            "listed_total": 21.62
+          },
+          {
+            "item_id": "v1|189047402829|0",
+            "seller": "paintandtoys",
+            "image": "https://i.ebayimg.com/images/g/og0AAeSw8QZqxAyP/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/189047402829",
+            "title": "LEGO Creator 3 in 1 Retro Gaming Console Toy 31380 -Brand New",
+            "declared_condition": "new",
+            "item_price": 19.36,
+            "shipping": 2.26,
+            "listed_total": 21.62
+          },
+          {
+            "item_id": "v1|306714045659|0",
+            "seller": "workstation51",
+            "image": "https://i.ebayimg.com/images/g/0~oAAeSwAF9paigE/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/306714045659",
+            "title": "LEGO Creator 3 in 1 Retro Gaming Console Building Toy (31380)",
+            "declared_condition": "new",
+            "item_price": 17.99,
+            "shipping": 3.75,
+            "listed_total": 21.74
+          },
+          {
+            "item_id": "v1|800013867306|0",
+            "seller": "havenista1",
+            "image": "https://i.ebayimg.com/images/g/-C4AAeSwFXdqpSDv/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/800013867306",
+            "title": "LEGO Creator 31380 Retro Gaming Console 3 in 1 Building Set 268 Pcs Age 8+",
+            "declared_condition": "new",
+            "item_price": 21.89,
+            "shipping": 0.0,
+            "listed_total": 21.89
+          },
+          {
+            "item_id": "v1|800242159784|0",
+            "seller": "hcs-hcs",
+            "image": "https://i.ebayimg.com/images/g/T2kAAeSw3ZNqPTnj/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/800242159784",
+            "title": "Lego Creator 3 in 1 Retro Gaming Console Building Toy (31380)  Brand New",
+            "declared_condition": "new",
+            "item_price": 17.95,
+            "shipping": 3.98,
+            "listed_total": 21.93
+          },
+          {
+            "item_id": "v1|306993713764|0",
+            "seller": "safari-island",
+            "image": "https://i.ebayimg.com/images/g/BD8AAeSwoWFqKS9p/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/306993713764",
+            "title": "LEGO Creator 3 in 1 - Retro Gaming Console - Computor / Arcade - 31380",
+            "declared_condition": "new",
+            "item_price": 17.99,
+            "shipping": 3.99,
+            "listed_total": 21.98
+          },
+          {
+            "item_id": "v1|306672602136|0",
+            "seller": "toytownstores",
+            "image": "https://i.ebayimg.com/images/g/xe8AAeSwI0JpSoMj/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/306672602136",
+            "title": "LEGO  31380 Retro Gaming Console",
+            "declared_condition": "new",
+            "item_price": 18.0,
+            "shipping": 4.0,
+            "listed_total": 22.0
+          },
+          {
+            "item_id": "v1|297958375979|0",
+            "seller": "curiousmindsuk",
+            "image": "https://i.ebayimg.com/images/g/rJ0AAeSwj6NpcjCB/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/297958375979",
+            "title": "Lego Creator 31380 Retro Gaming Console Building Toy for Ages 8 and Up",
+            "declared_condition": "new",
+            "item_price": 22.99,
+            "shipping": 0.0,
+            "listed_total": 22.99
+          },
+          {
+            "item_id": "v1|127652810286|0",
+            "seller": "maqiotoys",
+            "image": "https://i.ebayimg.com/images/g/Kk4AAeSwreJpe10Z/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/127652810286",
+            "title": "Lego CREATOR 31380 Retro Gaming Console 3 in 1",
+            "declared_condition": "new",
+            "item_price": 22.99,
+            "shipping": 0.0,
+            "listed_total": 22.99
+          },
+          {
+            "item_id": "v1|257862193872|0",
+            "seller": "claire..jones",
+            "image": "https://i.ebayimg.com/images/g/DfcAAeSwIQFrAB2z/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/257862193872",
+            "title": "Lego Creator 3 in 1 Retro Gaming Console. Brand New. Sealed Box. Xmas Gift 31380",
+            "declared_condition": "new",
+            "item_price": 21.49,
+            "shipping": 2.26,
+            "listed_total": 23.75
+          },
+          {
+            "item_id": "v1|840033955388|0",
+            "seller": "thepuzzledsweetshop",
+            "image": "https://i.ebayimg.com/images/g/ARoAAeSw8xBq2f4k/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/840033955388",
+            "title": "Lego - Creator 3 in 1 Retro: Gaming Console 31380",
+            "declared_condition": "new",
+            "item_price": 20.24,
+            "shipping": 3.75,
+            "listed_total": 23.99
+          },
+          {
+            "item_id": "v1|257306113873|0",
+            "seller": "toyemporium_org_uk",
+            "image": "https://i.ebayimg.com/images/g/IFcAAeSwPLdpZeKr/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/257306113873",
+            "title": "LEGO 31380 Creator 3in1 Retro Gaming Console - Transforms into an Arcade Mach...",
+            "declared_condition": "new",
+            "item_price": 24.5,
+            "shipping": 0.0,
+            "listed_total": 24.5
+          },
+          {
+            "item_id": "v1|168207976690|0",
+            "seller": "planszowki",
+            "image": "https://i.ebayimg.com/images/g/tHIAAeSwscxpqbH0/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168207976690",
+            "title": "Lego\u00ae Creator 31380 Retro Game Console Genuine Quality Best Top",
+            "declared_condition": "new",
+            "item_price": 24.99,
+            "shipping": 0.0,
+            "listed_total": 24.99
+          },
+          {
+            "item_id": "v1|920199588094|0",
+            "seller": "kh-4617",
+            "image": "https://i.ebayimg.com/images/g/HOcAAeSwB9NrDMKg/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/920199588094",
+            "title": "LEGO Creator 31380 Retro Gaming Console 268pc 3 in 1 Building Set Boxed",
+            "declared_condition": "new",
+            "item_price": 26.7,
+            "shipping": 2.94,
+            "listed_total": 29.64
+          },
+          {
+            "item_id": "v1|860131519186|0",
+            "seller": "ukdaily-26",
+            "image": "https://i.ebayimg.com/images/g/DoEAAeSw9aVq805J/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860131519186",
+            "title": "LEGO Creator 3in1 Retro Gaming Console 268 Pieces, 31380",
+            "declared_condition": "new",
+            "item_price": 30.19,
+            "shipping": 0.0,
+            "listed_total": 30.19
+          },
+          {
+            "item_id": "v1|800978718838|0",
+            "seller": "normay",
+            "image": "https://i.ebayimg.com/images/g/-RMAAeSw-0NrC12c/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/800978718838",
+            "title": "LEGO Creator 3 in 1 Retro Gaming Console 31380",
+            "declared_condition": "new",
+            "item_price": 32.33,
+            "shipping": 0.0,
+            "listed_total": 32.33
+          },
+          {
+            "item_id": "v1|267853747025|0",
+            "seller": "gnawall",
+            "image": "https://i.ebayimg.com/images/g/LN0AAeSwKHFrBf-X/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/267853747025",
+            "title": "LEGO Creator 3in1 Retro Gaming Console 268 Pieces, 31380",
+            "declared_condition": "new",
+            "item_price": 35.99,
+            "shipping": 0.0,
+            "listed_total": 35.99
+          },
+          {
+            "item_id": "v1|960184580594|0",
+            "seller": "thatchuthay0",
+            "image": "https://i.ebayimg.com/images/g/aewAAeSwJzhq9PcT/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/960184580594",
+            "title": "LEGO Creator 3-in-1 Retro Gaming Console Set 31380 268pcs Age 8+",
+            "declared_condition": "new",
+            "item_price": 38.14,
+            "shipping": 2.94,
+            "listed_total": 41.08
+          },
+          {
+            "item_id": "v1|267857652223|0",
+            "seller": "j7806",
+            "image": "https://i.ebayimg.com/images/g/3scAAeSw1wJrC6R4/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/267857652223",
+            "title": "LEGO Creator 31380 Retro Gaming Console 3-in-1 Set 268pcs 8+",
+            "declared_condition": "new",
+            "item_price": 39.7,
+            "shipping": 2.94,
+            "listed_total": 42.64
           }
         ],
         "rejected": {
-          "identity_or_condition": 46
+          "identity_or_condition": 7
         },
         "query_aliases": [
-          "LEGO City Police Prisoner Transport Van Toy 60479 - With Code"
+          "LEGO Creator 3in1 Retro Gaming Console 31380"
         ]
       },
       "ask_estimate": {
@@ -374,48 +1023,51 @@
         "detail_status": "not_required",
         "competitor_coupon_unknown": false,
         "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "LEGO 60479",
-        "observed_at": "2026-11-30T11:00:44+00:00",
+        "query": "LEGO 31380",
+        "observed_at": "2026-11-30T17:10:02+00:00",
         "condition": "new (seller declared)",
         "region": "GB",
-        "sample_count": 4,
-        "seller_count": 4,
+        "sample_count": 41,
+        "seller_count": 41,
         "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 3,
-        "confidence": "low",
-        "wide_spread": false,
-        "competition_low": 11.99,
-        "competition_high": 13.42,
-        "estimated_resale": 11.63,
+        "low_price_supporting_sellers": 5,
+        "confidence": "limited",
+        "wide_spread": true,
+        "competition_low": 14.13,
+        "competition_high": 42.64,
+        "estimated_resale": 13.7,
         "estimated_range": [
-          10.79,
-          11.99
+          12.71,
+          14.13
         ],
-        "suggested_listing": 11.98,
-        "quick_sale_model": 10.79,
+        "suggested_listing": 14.12,
+        "quick_sale_model": 12.71,
         "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
         "regular_price_reference": null,
         "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
+        "advertised_original_range": [
+          21.99,
+          21.99
+        ],
         "discount_overlap": false,
         "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 0,
+        "advertised_discount_competitors": 1,
         "same_promotion_references_excluded": 0,
         "acquisition_excluded": 0,
         "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 10.79,
+        "item_price": 11.99,
         "delivery_known": false,
         "landed_cost": null,
         "net": null,
         "roi": null,
-        "net_before_unknown_delivery": -6.85,
+        "net_before_unknown_delivery": -6.32,
         "max_landed_buy": 0,
         "max_item_buy": null,
-        "delivery_headroom": -10.79,
-        "fees": 2.05,
+        "delivery_headroom": -11.99,
+        "fees": 2.33,
         "outbound_postage": 4.79,
         "packaging": 0.5,
-        "returns_allowance": 0.35,
+        "returns_allowance": 0.41,
         "estimated_opportunity": false,
         "worth_reviewing": false,
         "above_budget": false,
@@ -431,7 +1083,7 @@
           "review_stress_roi": 0.1,
           "watch_ceiling": 150.0
         },
-        "review_stress_sale": 10.46,
+        "review_stress_sale": 12.33,
         "review_stress_net": null,
         "review_stress_roi": null,
         "review_stress_passed": false,
@@ -439,7 +1091,6 @@
         "review_max_landed_buy": 0,
         "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
         "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -447,32 +1098,9 @@
         ],
         "sources": [
           {
-            "item_id": "v1|377401453960|0",
-            "seller": "edgeb_14",
-            "image": "https://i.ebayimg.com/images/g/tZIAAeSwvnpqdeBm/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377401453960",
-            "title": "LEGO City:Police Prisoner Transport Van (60479)6+ New&sealed 198pcs",
-            "declared_condition": "new",
-            "item_price": 11.99,
-            "shipping": 0.0,
-            "listed_total": 11.99,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|128203113274|0",
-            "seller": "ckkeyclearance",
-            "image": "https://i.ebayimg.com/images/g/kogAAeSwIuxq~cuq/s-l225.jpg",
+            "item_id": "v1|128223582816|0",
+            "seller": "laureashwort_9",
+            "image": "https://i.ebayimg.com/images/g/UP0AAeSwoiNrDClc/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -485,18 +1113,135 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/128203113274",
-            "title": "LEGO City Police Prisoner Transport Van 60479",
+            "url": "https://www.ebay.co.uk/itm/128223582816",
+            "title": "LEGO Creator 3 in 1 Retro Gaming Console Building Toy (31380)",
+            "declared_condition": "new",
+            "item_price": 11.87,
+            "shipping": 2.26,
+            "listed_total": 14.13,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|227519493130|0",
+            "seller": "yonli_79",
+            "image": "https://i.ebayimg.com/images/g/lVMAAeSwmxBq~rOh/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/227519493130",
+            "title": "LEGO 31380 Creator 3in1 Retro Gaming Console 31380,New and Sealed",
+            "declared_condition": "new",
+            "item_price": 11.5,
+            "shipping": 2.94,
+            "listed_total": 14.44,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|377387485288|0",
+            "seller": "edgeb_14",
+            "image": "https://i.ebayimg.com/images/g/wO4AAeSwbG9qboDS/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377387485288",
+            "title": "Lego Creator : Retro Gaming Console 268pcs (31380)8+ New&sealed",
+            "declared_condition": "new",
+            "item_price": 14.5,
+            "shipping": 0.0,
+            "listed_total": 14.5,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|377648494807|0",
+            "seller": "toyfindsuk",
+            "image": "https://i.ebayimg.com/images/g/Z5sAAeSwmPlq-YIt/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377648494807",
+            "title": "LEGO Creator 3 in 1 31380 Retro Game Console Set New Sealed",
+            "declared_condition": "new",
+            "item_price": 14.99,
+            "shipping": 0.0,
+            "listed_total": 14.99,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|820315071745|0",
+            "seller": "orvil7642",
+            "image": "https://i.ebayimg.com/images/g/WOQAAeSwfgdq6zCC/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/820315071745",
+            "title": "LEGO Creator Retro Gaming Console 31380 3 in 1 Complete Set 268 pcs 8+",
+            "declared_condition": "new",
+            "item_price": 12.94,
+            "shipping": 2.26,
+            "listed_total": 15.2,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|237171871464|0",
+            "seller": "teamsmash87",
+            "image": "https://i.ebayimg.com/images/g/EnUAAeSwzARq8NLs/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/237171871464",
+            "title": "LEGO Creator 3-in-1 31380 Retro Gaming Console Set, 268 Pieces, Age 8+",
             "declared_condition": "new",
             "item_price": 12.0,
-            "shipping": 0.0,
-            "listed_total": 12.0,
+            "shipping": 3.71,
+            "listed_total": 15.71,
             "same_acquisition_promotion": false
           },
           {
-            "item_id": "v1|940020573382|0",
-            "seller": "supercrazykids",
-            "image": "https://i.ebayimg.com/images/g/qbsAAeSwi0hq03y-/s-l225.jpg",
+            "item_id": "v1|227572439811|0",
+            "seller": "i-got-to-have-that",
+            "image": "https://i.ebayimg.com/images/g/D60AAeSwKhBq-kBF/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -508,18 +1253,42 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/940020573382",
-            "title": "Lego City Police Prisoner Transport Van 60479 Xmas Gift Ideas",
+            "url": "https://www.ebay.co.uk/itm/227572439811",
+            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
             "declared_condition": "new",
-            "item_price": 13.0,
+            "item_price": 15.99,
             "shipping": 0.0,
-            "listed_total": 13.0,
+            "listed_total": 15.99,
             "same_acquisition_promotion": false
           },
           {
-            "item_id": "v1|407388223110|0",
-            "seller": "loustoyshack",
-            "image": "https://i.ebayimg.com/images/g/tycAAeSwhk9rBuXZ/s-l225.jpg",
+            "item_id": "v1|307309825686|0",
+            "seller": "fortivance",
+            "image": "https://i.ebayimg.com/images/g/wi0AAeSwukRrDMR9/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/307309825686",
+            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
+            "declared_condition": "new",
+            "item_price": 15.99,
+            "shipping": 0.0,
+            "listed_total": 15.99,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|287696507179|0",
+            "seller": "darren0800",
+            "image": "https://i.ebayimg.com/images/g/GQ4AAeSwD0Rq5xs~/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -531,62 +1300,139 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/407388223110",
-            "title": "LEGO City Police Prisoner Transport Van 60479",
+            "url": "https://www.ebay.co.uk/itm/287696507179",
+            "title": "Lego Creator 31380 Retro Gaming Console 268pcs 3in1 New & Factory Sealed",
             "declared_condition": "new",
-            "item_price": 10.8,
+            "item_price": 13.47,
             "shipping": 2.62,
-            "listed_total": 13.42,
+            "listed_total": 16.09,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|128089736909|0",
+            "seller": "aileenmcmillanxoxo",
+            "image": "https://i.ebayimg.com/images/g/-mUAAeSwN1lqsCA6/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/128089736909",
+            "title": "LEGO  31380 Retro Gaming Console",
+            "declared_condition": "new",
+            "item_price": 16.14,
+            "shipping": 0.0,
+            "listed_total": 16.14,
             "same_acquisition_promotion": false
           }
         ]
       },
       "publication_proof": {
         "ok": true,
-        "title": "LEGO City Police Prisoner Transport Van Toy 60479 - With Code",
-        "query": "LEGO 60479",
+        "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
+        "query": "LEGO 31380",
         "kind": "active_ask",
-        "listing": 11.98,
-        "observed_at": "2026-11-30T11:00:44+00:00",
-        "valid_until": "2026-11-30T17:00:44+00:00",
+        "listing": 14.12,
+        "observed_at": "2026-11-30T17:10:02+00:00",
+        "valid_until": "2026-11-30T23:10:02+00:00",
         "sources": [
-          "https://www.ebay.co.uk/itm/377401453960",
-          "https://www.ebay.co.uk/itm/128203113274",
-          "https://www.ebay.co.uk/itm/940020573382",
-          "https://www.ebay.co.uk/itm/407388223110"
+          "https://www.ebay.co.uk/itm/128223582816",
+          "https://www.ebay.co.uk/itm/227519493130",
+          "https://www.ebay.co.uk/itm/377387485288",
+          "https://www.ebay.co.uk/itm/377648494807",
+          "https://www.ebay.co.uk/itm/820315071745",
+          "https://www.ebay.co.uk/itm/237171871464",
+          "https://www.ebay.co.uk/itm/227572439811",
+          "https://www.ebay.co.uk/itm/307309825686",
+          "https://www.ebay.co.uk/itm/287696507179",
+          "https://www.ebay.co.uk/itm/128089736909"
         ],
         "comparators": [
           [
-            "https://www.ebay.co.uk/itm/377401453960",
-            "LEGO City:Police Prisoner Transport Van (60479)6+ New&sealed 198pcs",
-            11.99,
+            "https://www.ebay.co.uk/itm/128223582816",
+            "LEGO Creator 3 in 1 Retro Gaming Console Building Toy (31380)",
+            14.13,
+            2.26,
+            11.87,
+            "laureashwort_9"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/227519493130",
+            "LEGO 31380 Creator 3in1 Retro Gaming Console 31380,New and Sealed",
+            14.44,
+            2.94,
+            11.5,
+            "yonli_79"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/377387485288",
+            "Lego Creator : Retro Gaming Console 268pcs (31380)8+ New&sealed",
+            14.5,
             0.0,
-            11.99,
+            14.5,
             "edgeb_14"
           ],
           [
-            "https://www.ebay.co.uk/itm/128203113274",
-            "LEGO City Police Prisoner Transport Van 60479",
-            12.0,
+            "https://www.ebay.co.uk/itm/377648494807",
+            "LEGO Creator 3 in 1 31380 Retro Game Console Set New Sealed",
+            14.99,
             0.0,
-            12.0,
-            "ckkeyclearance"
+            14.99,
+            "toyfindsuk"
           ],
           [
-            "https://www.ebay.co.uk/itm/940020573382",
-            "Lego City Police Prisoner Transport Van 60479 Xmas Gift Ideas",
-            13.0,
-            0.0,
-            13.0,
-            "supercrazykids"
+            "https://www.ebay.co.uk/itm/820315071745",
+            "LEGO Creator Retro Gaming Console 31380 3 in 1 Complete Set 268 pcs 8+",
+            15.2,
+            2.26,
+            12.94,
+            "orvil7642"
           ],
           [
-            "https://www.ebay.co.uk/itm/407388223110",
-            "LEGO City Police Prisoner Transport Van 60479",
-            13.42,
+            "https://www.ebay.co.uk/itm/237171871464",
+            "LEGO Creator 3-in-1 31380 Retro Gaming Console Set, 268 Pieces, Age 8+",
+            15.71,
+            3.71,
+            12.0,
+            "teamsmash87"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/227572439811",
+            "LEGO Creator 3in1 Retro Gaming Console 31380",
+            15.99,
+            0.0,
+            15.99,
+            "i-got-to-have-that"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/307309825686",
+            "LEGO Creator 3in1 Retro Gaming Console 31380",
+            15.99,
+            0.0,
+            15.99,
+            "fortivance"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/287696507179",
+            "Lego Creator 31380 Retro Gaming Console 268pcs 3in1 New & Factory Sealed",
+            16.09,
             2.62,
-            10.8,
-            "loustoyshack"
+            13.47,
+            "darren0800"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/128089736909",
+            "LEGO  31380 Retro Gaming Console",
+            16.14,
+            0.0,
+            16.14,
+            "aileenmcmillanxoxo"
           ]
         ],
         "category": "lego"
@@ -607,8 +1453,8 @@
       "item_price": 12.96,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/150x150/qt/55/5052625_1.jpg"
@@ -1521,8 +2367,8 @@
       "item_price": 13.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/1emc6/5047306_1/re/300x300/qt/55/5047306_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/1emc6/5047306_1/re/300x300/qt/55/5047306_1.jpg",
         "https://images.hotukdeals.com/threads/raw/1emc6/5047306_1/re/150x150/qt/55/5047306_1.jpg",
@@ -2750,8 +3596,8 @@
       "item_price": 17.97,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/BPVbB/5050930_1/re/300x300/qt/55/5050930_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/BPVbB/5050930_1/re/300x300/qt/55/5050930_1.jpg",
         "https://images.hotukdeals.com/threads/raw/BPVbB/5050930_1/re/150x150/qt/55/5050930_1.jpg",
@@ -3876,8 +4722,8 @@
       "item_price": 28.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/04xmc/5047544_1/re/300x300/qt/55/5047544_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/04xmc/5047544_1/re/300x300/qt/55/5047544_1.jpg",
         "https://images.hotukdeals.com/threads/raw/04xmc/5047544_1/re/150x150/qt/55/5047544_1.jpg",
@@ -5381,6 +6227,209 @@
       }
     },
     {
+      "title": "LEGO Star Wars 75432 V-19 Torrent Starfighter Set - Free C&C",
+      "url": "https://www.hotukdeals.com/deals/lego-star-wars-75432-v-19-torrent-starfighter-set-5052745",
+      "policy_key": "84e3434c8884ff73fb957a83",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Currys",
+      "item_price": 36.76,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/150x150/qt/55/5052745_1.jpg"
+      ],
+      "thumb": "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-star-wars-75432-v-19-torrent-starfighter-set-5052745",
+      "landed_cost": null,
+      "breakeven_sell": 50.94,
+      "sell_for_minimum_profit": 68.55,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-11-30T16:34:12+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Star+Wars+75432+V-19+Torrent+Starfighter+Set&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "small_sample",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "LEGO 75432",
+        "category": "lego",
+        "name_terms": [
+          "19",
+          "starfighter",
+          "torrent"
+        ],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-11-30T16:34:14+00:00",
+        "date": "2026-11-30",
+        "sample_count": 1,
+        "listed_total_low": 20.43,
+        "listed_total_p25": 20.43,
+        "listed_total_median": 20.43,
+        "listed_total_p75": 20.43,
+        "listed_total_high": 20.43,
+        "status": "small_sample",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+        ],
+        "offers": [
+          {
+            "item_id": "v1|376599192262|0",
+            "seller": "pyramidbricksinc",
+            "image": "https://i.ebayimg.com/images/g/bU0AAeSwI29o4nIN/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/376599192262",
+            "title": "LEGO Star Wars - Clone Pilot   sw1425 - From V-19 Torrent 75432 - Brand New",
+            "declared_condition": "new",
+            "item_price": 20.43,
+            "shipping": 0.0,
+            "listed_total": 20.43
+          }
+        ],
+        "rejected": {
+          "identity_or_condition": 49
+        },
+        "query_aliases": [
+          "LEGO Star Wars 75432 V-19 Torrent Starfighter Set - Free C&C"
+        ]
+      },
+      "ask_estimate": {
+        "model": "competitor-asks-v1",
+        "category": "lego",
+        "detail_status": "not_required",
+        "competitor_coupon_unknown": false,
+        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
+        "query": "LEGO 75432",
+        "observed_at": "2026-11-30T16:34:14+00:00",
+        "condition": "new (seller declared)",
+        "region": "GB",
+        "sample_count": 1,
+        "seller_count": 1,
+        "unknown_seller_samples": 0,
+        "low_price_supporting_sellers": 1,
+        "confidence": "low",
+        "wide_spread": false,
+        "competition_low": 20.43,
+        "competition_high": 20.43,
+        "estimated_resale": 19.81,
+        "estimated_range": [
+          18.38,
+          20.43
+        ],
+        "suggested_listing": 20.42,
+        "quick_sale_model": 18.38,
+        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
+        "regular_price_reference": null,
+        "regular_price_status": "Not established; unmarked offers may also be discounted",
+        "advertised_original_range": null,
+        "discount_overlap": true,
+        "discount_note": "Same promotion or equally cheap competition exists; no exclusive edge implied",
+        "advertised_discount_competitors": 0,
+        "same_promotion_references_excluded": 0,
+        "acquisition_excluded": 0,
+        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
+        "item_price": 36.76,
+        "delivery_known": false,
+        "landed_cost": null,
+        "net": null,
+        "roi": null,
+        "net_before_unknown_delivery": -25.98,
+        "max_landed_buy": 2.77,
+        "max_item_buy": null,
+        "delivery_headroom": -33.99,
+        "fees": 3.15,
+        "outbound_postage": 4.79,
+        "packaging": 0.5,
+        "returns_allowance": 0.59,
+        "estimated_opportunity": false,
+        "worth_reviewing": false,
+        "above_budget": false,
+        "policy": {
+          "community_index": 0,
+          "cap": 60.0,
+          "strong_net": 8,
+          "strong_roi": 0.4,
+          "review_net": 10.0,
+          "review_roi": 0.2,
+          "review_stress_drop": 0.1,
+          "review_stress_net": 5.0,
+          "review_stress_roi": 0.1,
+          "watch_ceiling": 150.0
+        },
+        "review_stress_sale": 17.82,
+        "review_stress_net": null,
+        "review_stress_roi": null,
+        "review_stress_passed": false,
+        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
+        "review_max_landed_buy": 0.77,
+        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "checks": [
+          "Fewer than five independent sellers or fewer than two supporting the low price",
+          "Inbound delivery unknown; profit is only an upper bound",
+          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
+          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
+          "Check current retailer stock, checkout price and exact variant before buying"
+        ],
+        "sources": [
+          {
+            "item_id": "v1|376599192262|0",
+            "seller": "pyramidbricksinc",
+            "image": "https://i.ebayimg.com/images/g/bU0AAeSwI29o4nIN/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/376599192262",
+            "title": "LEGO Star Wars - Clone Pilot   sw1425 - From V-19 Torrent 75432 - Brand New",
+            "declared_condition": "new",
+            "item_price": 20.43,
+            "shipping": 0.0,
+            "listed_total": 20.43,
+            "same_acquisition_promotion": false
+          }
+        ]
+      },
+      "publication_proof": {
+        "ok": false,
+        "reason": "fewer_than_three_exact_independent_comparators"
+      }
+    },
+    {
       "title": "LEGO Technic 1966 Ford GT40 MKII Race Car 42223",
       "url": "https://www.hotukdeals.com/deals/lego-technic-1966-ford-gt40-mkii-race-car-42223-ps4474-at-amazon-5052485",
       "policy_key": "ff5e6e2e9ee0d0c46573103d",
@@ -5395,8 +6444,8 @@
       "item_price": 44.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/150x150/qt/55/5052485_1.jpg"
@@ -6754,8 +7803,8 @@
       "item_price": 52.19,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/150x150/qt/55/5052628_1.jpg"
@@ -7599,8 +8648,8 @@
       "item_price": 85.51,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/300x300/qt/55/5051996_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/300x300/qt/55/5051996_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/150x150/qt/55/5051996_1.jpg"
@@ -8619,8 +9668,8 @@
       "item_price": 87.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/150x150/qt/55/5050758_1.jpg"
@@ -9574,8 +10623,8 @@
       "item_price": 93.58,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/150x150/qt/55/5047773_1.jpg",
@@ -10846,1060 +11895,6 @@
       }
     },
     {
-      "title": "LEGO Disney Pixar Toy Story Slinky Dog Bookends 43301",
-      "url": "https://www.hotukdeals.com/deals/lego-disney-pixar-toy-story-slinky-dog-bookends-43301-5051825",
-      "policy_key": "cd727be6adc75d2b9c002e4d",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 99.0,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/mh9d9/5051825_1/re/300x300/qt/55/5051825_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/mh9d9/5051825_1/re/300x300/qt/55/5051825_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/mh9d9/5051825_1/re/150x150/qt/55/5051825_1.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/mh9d9/5051825_1/re/300x300/qt/55/5051825_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-disney-pixar-toy-story-slinky-dog-bookends-43301-5051825",
-      "landed_cost": null,
-      "breakeven_sell": 125.47,
-      "sell_for_minimum_profit": 172.9,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-29T18:40:05+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Disney+Pixar+Toy+Story+Slinky+Dog+Bookends+43301&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "LEGO 43301",
-        "category": "lego",
-        "name_terms": [
-          "bookends",
-          "disney",
-          "dog",
-          "pixar",
-          "slinky",
-          "story"
-        ],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T13:39:42+00:00",
-        "date": "2026-11-30",
-        "sample_count": 25,
-        "listed_total_low": 96.74,
-        "listed_total_p25": 114.95,
-        "listed_total_median": 126.53,
-        "listed_total_p75": 144.99,
-        "listed_total_high": 243.38,
-        "status": "wide_spread",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
-          "Wide spread: variants/outliers may remain; no values silently discarded."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|840178462177|0",
-            "seller": "taintedspirit",
-            "image": "https://i.ebayimg.com/images/g/ToAAAeSwTUhrDU1j/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/840178462177",
-            "title": "LEGO Disney Pixar Toy Story 43301 Slinky Dog Bookends Brand New & Sealed",
-            "declared_condition": "new",
-            "item_price": 89.1,
-            "shipping": 7.64,
-            "listed_total": 96.74
-          },
-          {
-            "item_id": "v1|336899031550|0",
-            "seller": "a.brow-660",
-            "image": "https://i.ebayimg.com/images/g/rdUAAeSwAbVq-ewV/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/336899031550",
-            "title": "LEGO Disney Pixar Toy Story 43301 slinky book ends",
-            "declared_condition": "new",
-            "item_price": 94.3,
-            "shipping": 5.99,
-            "listed_total": 100.29
-          },
-          {
-            "item_id": "v1|287733504044|0",
-            "seller": "livinglife2thefull13",
-            "image": "https://i.ebayimg.com/images/g/ig4AAeSwI0xq-uWo/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287733504044",
-            "title": "LEGO Disney Toy Story 43301 Woody & RC Bookends Set 1311 PCS 18+ (2024)",
-            "declared_condition": "new",
-            "item_price": 99.5,
-            "shipping": 5.99,
-            "listed_total": 105.49
-          },
-          {
-            "item_id": "v1|800935444822|0",
-            "seller": "ar_tin329",
-            "image": "https://i.ebayimg.com/images/g/-tQAAeSwhK9q~gbp/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/800935444822",
-            "title": "LEGO Disney: Toy Story Slinky Dog Bookends (43301) Brand New & Sealed",
-            "declared_condition": "new",
-            "item_price": 104.99,
-            "shipping": 4.52,
-            "listed_total": 109.51
-          },
-          {
-            "item_id": "v1|820031106174|0",
-            "seller": "jadbrow-472",
-            "image": "https://i.ebayimg.com/images/g/pe4AAeSwfPFqiErL/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820031106174",
-            "title": "LEGO Disney Toy Story 43301 Bookends Set 1311 pcs 18+ Woody Slinky Dog",
-            "declared_condition": "new",
-            "item_price": 103.66,
-            "shipping": 5.99,
-            "listed_total": 109.65
-          },
-          {
-            "item_id": "v1|880014430393|0",
-            "seller": "gwkelm",
-            "image": "https://i.ebayimg.com/images/g/8WsAAeSwc9hqzmUa/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/880014430393",
-            "title": "LEGO Disney Toy Story 4 Woody & RC Bookends 43301 147pcs Boxed",
-            "declared_condition": "new",
-            "item_price": 104.69,
-            "shipping": 5.99,
-            "listed_total": 110.68
-          },
-          {
-            "item_id": "v1|336645256923|0",
-            "seller": "markmcl20",
-            "image": "https://i.ebayimg.com/images/g/KMEAAeSwiwRqDrU6/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/336645256923",
-            "title": "LEGO Disney Toy Story - Slinky Dog Bookends Display Set (43301) New & Sealed",
-            "declared_condition": "new",
-            "item_price": 114.95,
-            "shipping": 0.0,
-            "listed_total": 114.95
-          },
-          {
-            "item_id": "v1|168817597040|0",
-            "seller": "true_toys",
-            "image": "https://i.ebayimg.com/images/g/7zoAAeSwYG9qcJ7D/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168817597040",
-            "title": "LEGO Toy Story Slinky Dog Bookends Buildable Construction Set 43301",
-            "declared_condition": "new",
-            "item_price": 117.49,
-            "shipping": 0.0,
-            "listed_total": 117.49
-          },
-          {
-            "item_id": "v1|880119910481|0",
-            "seller": "jayjay8717",
-            "image": "https://i.ebayimg.com/images/g/FawAAeSwRexq-dC0/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/880119910481",
-            "title": "LEGO Disney Pixar Toy Story 43301 Slinky Dog Bookends NEW SEALED 1311 Pieces",
-            "declared_condition": "new",
-            "item_price": 109.89,
-            "shipping": 9.67,
-            "listed_total": 119.56
-          },
-          {
-            "item_id": "v1|377582825162|0",
-            "seller": "demiantony1456",
-            "image": "https://i.ebayimg.com/images/g/nZYAAeSw6QNq1k~x/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377582825162",
-            "title": "LEGO Disney Toy Story Woody & RC Bookends 43301 1311pcs 18+ Boxed",
-            "declared_condition": "new",
-            "item_price": 115.1,
-            "shipping": 6.76,
-            "listed_total": 121.86
-          },
-          {
-            "item_id": "v1|377364805819|0",
-            "seller": "jjs_hotbuys",
-            "image": "https://i.ebayimg.com/images/g/KDsAAeSwOKhqYjan/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377364805819",
-            "title": "LEGO Disney Pixar Toy Story Slinky Dog Bookends - Model 43301 Brand New",
-            "declared_condition": "new",
-            "item_price": 125.49,
-            "shipping": 0.0,
-            "listed_total": 125.49
-          },
-          {
-            "item_id": "v1|377130563584|0",
-            "seller": "wwsm2006",
-            "image": "https://i.ebayimg.com/images/g/VAMAAeSwKs5qViHK/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "advertised_discount",
-            "advertised_original_total": 139.99,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377130563584",
-            "title": "LEGO Disney Pixar Toy Story Slinky Dog Bookends Display Set 43301",
-            "declared_condition": "new",
-            "item_price": 125.99,
-            "shipping": 0.0,
-            "listed_total": 125.99
-          },
-          {
-            "item_id": "v1|860106648612|0",
-            "seller": "muha398372",
-            "image": "https://i.ebayimg.com/images/g/HsMAAeSwEoxq6Ntc/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860106648612",
-            "title": "LEGO Disney 43301 Toy Story Slinky Dog Bookends Set for Adults",
-            "declared_condition": "new",
-            "item_price": 126.53,
-            "shipping": 0.0,
-            "listed_total": 126.53
-          },
-          {
-            "item_id": "v1|336562865715|0",
-            "seller": "jadlamracing",
-            "image": "https://i.ebayimg.com/images/g/QIQAAeSwx3ZrBhLe/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/336562865715",
-            "title": "LEGO Disney 43301 Toy Story: Slinky Dog Bookends Age 18+ 1311pcs",
-            "declared_condition": "new",
-            "item_price": 134.99,
-            "shipping": 0.0,
-            "listed_total": 134.99
-          },
-          {
-            "item_id": "v1|860183632994|0",
-            "seller": "ultimateoffers2020",
-            "image": "https://i.ebayimg.com/images/g/DR8AAeSwXq1rCEKP/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860183632994",
-            "title": "Lego Disney Pixar 43301 Toy Story Slinky Dog Bookends - Brand New & Sealed!",
-            "declared_condition": "new",
-            "item_price": 135.9,
-            "shipping": 3.92,
-            "listed_total": 139.82
-          },
-          {
-            "item_id": "v1|406823155335|0",
-            "seller": "toybarnhaus",
-            "image": "https://i.ebayimg.com/images/g/ck4AAeSwSqlpzmyz/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/406823155335",
-            "title": "LEGO \u01c0 Disney and Pixar Toy Story Slinky Dog Bookends (43301)",
-            "declared_condition": "new",
-            "item_price": 139.99,
-            "shipping": 0.0,
-            "listed_total": 139.99
-          },
-          {
-            "item_id": "v1|267682958763|0",
-            "seller": "zatugames",
-            "image": "https://i.ebayimg.com/images/g/Mq0AAeSwpp1qGD0t/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267682958763",
-            "title": "Lego Disney Pixar 43301 Toy Story Slinky Dog Bookends  - Brand New",
-            "declared_condition": "new",
-            "item_price": 141.41,
-            "shipping": 0.0,
-            "listed_total": 141.41
-          },
-          {
-            "item_id": "v1|206323787882|0",
-            "seller": "rarebrix",
-            "image": "https://i.ebayimg.com/images/g/9JYAAeSw2xVq6iEE/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/206323787882",
-            "title": "LEGO Disney and Pixar Toy Story Slinky Dog Bookends 43301",
-            "declared_condition": "new",
-            "item_price": 141.95,
-            "shipping": 2.99,
-            "listed_total": 144.94
-          },
-          {
-            "item_id": "v1|298473096434|0",
-            "seller": "curiousmindsuk",
-            "image": "https://i.ebayimg.com/images/g/-RAAAeSw0TVqRmba/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/298473096434",
-            "title": "Lego Disney and Pixar 43301 Toy Story Slinky Dog Bookends for Adults",
-            "declared_condition": "new",
-            "item_price": 144.99,
-            "shipping": 0.0,
-            "listed_total": 144.99
-          },
-          {
-            "item_id": "v1|168803247161|0",
-            "seller": "5246heather",
-            "image": "https://i.ebayimg.com/images/g/yREAAeSwjHtq1iIY/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168803247161",
-            "title": "This is the LEGO Disney and Pixar Toy Story Slinky Dog Bookends (Set 43301)",
-            "declared_condition": "new",
-            "item_price": 146.3,
-            "shipping": 6.76,
-            "listed_total": 153.06
-          },
-          {
-            "item_id": "v1|168207976741|0",
-            "seller": "planszowki",
-            "image": "https://i.ebayimg.com/images/g/sAEAAeSwscxpqbFE/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168207976741",
-            "title": "Lego\u00ae Disney Pixar 43301 Genuine Quality Best Top",
-            "declared_condition": "new",
-            "item_price": 155.99,
-            "shipping": 0.0,
-            "listed_total": 155.99
-          },
-          {
-            "item_id": "v1|840033958090|0",
-            "seller": "thepuzzledsweetshop",
-            "image": "https://i.ebayimg.com/images/g/s4kAAeSwuE1q2f5g/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/840033958090",
-            "title": "Lego - Disney: Slinky Bookend 43301",
-            "declared_condition": "new",
-            "item_price": 157.49,
-            "shipping": 3.75,
-            "listed_total": 161.24
-          },
-          {
-            "item_id": "v1|318454723951|0",
-            "seller": "jadesshop",
-            "image": "https://i.ebayimg.com/images/g/OCkAAeSwBhJqLsHD/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/318454723951",
-            "title": "LEGO 43301 Slinky Dog Bookends Disney Pixar Toy Story Display Set for Adults NEW",
-            "declared_condition": "new",
-            "item_price": 164.97,
-            "shipping": 0.0,
-            "listed_total": 164.97
-          },
-          {
-            "item_id": "v1|227582307453|0",
-            "seller": "ukpricezilla",
-            "image": "https://i.ebayimg.com/images/g/AacAAeSwSIlq3WPR/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227582307453",
-            "title": "LEGO Disney Pixar Toy Story Slinky Dog Bookends 43301",
-            "declared_condition": "new",
-            "item_price": 166.99,
-            "shipping": 0.0,
-            "listed_total": 166.99
-          },
-          {
-            "item_id": "v1|307193256421|0",
-            "seller": "rarewaves-outlet",
-            "image": "https://i.ebayimg.com/images/g/PlcAAeSwJoNrBiXr/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/307193256421",
-            "title": "LEGO Disney Pixar Fermalibri di Slinky Toy Story 43301",
-            "declared_condition": "new",
-            "item_price": 243.38,
-            "shipping": 0.0,
-            "listed_total": 243.38
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 5
-        },
-        "query_aliases": [
-          "LEGO Disney Pixar Toy Story Slinky Dog Bookends 43301"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "lego",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "LEGO 43301",
-        "observed_at": "2026-11-30T13:39:42+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 25,
-        "seller_count": 25,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 3,
-        "confidence": "limited",
-        "wide_spread": true,
-        "competition_low": 96.74,
-        "competition_high": 243.38,
-        "estimated_resale": 93.83,
-        "estimated_range": [
-          87.06,
-          96.74
-        ],
-        "suggested_listing": 96.73,
-        "quick_sale_model": 87.06,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": [
-          139.99,
-          139.99
-        ],
-        "discount_overlap": true,
-        "discount_note": "Same promotion or equally cheap competition exists; no exclusive edge implied",
-        "advertised_discount_competitors": 1,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 99.0,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": -26.42,
-        "max_landed_buy": 51.84,
-        "max_item_buy": null,
-        "delivery_headroom": -47.16,
-        "fees": 13.15,
-        "outbound_postage": 4.79,
-        "packaging": 0.5,
-        "returns_allowance": 2.81,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": true,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 84.44,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 58.85,
-        "signal": "ABOVE BUDGET \u2014 WATCH ONLY",
-        "checks": [
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "ABOVE BUDGET \u2014 WATCH ONLY; no purchase approval",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|840178462177|0",
-            "seller": "taintedspirit",
-            "image": "https://i.ebayimg.com/images/g/ToAAAeSwTUhrDU1j/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/840178462177",
-            "title": "LEGO Disney Pixar Toy Story 43301 Slinky Dog Bookends Brand New & Sealed",
-            "declared_condition": "new",
-            "item_price": 89.1,
-            "shipping": 7.64,
-            "listed_total": 96.74,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|336899031550|0",
-            "seller": "a.brow-660",
-            "image": "https://i.ebayimg.com/images/g/rdUAAeSwAbVq-ewV/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/336899031550",
-            "title": "LEGO Disney Pixar Toy Story 43301 slinky book ends",
-            "declared_condition": "new",
-            "item_price": 94.3,
-            "shipping": 5.99,
-            "listed_total": 100.29,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|287733504044|0",
-            "seller": "livinglife2thefull13",
-            "image": "https://i.ebayimg.com/images/g/ig4AAeSwI0xq-uWo/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287733504044",
-            "title": "LEGO Disney Toy Story 43301 Woody & RC Bookends Set 1311 PCS 18+ (2024)",
-            "declared_condition": "new",
-            "item_price": 99.5,
-            "shipping": 5.99,
-            "listed_total": 105.49,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|800935444822|0",
-            "seller": "ar_tin329",
-            "image": "https://i.ebayimg.com/images/g/-tQAAeSwhK9q~gbp/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/800935444822",
-            "title": "LEGO Disney: Toy Story Slinky Dog Bookends (43301) Brand New & Sealed",
-            "declared_condition": "new",
-            "item_price": 104.99,
-            "shipping": 4.52,
-            "listed_total": 109.51,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|820031106174|0",
-            "seller": "jadbrow-472",
-            "image": "https://i.ebayimg.com/images/g/pe4AAeSwfPFqiErL/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820031106174",
-            "title": "LEGO Disney Toy Story 43301 Bookends Set 1311 pcs 18+ Woody Slinky Dog",
-            "declared_condition": "new",
-            "item_price": 103.66,
-            "shipping": 5.99,
-            "listed_total": 109.65,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|880014430393|0",
-            "seller": "gwkelm",
-            "image": "https://i.ebayimg.com/images/g/8WsAAeSwc9hqzmUa/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/880014430393",
-            "title": "LEGO Disney Toy Story 4 Woody & RC Bookends 43301 147pcs Boxed",
-            "declared_condition": "new",
-            "item_price": 104.69,
-            "shipping": 5.99,
-            "listed_total": 110.68,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|336645256923|0",
-            "seller": "markmcl20",
-            "image": "https://i.ebayimg.com/images/g/KMEAAeSwiwRqDrU6/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/336645256923",
-            "title": "LEGO Disney Toy Story - Slinky Dog Bookends Display Set (43301) New & Sealed",
-            "declared_condition": "new",
-            "item_price": 114.95,
-            "shipping": 0.0,
-            "listed_total": 114.95,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|168817597040|0",
-            "seller": "true_toys",
-            "image": "https://i.ebayimg.com/images/g/7zoAAeSwYG9qcJ7D/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168817597040",
-            "title": "LEGO Toy Story Slinky Dog Bookends Buildable Construction Set 43301",
-            "declared_condition": "new",
-            "item_price": 117.49,
-            "shipping": 0.0,
-            "listed_total": 117.49,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|880119910481|0",
-            "seller": "jayjay8717",
-            "image": "https://i.ebayimg.com/images/g/FawAAeSwRexq-dC0/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/880119910481",
-            "title": "LEGO Disney Pixar Toy Story 43301 Slinky Dog Bookends NEW SEALED 1311 Pieces",
-            "declared_condition": "new",
-            "item_price": 109.89,
-            "shipping": 9.67,
-            "listed_total": 119.56,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|377582825162|0",
-            "seller": "demiantony1456",
-            "image": "https://i.ebayimg.com/images/g/nZYAAeSw6QNq1k~x/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377582825162",
-            "title": "LEGO Disney Toy Story Woody & RC Bookends 43301 1311pcs 18+ Boxed",
-            "declared_condition": "new",
-            "item_price": 115.1,
-            "shipping": 6.76,
-            "listed_total": 121.86,
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": true,
-        "title": "LEGO Disney Pixar Toy Story Slinky Dog Bookends 43301",
-        "query": "LEGO 43301",
-        "kind": "active_ask",
-        "listing": 96.73,
-        "observed_at": "2026-11-30T13:39:42+00:00",
-        "valid_until": "2026-11-30T19:39:42+00:00",
-        "sources": [
-          "https://www.ebay.co.uk/itm/840178462177",
-          "https://www.ebay.co.uk/itm/336899031550",
-          "https://www.ebay.co.uk/itm/287733504044",
-          "https://www.ebay.co.uk/itm/800935444822",
-          "https://www.ebay.co.uk/itm/820031106174",
-          "https://www.ebay.co.uk/itm/880014430393",
-          "https://www.ebay.co.uk/itm/336645256923",
-          "https://www.ebay.co.uk/itm/168817597040",
-          "https://www.ebay.co.uk/itm/880119910481",
-          "https://www.ebay.co.uk/itm/377582825162"
-        ],
-        "comparators": [
-          [
-            "https://www.ebay.co.uk/itm/840178462177",
-            "LEGO Disney Pixar Toy Story 43301 Slinky Dog Bookends Brand New & Sealed",
-            96.74,
-            7.64,
-            89.1,
-            "taintedspirit"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/336899031550",
-            "LEGO Disney Pixar Toy Story 43301 slinky book ends",
-            100.29,
-            5.99,
-            94.3,
-            "a.brow-660"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/287733504044",
-            "LEGO Disney Toy Story 43301 Woody & RC Bookends Set 1311 PCS 18+ (2024)",
-            105.49,
-            5.99,
-            99.5,
-            "livinglife2thefull13"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/800935444822",
-            "LEGO Disney: Toy Story Slinky Dog Bookends (43301) Brand New & Sealed",
-            109.51,
-            4.52,
-            104.99,
-            "ar_tin329"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/820031106174",
-            "LEGO Disney Toy Story 43301 Bookends Set 1311 pcs 18+ Woody Slinky Dog",
-            109.65,
-            5.99,
-            103.66,
-            "jadbrow-472"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/880014430393",
-            "LEGO Disney Toy Story 4 Woody & RC Bookends 43301 147pcs Boxed",
-            110.68,
-            5.99,
-            104.69,
-            "gwkelm"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/336645256923",
-            "LEGO Disney Toy Story - Slinky Dog Bookends Display Set (43301) New & Sealed",
-            114.95,
-            0.0,
-            114.95,
-            "markmcl20"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/168817597040",
-            "LEGO Toy Story Slinky Dog Bookends Buildable Construction Set 43301",
-            117.49,
-            0.0,
-            117.49,
-            "true_toys"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/880119910481",
-            "LEGO Disney Pixar Toy Story 43301 Slinky Dog Bookends NEW SEALED 1311 Pieces",
-            119.56,
-            9.67,
-            109.89,
-            "jayjay8717"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/377582825162",
-            "LEGO Disney Toy Story Woody & RC Bookends 43301 1311pcs 18+ Boxed",
-            121.86,
-            6.76,
-            115.1,
-            "demiantony1456"
-          ]
-        ],
-        "category": "lego"
-      }
-    },
-    {
       "title": "LEGO Editions FIFA World Cup Official Trophy 43020",
       "url": "https://www.hotukdeals.com/deals/lego-editions-fifa-world-cup-official-trophy-43020-5051944",
       "policy_key": "5a62cc07f3119484b223f132",
@@ -11914,8 +11909,8 @@
       "item_price": 110.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/KQ0GN/5051944_1/re/300x300/qt/55/5051944_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/KQ0GN/5051944_1/re/300x300/qt/55/5051944_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KQ0GN/5051944_1/re/150x150/qt/55/5051944_1.jpg"
@@ -12991,8 +12986,8 @@
       "item_price": 124.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/300x300/qt/55/5052717_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/300x300/qt/55/5052717_1.jpg",
         "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/150x150/qt/55/5052717_1.jpg"
@@ -13225,7 +13220,7 @@
         "listed_total_low": 20.99,
         "listed_total_p25": 21.38,
         "listed_total_median": 21.77,
-        "listed_total_p75": 23.29,
+        "listed_total_p75": 23.285,
         "listed_total_high": 24.8,
         "status": "indicative_only",
         "warnings": [
@@ -13253,7 +13248,8 @@
             "declared_condition": "new",
             "item_price": 20.99,
             "shipping": 0.0,
-            "listed_total": 20.99
+            "listed_total": 20.99,
+            "observed_at": "2026-11-30T16:34:14+00:00"
           },
           {
             "item_id": "v1|227449017068|0",
@@ -13275,7 +13271,8 @@
             "declared_condition": "new",
             "item_price": 21.77,
             "shipping": 0.0,
-            "listed_total": 21.77
+            "listed_total": 21.77,
+            "observed_at": "2026-11-30T16:34:14+00:00"
           },
           {
             "item_id": "v1|920176021682|0",
@@ -13297,12 +13294,15 @@
             "declared_condition": "new",
             "item_price": 24.8,
             "shipping": 0.0,
-            "listed_total": 24.8
+            "listed_total": 24.8,
+            "observed_at": "2026-11-30T16:34:14+00:00"
           }
         ],
         "rejected": {
           "identity_or_condition": 4
         },
+        "canonicalized_at": "2026-11-30T17:06:57+00:00",
+        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Dementium The Ward - PS5"
         ]
@@ -13406,6 +13406,7 @@
             "item_price": 20.99,
             "shipping": 0.0,
             "listed_total": 20.99,
+            "observed_at": "2026-11-30T16:34:14+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -13429,6 +13430,7 @@
             "item_price": 21.77,
             "shipping": 0.0,
             "listed_total": 21.77,
+            "observed_at": "2026-11-30T16:34:14+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -13452,6 +13454,7 @@
             "item_price": 24.8,
             "shipping": 0.0,
             "listed_total": 24.8,
+            "observed_at": "2026-11-30T16:34:14+00:00",
             "same_acquisition_promotion": false
           }
         ]
@@ -13496,348 +13499,6 @@
           ]
         ],
         "category": "gaming"
-      }
-    },
-    {
-      "title": "Rise of the Ronin - PS5 (Free C&C)",
-      "url": "https://www.hotukdeals.com/deals/rise-of-the-ronin-ps5-5045036",
-      "policy_key": "b62d321c9ca7aa381b05da9c",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Currys",
-      "item_price": 19.97,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/yFhAi/5045036_1/re/150x150/qt/55/5045036_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/rise-of-the-ronin-ps5-5045036",
-      "landed_cost": null,
-      "breakeven_sell": 27.92,
-      "sell_for_minimum_profit": 37.37,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-11-24T08:40:39+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Rise+of+the+Ronin&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "rise of the ronin ps5",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T11:00:44+00:00",
-        "date": "2026-11-30",
-        "sample_count": 4,
-        "listed_total_low": 25.0,
-        "listed_total_p25": 30.64,
-        "listed_total_median": 35.405,
-        "listed_total_p75": 40.215,
-        "listed_total_high": 45.99,
-        "status": "wide_spread",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
-          "Wide spread: variants/outliers may remain; no values silently discarded."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|287637467462|0",
-            "seller": "cjh166",
-            "image": "https://i.ebayimg.com/images/g/Vy8AAeSwCbtqyPJ2/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287637467462",
-            "title": "PS5 Rise of the Ronin",
-            "declared_condition": "new",
-            "item_price": 25.0,
-            "shipping": 0.0,
-            "listed_total": 25.0,
-            "observed_at": "2026-11-30T11:00:44+00:00"
-          },
-          {
-            "item_id": "v1|267665702445|0",
-            "seller": "matt6t9",
-            "image": "https://i.ebayimg.com/images/g/VAMAAeSwLUpqAKQC/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267665702445",
-            "title": "Rise of the Ronin (PS5) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 29.82,
-            "shipping": 2.7,
-            "listed_total": 32.52,
-            "observed_at": "2026-11-30T11:00:44+00:00"
-          },
-          {
-            "item_id": "v1|860152930074|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/xxUAAeSwpj5q~LSm/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860152930074",
-            "title": "Rise of the Ronin (PS5) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 38.29,
-            "shipping": 0.0,
-            "listed_total": 38.29,
-            "observed_at": "2026-11-30T11:00:44+00:00"
-          },
-          {
-            "item_id": "v1|287647161627|0",
-            "seller": "gameraiduk",
-            "image": "https://i.ebayimg.com/images/g/UBoAAeSwOPZqYOoW/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287647161627",
-            "title": "Rise of the Ronin - PS5 - Brand New Sealed",
-            "declared_condition": "new",
-            "item_price": 45.99,
-            "shipping": 0.0,
-            "listed_total": 45.99,
-            "observed_at": "2026-11-30T11:00:44+00:00"
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 20
-        },
-        "canonicalized_at": "2026-11-30T16:31:32+00:00",
-        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
-        "query_aliases": [
-          "Rise of the Ronin - PS5 (Free C&C)"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "gaming",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "rise of the ronin ps5",
-        "observed_at": "2026-11-30T11:00:44+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 4,
-        "seller_count": 4,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 1,
-        "confidence": "low",
-        "wide_spread": true,
-        "competition_low": 25.0,
-        "competition_high": 45.99,
-        "estimated_resale": 24.25,
-        "estimated_range": [
-          22.5,
-          25.0
-        ],
-        "suggested_listing": 24.99,
-        "quick_sale_model": 22.5,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": false,
-        "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 19.97,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": -3.11,
-        "max_landed_buy": 8.86,
-        "max_item_buy": null,
-        "delivery_headroom": -11.11,
-        "fees": 3.46,
-        "outbound_postage": 2.7,
-        "packaging": 0.5,
-        "returns_allowance": 0.73,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 21.82,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 6.86,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|287637467462|0",
-            "seller": "cjh166",
-            "image": "https://i.ebayimg.com/images/g/Vy8AAeSwCbtqyPJ2/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287637467462",
-            "title": "PS5 Rise of the Ronin",
-            "declared_condition": "new",
-            "item_price": 25.0,
-            "shipping": 0.0,
-            "listed_total": 25.0,
-            "observed_at": "2026-11-30T11:00:44+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|267665702445|0",
-            "seller": "matt6t9",
-            "image": "https://i.ebayimg.com/images/g/VAMAAeSwLUpqAKQC/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267665702445",
-            "title": "Rise of the Ronin (PS5) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 29.82,
-            "shipping": 2.7,
-            "listed_total": 32.52,
-            "observed_at": "2026-11-30T11:00:44+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|860152930074|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/xxUAAeSwpj5q~LSm/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860152930074",
-            "title": "Rise of the Ronin (PS5) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 38.29,
-            "shipping": 0.0,
-            "listed_total": 38.29,
-            "observed_at": "2026-11-30T11:00:44+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|287647161627|0",
-            "seller": "gameraiduk",
-            "image": "https://i.ebayimg.com/images/g/UBoAAeSwOPZqYOoW/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287647161627",
-            "title": "Rise of the Ronin - PS5 - Brand New Sealed",
-            "declared_condition": "new",
-            "item_price": 45.99,
-            "shipping": 0.0,
-            "listed_total": 45.99,
-            "observed_at": "2026-11-30T11:00:44+00:00",
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "low_price_not_supported"
       }
     },
     {
@@ -14089,7 +13750,7 @@
         "rejected": {
           "identity_or_condition": 9
         },
-        "canonicalized_at": "2026-11-30T16:31:32+00:00",
+        "canonicalized_at": "2026-11-30T17:06:57+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Yakuza Kiwami 3 & Dark Ties (PS5)"
@@ -14540,7 +14201,7 @@
         "rejected": {
           "identity_or_condition": 3
         },
-        "canonicalized_at": "2026-11-30T16:31:32+00:00",
+        "canonicalized_at": "2026-11-30T17:06:57+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "LEGO Batman: Legacy of The Dark Knight Standard Edition - PS5"
@@ -14899,7 +14560,7 @@
         "rejected": {
           "identity_or_condition": 42
         },
-        "canonicalized_at": "2026-11-30T16:31:32+00:00",
+        "canonicalized_at": "2026-11-30T17:06:57+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "007 First Light PS5 - w/Code (Free C&C)"
@@ -15231,6 +14892,44 @@
       }
     },
     {
+      "title": "Warrior Cats Clans of the Forest (PS5)",
+      "url": "https://www.ebay.co.uk/itm/227578480150",
+      "policy_key": "89a5bfba56a82861cd6f6f34",
+      "category": "gaming",
+      "source": "ebay_browse",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "eBay",
+      "item_price": 40.25,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://i.ebayimg.com/images/g/V4sAAeSwgIRrCpEa/s-l225.jpg",
+      "image_basis": "Own Browse listing image",
+      "image_source_url": "https://www.ebay.co.uk/itm/227578480150",
+      "landed_cost": 40.25,
+      "breakeven_sell": 51.87,
+      "sell_for_minimum_profit": 70.88,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "landed",
+      "blockers": [
+        "No exact reviewed sold observations"
+      ],
+      "priority": 15,
+      "first_seen": "2026-11-30T17:10:00+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Warrior+Cats+Clans+of+the+Forest+%28PS5%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "Lego Creator 31134 3-in-1 Space Shuttle | Free C&C",
       "url": "https://www.hotukdeals.com/deals/lego-creator-31134-3-in-1-space-shuttle-free-cc-5048365",
       "policy_key": "d07b23600c376eb2c7c85f60",
@@ -15421,8 +15120,8 @@
       "item_price": 7.69,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/300x300/qt/55/5051341_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/300x300/qt/55/5051341_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/150x150/qt/55/5051341_1.jpg"
@@ -15625,29 +15324,34 @@
       }
     },
     {
-      "title": "New Era NFL Pullover Hoodies - Various Teams / Sizes - From \u00a39.50 - \u00a315 - eg. Atlanta Falcons (Small)",
-      "url": "https://www.hotukdeals.com/deals/new-era-nfl-pullover-hoodies-various-teams-sizes-from-ps650-ps15-5052728",
-      "policy_key": "db52a18f07b07671a72bf312",
-      "category": "sportswear",
+      "title": "LEGO City Police Prisoner Transport Van Toy 60479 - With Code",
+      "url": "https://www.hotukdeals.com/deals/lego-city-police-prisoner-transport-van-toy-60479-ps1079-5047304",
+      "policy_key": "373ca443d02d89ebd50204ad",
+      "category": "lego",
       "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
+      "price_basis": null,
       "identity_evidence": [],
       "primary_offer_status": null,
       "secondary_offer_note": null,
       "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 9.5,
-      "image_status": null,
-      "image_verified_url": null,
+      "merchant": "Very",
+      "item_price": 10.79,
+      "image_status": "pending_photo",
+      "image_verified_url": "",
       "image_verified_until": null,
       "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/1BK6M/5052728_1/re/150x150/qt/55/5052728_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/new-era-nfl-pullover-hoodies-various-teams-sizes-from-ps650-ps15-5052728",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/rfVbX/5047304_1/re/300x300/qt/55/5047304_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/rfVbX/5047304_1/re/150x150/qt/55/5047304_1.jpg",
+        "https://i.ebayimg.com/images/g/tZIAAeSwvnpqdeBm/s-l225.jpg",
+        "https://i.ebayimg.com/images/g/kogAAeSwIuxq~cuq/s-l225.jpg"
+      ],
+      "thumb": "",
+      "image_basis": "",
+      "image_source_url": "",
       "landed_cost": null,
-      "breakeven_sell": 16.42,
-      "sell_for_minimum_profit": 26.14,
+      "breakeven_sell": 19.83,
+      "sell_for_minimum_profit": 29.41,
       "outbound_transport_status": "configured rate; verify acceptance",
       "cost_basis": "item-only lower bound; delivery unknown",
       "blockers": [
@@ -15655,9 +15359,9 @@
         "Inbound delivery unknown"
       ],
       "priority": 10,
-      "first_seen": "2026-11-30T16:34:12+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=New+Era+NFL+Pullover+Hoodies&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
+      "first_seen": "2026-11-25T23:39:20+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+City+Police+Prisoner+Transport+Van+Toy+60479&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -15852,8 +15556,8 @@
       "item_price": 12.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/150x150/qt/55/5052147_1.jpg"
@@ -16114,8 +15818,8 @@
       "item_price": 13.67,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/150x150/qt/55/5051588_1.jpg"
@@ -16591,8 +16295,8 @@
       "item_price": 14.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/150x150/qt/55/5051993_1.jpg"
@@ -16677,8 +16381,8 @@
       "item_price": 15.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/150x150/qt/55/5051994_1.jpg"
@@ -16851,8 +16555,8 @@
       "item_price": 20.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/300x300/qt/55/5051801_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/300x300/qt/55/5051801_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/150x150/qt/55/5051801_1.jpg"
@@ -16893,8 +16597,8 @@
       "item_price": 20.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/300x300/qt/55/5051344_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/300x300/qt/55/5051344_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/150x150/qt/55/5051344_1.jpg"
@@ -16935,13 +16639,11 @@
       "item_price": 20.3,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/150x150/qt/55/5047792_1.jpg",
-        "https://i.ebayimg.com/images/g/BC0AAeSwpypozAH~/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/Ei0AAOSwGzhng9TX/s-l225.jpg"
+        "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/150x150/qt/55/5047792_1.jpg"
       ],
       "thumb": "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
       "image_basis": "Own offer/feed product image",
@@ -16979,8 +16681,8 @@
       "item_price": 21.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/150x150/qt/55/5052119_1.jpg"
@@ -17104,8 +16806,8 @@
       "item_price": 22.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/300x300/qt/55/5051401_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/300x300/qt/55/5051401_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/150x150/qt/55/5051401_1.jpg",
@@ -17278,8 +16980,8 @@
       "item_price": 24.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/300x300/qt/55/5051350_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/300x300/qt/55/5051350_1.jpg",
         "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/150x150/qt/55/5051350_1.jpg",
@@ -17322,8 +17024,8 @@
       "item_price": 24.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/300x300/qt/55/5052624_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/300x300/qt/55/5052624_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/150x150/qt/55/5052624_1.jpg"
@@ -17400,8 +17102,8 @@
       "item_price": 26.63,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/04xmc/5047544_1/re/300x300/qt/55/5047544_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/04xmc/5047544_1/re/300x300/qt/55/5047544_1.jpg",
         "https://images.hotukdeals.com/threads/raw/2Qv74/5049821_1/re/300x300/qt/55/5049821_1.jpg",
@@ -17444,8 +17146,8 @@
       "item_price": 27.42,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/150x150/qt/55/5049252_1.jpg"
@@ -17530,8 +17232,8 @@
       "item_price": 27.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/300x300/qt/55/5051348_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/300x300/qt/55/5051348_1.jpg",
         "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/150x150/qt/55/5051348_1.jpg",
@@ -17660,8 +17362,8 @@
       "item_price": 29.4,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/150x150/qt/55/5047783_1.jpg",
@@ -17748,8 +17450,8 @@
       "item_price": 30.23,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/150x150/qt/55/5051873_1.jpg"
@@ -17790,8 +17492,8 @@
       "item_price": 30.37,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
         "https://images.hotukdeals.com/threads/raw/49tbU/5050238_1/re/300x300/qt/55/5050238_1.jpg",
@@ -18162,8 +17864,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/300x300/qt/55/5052199_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/300x300/qt/55/5052199_1.jpg",
         "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/150x150/qt/55/5052199_1.jpg"
@@ -18204,8 +17906,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/300x300/qt/55/5051521_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/300x300/qt/55/5051521_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/150x150/qt/55/5051521_1.jpg"
@@ -18246,8 +17948,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/150x150/qt/55/5052636_1.jpg",
@@ -18332,8 +18034,8 @@
       "item_price": 36.26,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/150x150/qt/55/5052636_1.jpg"
@@ -18599,8 +18301,8 @@
       "item_price": 37.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/300x300/qt/55/5051360_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/300x300/qt/55/5051360_1.jpg",
         "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/150x150/qt/55/5051360_1.jpg",
@@ -18643,8 +18345,8 @@
       "item_price": 39.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lV0Np/5046611_1/re/300x300/qt/55/5046611_1.jpg",
@@ -18775,8 +18477,8 @@
       "item_price": 39.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/150x150/qt/55/5051477_1.jpg",
@@ -18907,8 +18609,8 @@
       "item_price": 39.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
         "https://images.hotukdeals.com/threads/raw/8PChE/5046766_1/re/300x300/qt/55/5046766_1.jpg",
@@ -18995,8 +18697,8 @@
       "item_price": 40.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/300x300/qt/55/5051410_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/300x300/qt/55/5051410_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/150x150/qt/55/5051410_1.jpg",
@@ -19078,8 +18780,8 @@
       "item_price": 43.85,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/300x300/qt/55/5045323_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/300x300/qt/55/5045323_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/150x150/qt/55/5045323_1.jpg"
@@ -19245,8 +18947,8 @@
       "item_price": 45.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/150x150/qt/55/5052325_1.jpg",
@@ -19333,8 +19035,8 @@
       "item_price": 49.16,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/300x300/qt/55/5045326_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/300x300/qt/55/5045326_1.jpg",
         "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/150x150/qt/55/5045326_1.jpg"
@@ -19419,8 +19121,8 @@
       "item_price": 49.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KPd21/5049023_1/re/300x300/qt/55/5049023_1.jpg",
@@ -19463,8 +19165,8 @@
       "item_price": 53.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
         "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/150x150/qt/55/5051796_1.jpg",
@@ -19537,45 +19239,6 @@
       }
     },
     {
-      "title": "ADIDAS WOMENS JAPAN DECON SHOES - VARIOUS COLOURS",
-      "url": "https://www.hotukdeals.com/deals/adidas-womens-japan-decon-shoes-various-colours-5052750",
-      "policy_key": "d3ad38d5df74c8f2902453d8",
-      "category": "trainers",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Adidas",
-      "item_price": 55.0,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/MICSz/5052750_1/re/150x150/qt/55/5052750_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/adidas-womens-japan-decon-shoes-various-colours-5052750",
-      "landed_cost": null,
-      "breakeven_sell": 72.3,
-      "sell_for_minimum_profit": 99.03,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-30T16:34:12+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=ADIDAS+WOMENS+JAPAN+DECON+SHOES&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "LEGO City Passenger Aeroplane 60367",
       "url": "https://www.hotukdeals.com/deals/lego-city-passenger-aeroplane-60367-5047987",
       "policy_key": "679dfa34e856e489f57ccf09",
@@ -19634,8 +19297,8 @@
       "item_price": 56.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/300x300/qt/55/5051758_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/300x300/qt/55/5051758_1.jpg",
         "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/150x150/qt/55/5051758_1.jpg"
@@ -19720,8 +19383,8 @@
       "item_price": 61.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/300x300/qt/55/5045330_1.jpg",
-      "image_verified_until": "2026-11-30T16:54:17.543521+00:00",
-      "image_checked_at": "2026-11-30T16:34:17.543521+00:00",
+      "image_verified_until": "2026-11-30T17:30:06.481463+00:00",
+      "image_checked_at": "2026-11-30T17:10:06.481463+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/300x300/qt/55/5045330_1.jpg",
         "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/150x150/qt/55/5045330_1.jpg"
@@ -19915,8 +19578,8 @@
       "item_price": 3.75,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/300x300/qt/55/5052524_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/300x300/qt/55/5052524_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/150x150/qt/55/5052524_1.jpg"
@@ -19957,8 +19620,8 @@
       "item_price": 3.75,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/300x300/qt/55/5052561_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/300x300/qt/55/5052561_1.jpg",
         "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/150x150/qt/55/5052561_1.jpg"
@@ -20134,7 +19797,34 @@
       "priority": 0,
       "first_seen": "2026-11-23T18:39:58+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Mafia%3A+The+Old+Country&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
+      "ask_status": "no_exact_shipped_samples",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "mafia the old country over xbox series x",
+        "category": "gaming",
+        "name_terms": [],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-11-30T17:10:02+00:00",
+        "date": "2026-11-30",
+        "sample_count": 0,
+        "listed_total_low": null,
+        "listed_total_p25": null,
+        "listed_total_median": null,
+        "listed_total_p75": null,
+        "listed_total_high": null,
+        "status": "no_exact_shipped_samples",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+        ],
+        "offers": [],
+        "rejected": {},
+        "query_aliases": [
+          "Mafia: The Old Country - Xbox Series X (Free C&C over \u00a330)"
+        ]
+      },
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -21980,6 +21670,45 @@
       "priority": 0,
       "first_seen": "2026-11-25T22:32:53+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Commandos+Origins+Deluxe+Edition+%28Xbox+Series+X%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Rise of the Ronin - PS5 (Free C&C)",
+      "url": "https://www.hotukdeals.com/deals/rise-of-the-ronin-ps5-5045036",
+      "policy_key": "b62d321c9ca7aa381b05da9c",
+      "category": "gaming",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Currys",
+      "item_price": 19.97,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/yFhAi/5045036_1/re/150x150/qt/55/5045036_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/rise-of-the-ronin-ps5-5045036",
+      "landed_cost": null,
+      "breakeven_sell": 27.92,
+      "sell_for_minimum_profit": 37.37,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-11-24T08:40:39+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Rise+of+the+Ronin&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
@@ -24508,45 +24237,6 @@
       }
     },
     {
-      "title": "Super Robot Wars T (Import with English) - Nintendo Switch Game - With Code",
-      "url": "https://www.hotukdeals.com/deals/super-robot-wars-t-import-with-english-nintendo-switch-5051912",
-      "policy_key": "ed3df0110795c905c98637ac",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Rarewaves",
-      "item_price": 32.88,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/MQmLF/5051912_1/re/150x150/qt/55/5051912_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/super-robot-wars-t-import-with-english-nintendo-switch-5051912",
-      "landed_cost": null,
-      "breakeven_sell": 43.16,
-      "sell_for_minimum_profit": 58.7,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-11-29T21:33:37+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Super+Robot+Wars+T+%28Import+with+English%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "Moncler Pour Homme Eau De Parfum 150ml / 60ml (\u00a329.99)",
       "url": "https://www.hotukdeals.com/deals/moncler-pour-homme-eau-de-parfum-150ml-ps3299-60ml-ps2999-5051809",
       "policy_key": "296abeb203d97eb6046ae549",
@@ -26879,8 +26569,8 @@
       "item_price": 45.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/300x300/qt/55/5052123_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/300x300/qt/55/5052123_1.jpg",
         "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/150x150/qt/55/5052123_1.jpg"
@@ -28118,6 +27808,45 @@
       }
     },
     {
+      "title": "ADIDAS Women's Japan Decon Shoes - Various Colours (Free Delivery for Members)",
+      "url": "https://www.hotukdeals.com/deals/adidas-womens-japan-decon-shoes-various-colours-5052750",
+      "policy_key": "d3ad38d5df74c8f2902453d8",
+      "category": "trainers",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Adidas",
+      "item_price": 55.0,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/MICSz/5052750_1/re/150x150/qt/55/5052750_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/adidas-womens-japan-decon-shoes-various-colours-5052750",
+      "landed_cost": null,
+      "breakeven_sell": 72.3,
+      "sell_for_minimum_profit": 99.03,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-11-30T16:34:12+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=ADIDAS+Women%27s+Japan+Decon+Shoes&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "Givenchy Gentleman Reserve Privee Eau De Parfum 100ml Gift Set & Face Mask (in app only with code)",
       "url": "https://www.hotukdeals.com/deals/givenchy-gentleman-reserve-privee-eau-de-parfum-gift-set-100ml-face-mask-with-code-5050997",
       "policy_key": "150e6df36b734bc27fbeae93",
@@ -28877,7 +28606,7 @@
         "identity": {
           "condition": "new"
         },
-        "observed_at": "2026-11-30T11:00:47+00:00",
+        "observed_at": "2026-11-30T17:10:05+00:00",
         "date": "2026-11-30",
         "sample_count": 0,
         "listed_total_low": null,
@@ -29457,8 +29186,8 @@
       "item_price": 90.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/300x300/qt/55/5052132_1.jpg",
-      "image_verified_until": "2026-11-30T16:51:44.105224+00:00",
-      "image_checked_at": "2026-11-30T16:31:44.105224+00:00",
+      "image_verified_until": "2026-11-30T17:27:09.790520+00:00",
+      "image_checked_at": "2026-11-30T17:07:09.790520+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/300x300/qt/55/5052132_1.jpg",
         "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/150x150/qt/55/5052132_1.jpg"
