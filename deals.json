@@ -24,7 +24,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-18T21:18:56+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T22:24:43+00:00",
       "valid_until": "2026-12-01T04:24:43+00:00",
       "competition_low": 25.99,
@@ -117,7 +117,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-07T21:54:26+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T22:59:07+00:00",
       "valid_until": "2026-12-01T04:59:07+00:00",
       "competition_low": 44.19,
@@ -196,7 +196,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-20T09:56:42+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T20:03:58+00:00",
       "valid_until": "2026-12-01T02:03:58+00:00",
       "competition_low": 28.26,
@@ -289,7 +289,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-07T21:54:26+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T20:38:06+00:00",
       "valid_until": "2026-12-01T02:38:06+00:00",
       "competition_low": 140.79,
@@ -368,7 +368,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-07T21:54:26+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:12:52+00:00",
       "valid_until": "2026-12-01T03:12:52+00:00",
       "competition_low": 38.35,
@@ -440,7 +440,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-07T21:54:26+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:48:14+00:00",
       "valid_until": "2026-12-01T03:48:14+00:00",
       "competition_low": 19.96,
@@ -533,7 +533,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-22T07:29:18+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:48:14+00:00",
       "valid_until": "2026-12-01T03:48:14+00:00",
       "competition_low": 95.0,
@@ -549,7 +549,7 @@
       "cost_basis": "Configured business fees/postage/packaging/returns, not an actual parcel quote. Financial search ceiling only; not purchase approval.",
       "lowest_detail": {
         "item_id": "v1|366573418864|0",
-        "observed_at": "2026-11-30T22:59:07+00:00",
+        "observed_at": "2026-11-30T23:33:54+00:00",
         "status": "verified_fields",
         "reasons": [],
         "gtin": null,
@@ -741,7 +741,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-19T23:50:02+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T22:24:43+00:00",
       "valid_until": "2026-12-01T04:24:43+00:00",
       "competition_low": 66.04,
@@ -757,7 +757,7 @@
       "cost_basis": "Configured business fees/postage/packaging/returns, not an actual parcel quote. Financial search ceiling only; not purchase approval.",
       "lowest_detail": {
         "item_id": "v1|940124535804|0",
-        "observed_at": "2026-11-30T22:59:07+00:00",
+        "observed_at": "2026-11-30T23:33:54+00:00",
         "status": "conflict",
         "reasons": [
           "style-colour code mismatch",
@@ -940,7 +940,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-18T14:31:09+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T22:59:07+00:00",
       "valid_until": "2026-12-01T04:59:07+00:00",
       "competition_low": 63.8,
@@ -955,7 +955,7 @@
       "cost_basis": "Configured business fees/postage/packaging/returns, not an actual parcel quote. Financial search ceiling only; not purchase approval.",
       "lowest_detail": {
         "item_id": "v1|800699196363|0",
-        "observed_at": "2026-11-30T22:59:07+00:00",
+        "observed_at": "2026-11-30T23:33:54+00:00",
         "status": "verified_fields",
         "reasons": [],
         "gtin": null,
@@ -1177,9 +1177,9 @@
         "name_terms": []
       },
       "first_seen": "2026-11-08T08:02:34+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
-      "observed_at": "2026-11-30T20:38:06+00:00",
-      "valid_until": "2026-12-01T02:38:06+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
+      "observed_at": "2026-11-30T23:33:54+00:00",
+      "valid_until": "2026-12-01T05:33:54+00:00",
       "competition_low": 49.99,
       "estimated_resale": 48.49,
       "seller_count": 1,
@@ -1212,10 +1212,10 @@
           "seller": "southwestsport",
           "url": "https://www.ebay.co.uk/itm/327381493975",
           "delivered": 49.99,
-          "observed_at": "2026-11-30T20:38:06+00:00"
+          "observed_at": "2026-11-30T23:33:54+00:00"
         }
       ],
-      "last_research_at": "2026-11-30T20:38:06+00:00"
+      "last_research_at": "2026-11-30T23:33:54+00:00"
     },
     {
       "key": "browse-asks-v5:trainers:nike hj5996-003 uk 5.5:6c7db40182fc",
@@ -1241,7 +1241,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-07T23:05:51+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:12:52+00:00",
       "valid_until": "2026-12-01T03:12:52+00:00",
       "competition_low": 55.66,
@@ -1257,7 +1257,7 @@
       "cost_basis": "Configured business fees/postage/packaging/returns, not an actual parcel quote. Financial search ceiling only; not purchase approval.",
       "lowest_detail": {
         "item_id": "v1|336863771135|0",
-        "observed_at": "2026-11-30T22:59:07+00:00",
+        "observed_at": "2026-11-30T23:33:54+00:00",
         "status": "conflict",
         "reasons": [
           "style-colour code mismatch",
@@ -1487,9 +1487,9 @@
         "name_terms": []
       },
       "first_seen": "2026-11-07T21:54:26+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
-      "observed_at": "2026-11-30T19:27:16+00:00",
-      "valid_until": "2026-12-01T01:27:16+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
+      "observed_at": "2026-11-30T23:33:54+00:00",
+      "valid_until": "2026-12-01T05:33:54+00:00",
       "competition_low": 22.98,
       "estimated_resale": 22.29,
       "seller_count": 1,
@@ -1523,84 +1523,10 @@
           "seller": "cityedgelondon",
           "url": "https://www.ebay.co.uk/itm/407286356746",
           "delivered": 22.98,
-          "observed_at": "2026-11-30T19:27:16+00:00"
+          "observed_at": "2026-11-30T23:33:54+00:00"
         }
       ],
-      "last_research_at": "2026-11-30T19:27:16+00:00"
-    },
-    {
-      "key": "browse-asks-v5:lego:lego 31380:d0ce8ab4407e",
-      "category": "lego",
-      "query": "LEGO 31380",
-      "identity": {
-        "condition": "new"
-      },
-      "identity_snapshot": {
-        "category": "lego",
-        "query": "LEGO 31380",
-        "identity": {
-          "condition": "new"
-        },
-        "name_terms": [
-          "3in1",
-          "console",
-          "creator",
-          "gaming",
-          "retro"
-        ]
-      },
-      "first_seen": "2026-11-30T17:12:20+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
-      "observed_at": "2026-11-30T17:10:02+00:00",
-      "valid_until": "2026-11-30T23:10:02+00:00",
-      "competition_low": 14.13,
-      "estimated_resale": 13.7,
-      "seller_count": 41,
-      "low_supporting_sellers": 5,
-      "max_landed_buy": 0,
-      "target_status": "no_positive_ceiling",
-      "checks": [
-        "No positive Strong landed acquisition ceiling"
-      ],
-      "cost_basis": "Configured business fees/postage/packaging/returns, not an actual parcel quote. Financial search ceiling only; not purchase approval.",
-      "lowest_detail": null,
-      "sources": [
-        {
-          "item_id": "v1|128223582816|0",
-          "seller": "laureashwort_9",
-          "url": "https://www.ebay.co.uk/itm/128223582816",
-          "delivered": 14.13,
-          "observed_at": "2026-11-30T17:10:02+00:00"
-        },
-        {
-          "item_id": "v1|227519493130|0",
-          "seller": "yonli_79",
-          "url": "https://www.ebay.co.uk/itm/227519493130",
-          "delivered": 14.44,
-          "observed_at": "2026-11-30T17:10:02+00:00"
-        },
-        {
-          "item_id": "v1|377387485288|0",
-          "seller": "edgeb_14",
-          "url": "https://www.ebay.co.uk/itm/377387485288",
-          "delivered": 14.5,
-          "observed_at": "2026-11-30T17:10:02+00:00"
-        },
-        {
-          "item_id": "v1|377648494807|0",
-          "seller": "toyfindsuk",
-          "url": "https://www.ebay.co.uk/itm/377648494807",
-          "delivered": 14.99,
-          "observed_at": "2026-11-30T17:10:02+00:00"
-        },
-        {
-          "item_id": "v1|820315071745|0",
-          "seller": "orvil7642",
-          "url": "https://www.ebay.co.uk/itm/820315071745",
-          "delivered": 15.2,
-          "observed_at": "2026-11-30T17:10:02+00:00"
-        }
-      ]
+      "last_research_at": "2026-11-30T23:33:54+00:00"
     },
     {
       "key": "browse-asks-v5:lego:lego 43020:c4db3be8fad7",
@@ -1624,7 +1550,7 @@
         ]
       },
       "first_seen": "2026-11-29T22:44:57+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T17:45:30+00:00",
       "valid_until": "2026-11-30T23:45:30+00:00",
       "competition_low": 112.65,
@@ -1696,7 +1622,7 @@
         ]
       },
       "first_seen": "2026-11-30T17:47:14+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T17:45:27+00:00",
       "valid_until": "2026-11-30T23:45:27+00:00",
       "competition_low": 16.15,
@@ -1772,7 +1698,7 @@
         ]
       },
       "first_seen": "2026-11-30T18:22:19+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T18:20:27+00:00",
       "valid_until": "2026-12-01T00:20:27+00:00",
       "competition_low": 40.99,
@@ -1821,8 +1747,8 @@
           "observed_at": "2026-11-30T18:20:27+00:00"
         }
       ],
-      "last_search_at": "2026-11-30T21:48:24+00:00",
-      "last_search_sort": "price",
+      "last_search_at": "2026-11-30T23:34:04+00:00",
+      "last_search_sort": "newlyListed",
       "last_item_price_filter": 19.43
     },
     {
@@ -1841,7 +1767,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-30T18:56:39+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T18:55:08+00:00",
       "valid_until": "2026-12-01T00:55:08+00:00",
       "competition_low": 19.54,
@@ -1892,7 +1818,7 @@
         ]
       },
       "first_seen": "2026-11-30T18:56:39+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T18:55:08+00:00",
       "valid_until": "2026-12-01T00:55:08+00:00",
       "competition_low": 61.28,
@@ -1968,7 +1894,7 @@
         ]
       },
       "first_seen": "2026-11-30T00:29:45+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T19:30:30+00:00",
       "valid_until": "2026-12-01T01:30:30+00:00",
       "competition_low": 60.98,
@@ -2041,7 +1967,7 @@
         ]
       },
       "first_seen": "2026-11-30T19:32:49+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T19:30:27+00:00",
       "valid_until": "2026-12-01T01:30:27+00:00",
       "competition_low": 25.66,
@@ -2110,7 +2036,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-30T20:07:34+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T20:06:03+00:00",
       "valid_until": "2026-12-01T02:06:03+00:00",
       "competition_low": 46.3,
@@ -2170,7 +2096,7 @@
         ]
       },
       "first_seen": "2026-11-30T20:07:34+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T20:06:03+00:00",
       "valid_until": "2026-12-01T02:06:03+00:00",
       "competition_low": 30.08,
@@ -2244,7 +2170,7 @@
         ]
       },
       "first_seen": "2026-11-28T11:49:43+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T20:40:34+00:00",
       "valid_until": "2026-12-01T02:40:34+00:00",
       "competition_low": 105.0,
@@ -2313,7 +2239,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-30T20:42:18+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T20:40:31+00:00",
       "valid_until": "2026-12-01T02:40:31+00:00",
       "competition_low": 47.99,
@@ -2392,7 +2318,7 @@
         ]
       },
       "first_seen": "2026-11-30T20:42:18+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T20:40:31+00:00",
       "valid_until": "2026-12-01T02:40:31+00:00",
       "competition_low": 40.48,
@@ -2474,7 +2400,7 @@
         ]
       },
       "first_seen": "2026-11-30T21:17:08+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:15:19+00:00",
       "valid_until": "2026-12-01T03:15:19+00:00",
       "competition_low": 12.51,
@@ -2542,7 +2468,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-30T21:17:08+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:15:19+00:00",
       "valid_until": "2026-12-01T03:15:19+00:00",
       "competition_low": 31.48,
@@ -2622,7 +2548,7 @@
         ]
       },
       "first_seen": "2026-11-26T10:35:35+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:51:27+00:00",
       "valid_until": "2026-12-01T03:51:27+00:00",
       "competition_low": 109.65,
@@ -2690,7 +2616,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-30T21:53:49+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:51:24+00:00",
       "valid_until": "2026-12-01T03:51:24+00:00",
       "competition_low": 33.99,
@@ -2739,8 +2665,8 @@
           "observed_at": "2026-11-30T21:51:24+00:00"
         }
       ],
-      "last_search_at": "2026-11-30T22:24:54+00:00",
-      "last_search_sort": "price",
+      "last_search_at": "2026-11-30T23:34:04+00:00",
+      "last_search_sort": "newlyListed",
       "last_item_price_filter": 16.23
     },
     {
@@ -2769,7 +2695,7 @@
         ]
       },
       "first_seen": "2026-11-30T21:53:49+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T21:51:24+00:00",
       "valid_until": "2026-12-01T03:51:24+00:00",
       "competition_low": 37.36,
@@ -2840,7 +2766,7 @@
         ]
       },
       "first_seen": "2026-11-30T16:00:49+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T22:26:57+00:00",
       "valid_until": "2026-12-01T04:26:57+00:00",
       "competition_low": 181.86,
@@ -2880,7 +2806,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-30T22:28:31+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T22:26:55+00:00",
       "valid_until": "2026-12-01T04:26:55+00:00",
       "competition_low": 40.25,
@@ -2924,7 +2850,7 @@
         ]
       },
       "first_seen": "2026-11-30T22:28:31+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T22:26:55+00:00",
       "valid_until": "2026-12-01T04:26:55+00:00",
       "competition_low": 65.14,
@@ -2997,7 +2923,7 @@
         ]
       },
       "first_seen": "2026-11-30T23:03:18+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T23:01:30+00:00",
       "valid_until": "2026-12-01T05:01:30+00:00",
       "competition_low": 26.94,
@@ -3045,7 +2971,10 @@
           "delivered": 27.92,
           "observed_at": "2026-11-30T23:01:30+00:00"
         }
-      ]
+      ],
+      "last_search_at": "2026-11-30T23:34:04+00:00",
+      "last_search_sort": "price",
+      "last_item_price_filter": 8.05
     },
     {
       "key": "browse-asks-v5:gaming:xbox wireless controller forza horizon 6 limited edition:4f53cda18c2b",
@@ -3063,7 +2992,7 @@
         "name_terms": []
       },
       "first_seen": "2026-11-30T23:03:18+00:00",
-      "last_seen": "2026-11-30T23:03:18+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
       "observed_at": "2026-11-30T23:01:30+00:00",
       "valid_until": "2026-12-01T05:01:30+00:00",
       "competition_low": 79.99,
@@ -3113,6 +3042,151 @@
           "url": "https://www.ebay.co.uk/itm/389966476369",
           "delivered": 124.99,
           "observed_at": "2026-11-30T23:01:30+00:00"
+        }
+      ]
+    },
+    {
+      "key": "browse-asks-v5:lego:lego 75445:84057ef18931",
+      "category": "lego",
+      "query": "LEGO 75445",
+      "identity": {
+        "condition": "new"
+      },
+      "identity_snapshot": {
+        "category": "lego",
+        "query": "LEGO 75445",
+        "identity": {
+          "condition": "new"
+        },
+        "name_terms": [
+          "anzellan",
+          "starship"
+        ]
+      },
+      "first_seen": "2026-11-30T23:37:17+00:00",
+      "last_seen": "2026-11-30T23:37:17+00:00",
+      "observed_at": "2026-11-30T23:35:51+00:00",
+      "valid_until": "2026-12-01T05:35:51+00:00",
+      "competition_low": 11.32,
+      "estimated_resale": 10.98,
+      "seller_count": 29,
+      "low_supporting_sellers": 1,
+      "max_landed_buy": null,
+      "target_status": "research_only",
+      "checks": [
+        "insufficient independent price depth"
+      ],
+      "cost_basis": "Configured business fees/postage/packaging/returns, not an actual parcel quote. Financial search ceiling only; not purchase approval.",
+      "lowest_detail": null,
+      "sources": [
+        {
+          "item_id": "v1|398308594488|0",
+          "seller": "hu749433",
+          "url": "https://www.ebay.co.uk/itm/398308594488",
+          "delivered": 11.32,
+          "observed_at": "2026-11-30T23:35:51+00:00"
+        },
+        {
+          "item_id": "v1|840045049090|0",
+          "seller": "brick-kings",
+          "url": "https://www.ebay.co.uk/itm/840045049090",
+          "delivered": 44.64,
+          "observed_at": "2026-11-30T23:35:51+00:00"
+        },
+        {
+          "item_id": "v1|147691143643|0",
+          "seller": "rbcoms",
+          "url": "https://www.ebay.co.uk/itm/147691143643",
+          "delivered": 45.93,
+          "observed_at": "2026-11-30T23:35:51+00:00"
+        },
+        {
+          "item_id": "v1|880129647244|0",
+          "seller": "jafwh1544-hgkhryc7",
+          "url": "https://www.ebay.co.uk/itm/880129647244",
+          "delivered": 45.99,
+          "observed_at": "2026-11-30T23:35:51+00:00"
+        },
+        {
+          "item_id": "v1|860184432653|0",
+          "seller": "mystore-7510",
+          "url": "https://www.ebay.co.uk/itm/860184432653",
+          "delivered": 49.88,
+          "observed_at": "2026-11-30T23:35:51+00:00"
+        }
+      ]
+    },
+    {
+      "key": "browse-asks-v5:lego:lego 31380:d0ce8ab4407e",
+      "category": "lego",
+      "query": "LEGO 31380",
+      "identity": {
+        "condition": "new"
+      },
+      "identity_snapshot": {
+        "category": "lego",
+        "query": "LEGO 31380",
+        "identity": {
+          "condition": "new"
+        },
+        "name_terms": [
+          "3in1",
+          "console",
+          "creator",
+          "gaming",
+          "retro"
+        ]
+      },
+      "first_seen": "2026-11-30T17:12:20+00:00",
+      "last_seen": "2026-11-30T23:03:18+00:00",
+      "observed_at": "2026-11-30T17:10:02+00:00",
+      "valid_until": "2026-11-30T23:10:02+00:00",
+      "competition_low": 14.13,
+      "estimated_resale": 13.7,
+      "seller_count": 41,
+      "low_supporting_sellers": 5,
+      "max_landed_buy": null,
+      "target_status": "stale_research_only",
+      "checks": [
+        "No positive Strong landed acquisition ceiling"
+      ],
+      "cost_basis": "Configured business fees/postage/packaging/returns, not an actual parcel quote. Financial search ceiling only; not purchase approval.",
+      "lowest_detail": null,
+      "sources": [
+        {
+          "item_id": "v1|128223582816|0",
+          "seller": "laureashwort_9",
+          "url": "https://www.ebay.co.uk/itm/128223582816",
+          "delivered": 14.13,
+          "observed_at": "2026-11-30T17:10:02+00:00"
+        },
+        {
+          "item_id": "v1|227519493130|0",
+          "seller": "yonli_79",
+          "url": "https://www.ebay.co.uk/itm/227519493130",
+          "delivered": 14.44,
+          "observed_at": "2026-11-30T17:10:02+00:00"
+        },
+        {
+          "item_id": "v1|377387485288|0",
+          "seller": "edgeb_14",
+          "url": "https://www.ebay.co.uk/itm/377387485288",
+          "delivered": 14.5,
+          "observed_at": "2026-11-30T17:10:02+00:00"
+        },
+        {
+          "item_id": "v1|377648494807|0",
+          "seller": "toyfindsuk",
+          "url": "https://www.ebay.co.uk/itm/377648494807",
+          "delivered": 14.99,
+          "observed_at": "2026-11-30T17:10:02+00:00"
+        },
+        {
+          "item_id": "v1|820315071745|0",
+          "seller": "orvil7642",
+          "url": "https://www.ebay.co.uk/itm/820315071745",
+          "delivered": 15.2,
+          "observed_at": "2026-11-30T17:10:02+00:00"
         }
       ]
     },
@@ -10852,80 +10926,6 @@
           "observed_at": "2026-11-29T04:20:43+00:00"
         }
       ]
-    },
-    {
-      "key": "browse-asks-v5:lego:lego 60423:945734034238",
-      "category": "lego",
-      "query": "LEGO 60423",
-      "identity": {
-        "condition": "new"
-      },
-      "identity_snapshot": {
-        "category": "lego",
-        "query": "LEGO 60423",
-        "identity": {
-          "condition": "new"
-        },
-        "name_terms": [
-          "city",
-          "downtown",
-          "station",
-          "tram"
-        ]
-      },
-      "first_seen": "2026-11-29T03:48:12+00:00",
-      "last_seen": "2026-11-29T09:31:37+00:00",
-      "observed_at": "2026-11-29T03:46:43+00:00",
-      "valid_until": "2026-11-29T09:46:43+00:00",
-      "competition_low": 52.71,
-      "estimated_resale": 51.12,
-      "seller_count": 10,
-      "low_supporting_sellers": 2,
-      "max_landed_buy": null,
-      "target_status": "stale_research_only",
-      "checks": [],
-      "cost_basis": "Configured business fees/postage/packaging/returns, not an actual parcel quote. Financial search ceiling only; not purchase approval.",
-      "lowest_detail": null,
-      "sources": [
-        {
-          "item_id": "v1|407385119471|0",
-          "seller": "jjcresell",
-          "url": "https://www.ebay.co.uk/itm/407385119471",
-          "delivered": 52.71,
-          "observed_at": "2026-11-29T03:46:43+00:00"
-        },
-        {
-          "item_id": "v1|920183133558|0",
-          "seller": "stockingsrless",
-          "url": "https://www.ebay.co.uk/itm/920183133558",
-          "delivered": 57.85,
-          "observed_at": "2026-11-29T03:46:43+00:00"
-        },
-        {
-          "item_id": "v1|820389899094|0",
-          "seller": "zano_store",
-          "url": "https://www.ebay.co.uk/itm/820389899094",
-          "delivered": 66.53,
-          "observed_at": "2026-11-29T03:46:43+00:00"
-        },
-        {
-          "item_id": "v1|860054651359|0",
-          "seller": "glynikraus3",
-          "url": "https://www.ebay.co.uk/itm/860054651359",
-          "delivered": 73.49,
-          "observed_at": "2026-11-29T03:46:43+00:00"
-        },
-        {
-          "item_id": "v1|168082036358|0",
-          "seller": "mimijolie2",
-          "url": "https://www.ebay.co.uk/itm/168082036358",
-          "delivered": 73.5,
-          "observed_at": "2026-11-29T03:46:43+00:00"
-        }
-      ],
-      "last_search_at": "2026-11-29T09:26:59+00:00",
-      "last_search_sort": "price",
-      "last_item_price_filter": 26.37
     }
   ],
   "pricing_catalog": [],
@@ -11197,267 +11197,6 @@
       },
       "query_aliases": [
         "LEGO Botanicals Cosmos Flowers 11514, 171 Pieces, 3 Faux Flowers, DIY Bouquet, Bedroom Decor, Ages 9+"
-      ]
-    },
-    {
-      "kind": "active_ask",
-      "query": "LEGO 31380",
-      "category": "lego",
-      "name_terms": [
-        "3in1",
-        "console",
-        "creator",
-        "gaming",
-        "retro"
-      ],
-      "identity": {
-        "condition": "new"
-      },
-      "observed_at": "2026-11-30T17:10:02+00:00",
-      "date": "2026-11-30",
-      "sample_count": 42,
-      "listed_total_low": 14.13,
-      "listed_total_p25": 16.78,
-      "listed_total_median": 19.87,
-      "listed_total_p75": 22.99,
-      "listed_total_high": 42.64,
-      "status": "wide_spread",
-      "warnings": [
-        "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-        "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
-        "Wide spread: variants/outliers may remain; no values silently discarded."
-      ],
-      "offers": [
-        {
-          "item_id": "v1|128223582816|0",
-          "seller": "laureashwort_9",
-          "image": "https://i.ebayimg.com/images/g/UP0AAeSwoiNrDClc/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/128223582816",
-          "title": "LEGO Creator 3 in 1 Retro Gaming Console Building Toy (31380)",
-          "declared_condition": "new",
-          "item_price": 11.87,
-          "shipping": 2.26,
-          "listed_total": 14.13
-        },
-        {
-          "item_id": "v1|227519493130|0",
-          "seller": "yonli_79",
-          "image": "https://i.ebayimg.com/images/g/lVMAAeSwmxBq~rOh/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/227519493130",
-          "title": "LEGO 31380 Creator 3in1 Retro Gaming Console 31380,New and Sealed",
-          "declared_condition": "new",
-          "item_price": 11.5,
-          "shipping": 2.94,
-          "listed_total": 14.44
-        },
-        {
-          "item_id": "v1|377387485288|0",
-          "seller": "edgeb_14",
-          "image": "https://i.ebayimg.com/images/g/wO4AAeSwbG9qboDS/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/377387485288",
-          "title": "Lego Creator : Retro Gaming Console 268pcs (31380)8+ New&sealed",
-          "declared_condition": "new",
-          "item_price": 14.5,
-          "shipping": 0.0,
-          "listed_total": 14.5
-        },
-        {
-          "item_id": "v1|377648494807|0",
-          "seller": "toyfindsuk",
-          "image": "https://i.ebayimg.com/images/g/Z5sAAeSwmPlq-YIt/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/377648494807",
-          "title": "LEGO Creator 3 in 1 31380 Retro Game Console Set New Sealed",
-          "declared_condition": "new",
-          "item_price": 14.99,
-          "shipping": 0.0,
-          "listed_total": 14.99
-        },
-        {
-          "item_id": "v1|820315071745|0",
-          "seller": "orvil7642",
-          "image": "https://i.ebayimg.com/images/g/WOQAAeSwfgdq6zCC/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/820315071745",
-          "title": "LEGO Creator Retro Gaming Console 31380 3 in 1 Complete Set 268 pcs 8+",
-          "declared_condition": "new",
-          "item_price": 12.94,
-          "shipping": 2.26,
-          "listed_total": 15.2
-        },
-        {
-          "item_id": "v1|237171871464|0",
-          "seller": "teamsmash87",
-          "image": "https://i.ebayimg.com/images/g/EnUAAeSwzARq8NLs/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/237171871464",
-          "title": "LEGO Creator 3-in-1 31380 Retro Gaming Console Set, 268 Pieces, Age 8+",
-          "declared_condition": "new",
-          "item_price": 12.0,
-          "shipping": 3.71,
-          "listed_total": 15.71
-        },
-        {
-          "item_id": "v1|227572439811|0",
-          "seller": "i-got-to-have-that",
-          "image": "https://i.ebayimg.com/images/g/D60AAeSwKhBq-kBF/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/227572439811",
-          "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-          "declared_condition": "new",
-          "item_price": 15.99,
-          "shipping": 0.0,
-          "listed_total": 15.99
-        },
-        {
-          "item_id": "v1|307309825686|0",
-          "seller": "fortivance",
-          "image": "https://i.ebayimg.com/images/g/wi0AAeSwukRrDMR9/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE",
-            "BEST_OFFER"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/307309825686",
-          "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-          "declared_condition": "new",
-          "item_price": 15.99,
-          "shipping": 0.0,
-          "listed_total": 15.99
-        },
-        {
-          "item_id": "v1|287696507179|0",
-          "seller": "darren0800",
-          "image": "https://i.ebayimg.com/images/g/GQ4AAeSwD0Rq5xs~/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/287696507179",
-          "title": "Lego Creator 31380 Retro Gaming Console 268pcs 3in1 New & Factory Sealed",
-          "declared_condition": "new",
-          "item_price": 13.47,
-          "shipping": 2.62,
-          "listed_total": 16.09
-        },
-        {
-          "item_id": "v1|128089736909|0",
-          "seller": "aileenmcmillanxoxo",
-          "image": "https://i.ebayimg.com/images/g/-mUAAeSwN1lqsCA6/s-l225.jpg",
-          "country": "GB",
-          "currency": "GBP",
-          "condition_id": "1000",
-          "discount_status": "unknown",
-          "advertised_original_total": null,
-          "available_coupons": false,
-          "buying_options": [
-            "FIXED_PRICE"
-          ],
-          "end_at": null,
-          "promotion_id": null,
-          "url": "https://www.ebay.co.uk/itm/128089736909",
-          "title": "LEGO  31380 Retro Gaming Console",
-          "declared_condition": "new",
-          "item_price": 16.14,
-          "shipping": 0.0,
-          "listed_total": 16.14
-        }
-      ],
-      "rejected": {
-        "identity_or_condition": 7
-      },
-      "query_aliases": [
-        "LEGO Creator 3in1 Retro Gaming Console 31380"
       ]
     },
     {
@@ -12773,6 +12512,260 @@
       },
       "query_aliases": [
         "LEGO Super Mario Game Boy 72046 - Sold by Amazon EU"
+      ]
+    },
+    {
+      "kind": "active_ask",
+      "query": "LEGO 75445",
+      "category": "lego",
+      "name_terms": [
+        "anzellan",
+        "starship"
+      ],
+      "identity": {
+        "condition": "new"
+      },
+      "observed_at": "2026-11-30T23:35:51+00:00",
+      "date": "2026-11-30",
+      "sample_count": 30,
+      "listed_total_low": 11.32,
+      "listed_total_p25": 50.69,
+      "listed_total_median": 63.48,
+      "listed_total_p75": 69.74,
+      "listed_total_high": 90.35,
+      "status": "wide_spread",
+      "warnings": [
+        "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+        "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
+        "Wide spread: variants/outliers may remain; no values silently discarded."
+      ],
+      "offers": [
+        {
+          "item_id": "v1|398308594488|0",
+          "seller": "hu749433",
+          "image": "https://i.ebayimg.com/images/g/1U4AAeSwGGJqh0Vv/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/398308594488",
+          "title": "Lego 75445 Anzellan  from Starship [dark Brown Hood).New",
+          "declared_condition": "new",
+          "item_price": 11.32,
+          "shipping": 0.0,
+          "listed_total": 11.32
+        },
+        {
+          "item_id": "v1|398308586546|0",
+          "seller": "hu749433",
+          "image": "https://i.ebayimg.com/images/g/s-wAAeSwZERqh0Sf/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/398308586546",
+          "title": "Lego 75445 Anzellan   from Starship  ( dark Hood).New",
+          "declared_condition": "new",
+          "item_price": 11.86,
+          "shipping": 0.0,
+          "listed_total": 11.86
+        },
+        {
+          "item_id": "v1|840045049090|0",
+          "seller": "brick-kings",
+          "image": "https://i.ebayimg.com/images/g/-kIAAeSwmLZq2N1A/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/840045049090",
+          "title": "LEGO Star Wars - Anzellan Starship Brand New Sealed Secure Post ( 75445 )",
+          "declared_condition": "new",
+          "item_price": 41.26,
+          "shipping": 3.38,
+          "listed_total": 44.64
+        },
+        {
+          "item_id": "v1|147691143643|0",
+          "seller": "rbcoms",
+          "image": "https://i.ebayimg.com/images/g/P84AAeSwXxJrAY6e/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/147691143643",
+          "title": "LEGO Star Wars Anzellan Starship 75445 - Brand New & Boxed",
+          "declared_condition": "new",
+          "item_price": 42.99,
+          "shipping": 2.94,
+          "listed_total": 45.93
+        },
+        {
+          "item_id": "v1|880129647244|0",
+          "seller": "jafwh1544-hgkhryc7",
+          "image": "https://i.ebayimg.com/images/g/RhUAAeSwP8Fq1FUV/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/880129647244",
+          "title": "Lego Star Wars 75445 Anzellan Starship",
+          "declared_condition": "new",
+          "item_price": 45.99,
+          "shipping": 0.0,
+          "listed_total": 45.99
+        },
+        {
+          "item_id": "v1|860184432653|0",
+          "seller": "mystore-7510",
+          "image": "https://i.ebayimg.com/images/g/UBIAAeSwZnlrCqnG/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/860184432653",
+          "title": "Lego Star Wars 75445 Anzellan Starship",
+          "declared_condition": "new",
+          "item_price": 49.88,
+          "shipping": 0.0,
+          "listed_total": 49.88
+        },
+        {
+          "item_id": "v1|206691583078|0",
+          "seller": "ad_398",
+          "image": "https://i.ebayimg.com/images/g/NRcAAeSwSCBqHcnJ/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/206691583078",
+          "title": "LEGO Star Wars | Anzellan Starship (75445)",
+          "declared_condition": "new",
+          "item_price": 49.99,
+          "shipping": 0.0,
+          "listed_total": 49.99
+        },
+        {
+          "item_id": "v1|257822419917|0",
+          "seller": "rystonuk",
+          "image": "https://i.ebayimg.com/images/g/sSIAAeSwtYlq4mIu/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/257822419917",
+          "title": "LEGO 75445 STAR WARS Anzellan Starship NEW & SEALED",
+          "declared_condition": "new",
+          "item_price": 46.99,
+          "shipping": 3.38,
+          "listed_total": 50.37
+        },
+        {
+          "item_id": "v1|860184259155|0",
+          "seller": "az_5977",
+          "image": "https://i.ebayimg.com/images/g/OdsAAeSw~5ZrCpaK/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/860184259155",
+          "title": "Lego Star Wars 75445 Anzellan Starship",
+          "declared_condition": "new",
+          "item_price": 51.66,
+          "shipping": 0.0,
+          "listed_total": 51.66
+        },
+        {
+          "item_id": "v1|860121445641|0",
+          "seller": "muha398372",
+          "image": "https://i.ebayimg.com/images/g/e2AAAeSwAwZq7v~5/s-l225.jpg",
+          "country": "GB",
+          "currency": "GBP",
+          "condition_id": "1000",
+          "discount_status": "unknown",
+          "advertised_original_total": null,
+          "available_coupons": false,
+          "buying_options": [
+            "FIXED_PRICE"
+          ],
+          "end_at": null,
+          "promotion_id": null,
+          "url": "https://www.ebay.co.uk/itm/860121445641",
+          "title": "LEGO Star Wars 75445 Anzellan Starship Set",
+          "declared_condition": "new",
+          "item_price": 54.77,
+          "shipping": 0.0,
+          "listed_total": 54.77
+        }
+      ],
+      "rejected": {
+        "identity_or_condition": 16
+      },
+      "query_aliases": [
+        "LEGO Star Wars Anzellan Starship 75445"
       ]
     },
     {
@@ -14188,7 +14181,7 @@
       "rejected": {
         "identity_or_condition": 4
       },
-      "canonicalized_at": "2026-11-30T22:59:07+00:00",
+      "canonicalized_at": "2026-11-30T23:33:54+00:00",
       "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
       "query_aliases": [
         "Warrior Cats Clans of the Forest - PS5 - Free C&C"
@@ -14267,7 +14260,7 @@
       "rejected": {
         "identity_or_condition": 2
       },
-      "canonicalized_at": "2026-11-30T22:59:07+00:00",
+      "canonicalized_at": "2026-11-30T23:33:54+00:00",
       "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
       "query_aliases": [
         "Barbie: Horse Trails (Xbox Series X)"
@@ -14487,7 +14480,7 @@
       "rejected": {
         "identity_or_condition": 42
       },
-      "canonicalized_at": "2026-11-30T22:59:07+00:00",
+      "canonicalized_at": "2026-11-30T23:33:54+00:00",
       "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
       "query_aliases": [
         "Marvel\u2019s Spider-Man 2 - PS5"
@@ -14661,7 +14654,7 @@
       "rejected": {
         "identity_or_condition": 3
       },
-      "canonicalized_at": "2026-11-30T22:59:07+00:00",
+      "canonicalized_at": "2026-11-30T23:33:54+00:00",
       "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
       "query_aliases": [
         "Hellraiser: Revival Day One Edition (Xbox Series X)"
@@ -14763,7 +14756,7 @@
       "rejected": {
         "identity_or_condition": 1
       },
-      "canonicalized_at": "2026-11-30T22:59:07+00:00",
+      "canonicalized_at": "2026-11-30T23:33:54+00:00",
       "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
       "query_aliases": [
         "Sonic Racing: CrossWorlds - Year One Edition (PS5)"
@@ -14911,7 +14904,7 @@
       "rejected": {
         "identity_or_condition": 17
       },
-      "canonicalized_at": "2026-11-30T22:59:07+00:00",
+      "canonicalized_at": "2026-11-30T23:33:54+00:00",
       "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
       "query_aliases": [
         "Call of duty modern warfare 4 xbox series x with code - free C&C"
@@ -14961,7 +14954,8 @@
           "declared_condition": "new",
           "item_price": 79.99,
           "shipping": 0.0,
-          "listed_total": 79.99
+          "listed_total": 79.99,
+          "observed_at": "2026-11-30T23:01:30+00:00"
         },
         {
           "item_id": "v1|137976369364|0",
@@ -14984,7 +14978,8 @@
           "declared_condition": "new",
           "item_price": 84.99,
           "shipping": 0.0,
-          "listed_total": 84.99
+          "listed_total": 84.99,
+          "observed_at": "2026-11-30T23:01:30+00:00"
         },
         {
           "item_id": "v1|389966476369|0",
@@ -15007,7 +15002,8 @@
           "declared_condition": "new",
           "item_price": 120.0,
           "shipping": 4.99,
-          "listed_total": 124.99
+          "listed_total": 124.99,
+          "observed_at": "2026-11-30T23:01:30+00:00"
         }
       ],
       "rejected": {
@@ -15030,8 +15026,37 @@
         ]
       },
       "detail_status": "awaiting_detail_budget",
+      "canonicalized_at": "2026-11-30T23:33:54+00:00",
+      "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
       "query_aliases": [
         "XBOX Wireless Controller - Forza Horizon 6 Limited Edition - Free C&C"
+      ]
+    },
+    {
+      "kind": "active_ask",
+      "query": "grupo erik the lord of the rings gaming controller holder headphone stand ps5",
+      "category": "gaming",
+      "name_terms": [],
+      "identity": {
+        "condition": "new"
+      },
+      "observed_at": "2026-11-30T23:35:51+00:00",
+      "date": "2026-11-30",
+      "sample_count": 0,
+      "listed_total_low": null,
+      "listed_total_p25": null,
+      "listed_total_median": null,
+      "listed_total_p75": null,
+      "listed_total_high": null,
+      "status": "no_exact_shipped_samples",
+      "warnings": [
+        "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+        "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+      ],
+      "offers": [],
+      "rejected": {},
+      "query_aliases": [
+        "Grupo Erik The Lord Of The Rings PS5 Gaming Controller Holder & Headphone Stand"
       ]
     },
     {
@@ -15060,7 +15085,6 @@
         "identity_or_condition": 50
       },
       "query_aliases": [
-        "Call Of Duty: Modern Warfare 4 PS5 Game",
         "Call of Duty: Modern Warfare 4 \u2013 PS5 - w/Code (Free C&C)",
         "Call of Duty: Modern Warfare 4, PS5 - Free C&C"
       ]
@@ -15073,7 +15097,7 @@
       "identity": {
         "condition": "new"
       },
-      "observed_at": "2026-11-30T17:10:05+00:00",
+      "observed_at": "2026-11-30T23:35:54+00:00",
       "date": "2026-11-30",
       "sample_count": 0,
       "listed_total_low": null,
@@ -15088,7 +15112,7 @@
       ],
       "offers": [],
       "rejected": {
-        "identity_or_condition": 17
+        "identity_or_condition": 18
       },
       "query_aliases": [
         "Xbox Gears of War: E-Day Limited Edition Wireless Controller - Free Click & Collect"
@@ -15107,7 +15131,7 @@
     "sold_observations": 0,
     "blocker": "No fresh directly verified exact-product sold observations imported; active asks are not sold data"
   },
-  "generated_utc": "2026-11-30T23:03:27+00:00",
+  "generated_utc": "2026-11-30T23:37:25+00:00",
   "price_cap": 60.0,
   "schema_version": 3,
   "review_queue": [
@@ -15126,8 +15150,8 @@
       "item_price": 8.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/dH6Bd/5052950_1/re/300x300/qt/55/5052950_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/dH6Bd/5052950_1/re/300x300/qt/55/5052950_1.jpg",
         "https://images.hotukdeals.com/threads/raw/dH6Bd/5052950_1/re/150x150/qt/55/5052950_1.jpg"
@@ -15840,725 +15864,6 @@
       }
     },
     {
-      "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-      "url": "https://www.hotukdeals.com/deals/lego-retro-sets-5052759",
-      "policy_key": "c129be09264e055863165759",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 11.99,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/150x150/qt/55/5052759_1.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-retro-sets-5052759",
-      "landed_cost": null,
-      "breakeven_sell": 21.27,
-      "sell_for_minimum_profit": 30.85,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-30T17:10:00+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Creator+3in1+Retro+Gaming+Console+31380&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "LEGO 31380",
-        "category": "lego",
-        "name_terms": [
-          "3in1",
-          "console",
-          "creator",
-          "gaming",
-          "retro"
-        ],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T17:10:02+00:00",
-        "date": "2026-11-30",
-        "sample_count": 42,
-        "listed_total_low": 14.13,
-        "listed_total_p25": 16.78,
-        "listed_total_median": 19.87,
-        "listed_total_p75": 22.99,
-        "listed_total_high": 42.64,
-        "status": "wide_spread",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
-          "Wide spread: variants/outliers may remain; no values silently discarded."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|128223582816|0",
-            "seller": "laureashwort_9",
-            "image": "https://i.ebayimg.com/images/g/UP0AAeSwoiNrDClc/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/128223582816",
-            "title": "LEGO Creator 3 in 1 Retro Gaming Console Building Toy (31380)",
-            "declared_condition": "new",
-            "item_price": 11.87,
-            "shipping": 2.26,
-            "listed_total": 14.13
-          },
-          {
-            "item_id": "v1|227519493130|0",
-            "seller": "yonli_79",
-            "image": "https://i.ebayimg.com/images/g/lVMAAeSwmxBq~rOh/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227519493130",
-            "title": "LEGO 31380 Creator 3in1 Retro Gaming Console 31380,New and Sealed",
-            "declared_condition": "new",
-            "item_price": 11.5,
-            "shipping": 2.94,
-            "listed_total": 14.44
-          },
-          {
-            "item_id": "v1|377387485288|0",
-            "seller": "edgeb_14",
-            "image": "https://i.ebayimg.com/images/g/wO4AAeSwbG9qboDS/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377387485288",
-            "title": "Lego Creator : Retro Gaming Console 268pcs (31380)8+ New&sealed",
-            "declared_condition": "new",
-            "item_price": 14.5,
-            "shipping": 0.0,
-            "listed_total": 14.5
-          },
-          {
-            "item_id": "v1|377648494807|0",
-            "seller": "toyfindsuk",
-            "image": "https://i.ebayimg.com/images/g/Z5sAAeSwmPlq-YIt/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377648494807",
-            "title": "LEGO Creator 3 in 1 31380 Retro Game Console Set New Sealed",
-            "declared_condition": "new",
-            "item_price": 14.99,
-            "shipping": 0.0,
-            "listed_total": 14.99
-          },
-          {
-            "item_id": "v1|820315071745|0",
-            "seller": "orvil7642",
-            "image": "https://i.ebayimg.com/images/g/WOQAAeSwfgdq6zCC/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820315071745",
-            "title": "LEGO Creator Retro Gaming Console 31380 3 in 1 Complete Set 268 pcs 8+",
-            "declared_condition": "new",
-            "item_price": 12.94,
-            "shipping": 2.26,
-            "listed_total": 15.2
-          },
-          {
-            "item_id": "v1|237171871464|0",
-            "seller": "teamsmash87",
-            "image": "https://i.ebayimg.com/images/g/EnUAAeSwzARq8NLs/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/237171871464",
-            "title": "LEGO Creator 3-in-1 31380 Retro Gaming Console Set, 268 Pieces, Age 8+",
-            "declared_condition": "new",
-            "item_price": 12.0,
-            "shipping": 3.71,
-            "listed_total": 15.71
-          },
-          {
-            "item_id": "v1|227572439811|0",
-            "seller": "i-got-to-have-that",
-            "image": "https://i.ebayimg.com/images/g/D60AAeSwKhBq-kBF/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227572439811",
-            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-            "declared_condition": "new",
-            "item_price": 15.99,
-            "shipping": 0.0,
-            "listed_total": 15.99
-          },
-          {
-            "item_id": "v1|307309825686|0",
-            "seller": "fortivance",
-            "image": "https://i.ebayimg.com/images/g/wi0AAeSwukRrDMR9/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/307309825686",
-            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-            "declared_condition": "new",
-            "item_price": 15.99,
-            "shipping": 0.0,
-            "listed_total": 15.99
-          },
-          {
-            "item_id": "v1|287696507179|0",
-            "seller": "darren0800",
-            "image": "https://i.ebayimg.com/images/g/GQ4AAeSwD0Rq5xs~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287696507179",
-            "title": "Lego Creator 31380 Retro Gaming Console 268pcs 3in1 New & Factory Sealed",
-            "declared_condition": "new",
-            "item_price": 13.47,
-            "shipping": 2.62,
-            "listed_total": 16.09
-          },
-          {
-            "item_id": "v1|128089736909|0",
-            "seller": "aileenmcmillanxoxo",
-            "image": "https://i.ebayimg.com/images/g/-mUAAeSwN1lqsCA6/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/128089736909",
-            "title": "LEGO  31380 Retro Gaming Console",
-            "declared_condition": "new",
-            "item_price": 16.14,
-            "shipping": 0.0,
-            "listed_total": 16.14
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 7
-        },
-        "query_aliases": [
-          "LEGO Creator 3in1 Retro Gaming Console 31380"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "lego",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "LEGO 31380",
-        "observed_at": "2026-11-30T17:10:02+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 41,
-        "seller_count": 41,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 5,
-        "confidence": "limited",
-        "wide_spread": true,
-        "competition_low": 14.13,
-        "competition_high": 42.64,
-        "estimated_resale": 13.7,
-        "estimated_range": [
-          12.71,
-          14.13
-        ],
-        "suggested_listing": 14.12,
-        "quick_sale_model": 12.71,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": [
-          21.99,
-          21.99
-        ],
-        "discount_overlap": false,
-        "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 1,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 11.99,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": -6.32,
-        "max_landed_buy": 0,
-        "max_item_buy": null,
-        "delivery_headroom": -11.99,
-        "fees": 2.33,
-        "outbound_postage": 4.79,
-        "packaging": 0.5,
-        "returns_allowance": 0.41,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 12.33,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 0,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|128223582816|0",
-            "seller": "laureashwort_9",
-            "image": "https://i.ebayimg.com/images/g/UP0AAeSwoiNrDClc/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/128223582816",
-            "title": "LEGO Creator 3 in 1 Retro Gaming Console Building Toy (31380)",
-            "declared_condition": "new",
-            "item_price": 11.87,
-            "shipping": 2.26,
-            "listed_total": 14.13,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|227519493130|0",
-            "seller": "yonli_79",
-            "image": "https://i.ebayimg.com/images/g/lVMAAeSwmxBq~rOh/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227519493130",
-            "title": "LEGO 31380 Creator 3in1 Retro Gaming Console 31380,New and Sealed",
-            "declared_condition": "new",
-            "item_price": 11.5,
-            "shipping": 2.94,
-            "listed_total": 14.44,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|377387485288|0",
-            "seller": "edgeb_14",
-            "image": "https://i.ebayimg.com/images/g/wO4AAeSwbG9qboDS/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377387485288",
-            "title": "Lego Creator : Retro Gaming Console 268pcs (31380)8+ New&sealed",
-            "declared_condition": "new",
-            "item_price": 14.5,
-            "shipping": 0.0,
-            "listed_total": 14.5,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|377648494807|0",
-            "seller": "toyfindsuk",
-            "image": "https://i.ebayimg.com/images/g/Z5sAAeSwmPlq-YIt/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377648494807",
-            "title": "LEGO Creator 3 in 1 31380 Retro Game Console Set New Sealed",
-            "declared_condition": "new",
-            "item_price": 14.99,
-            "shipping": 0.0,
-            "listed_total": 14.99,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|820315071745|0",
-            "seller": "orvil7642",
-            "image": "https://i.ebayimg.com/images/g/WOQAAeSwfgdq6zCC/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820315071745",
-            "title": "LEGO Creator Retro Gaming Console 31380 3 in 1 Complete Set 268 pcs 8+",
-            "declared_condition": "new",
-            "item_price": 12.94,
-            "shipping": 2.26,
-            "listed_total": 15.2,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|237171871464|0",
-            "seller": "teamsmash87",
-            "image": "https://i.ebayimg.com/images/g/EnUAAeSwzARq8NLs/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/237171871464",
-            "title": "LEGO Creator 3-in-1 31380 Retro Gaming Console Set, 268 Pieces, Age 8+",
-            "declared_condition": "new",
-            "item_price": 12.0,
-            "shipping": 3.71,
-            "listed_total": 15.71,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|227572439811|0",
-            "seller": "i-got-to-have-that",
-            "image": "https://i.ebayimg.com/images/g/D60AAeSwKhBq-kBF/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227572439811",
-            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-            "declared_condition": "new",
-            "item_price": 15.99,
-            "shipping": 0.0,
-            "listed_total": 15.99,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|307309825686|0",
-            "seller": "fortivance",
-            "image": "https://i.ebayimg.com/images/g/wi0AAeSwukRrDMR9/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/307309825686",
-            "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-            "declared_condition": "new",
-            "item_price": 15.99,
-            "shipping": 0.0,
-            "listed_total": 15.99,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|287696507179|0",
-            "seller": "darren0800",
-            "image": "https://i.ebayimg.com/images/g/GQ4AAeSwD0Rq5xs~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287696507179",
-            "title": "Lego Creator 31380 Retro Gaming Console 268pcs 3in1 New & Factory Sealed",
-            "declared_condition": "new",
-            "item_price": 13.47,
-            "shipping": 2.62,
-            "listed_total": 16.09,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|128089736909|0",
-            "seller": "aileenmcmillanxoxo",
-            "image": "https://i.ebayimg.com/images/g/-mUAAeSwN1lqsCA6/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/128089736909",
-            "title": "LEGO  31380 Retro Gaming Console",
-            "declared_condition": "new",
-            "item_price": 16.14,
-            "shipping": 0.0,
-            "listed_total": 16.14,
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": true,
-        "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-        "query": "LEGO 31380",
-        "kind": "active_ask",
-        "listing": 14.12,
-        "observed_at": "2026-11-30T17:10:02+00:00",
-        "valid_until": "2026-11-30T23:10:02+00:00",
-        "sources": [
-          "https://www.ebay.co.uk/itm/128223582816",
-          "https://www.ebay.co.uk/itm/227519493130",
-          "https://www.ebay.co.uk/itm/377387485288",
-          "https://www.ebay.co.uk/itm/377648494807",
-          "https://www.ebay.co.uk/itm/820315071745",
-          "https://www.ebay.co.uk/itm/237171871464",
-          "https://www.ebay.co.uk/itm/227572439811",
-          "https://www.ebay.co.uk/itm/307309825686",
-          "https://www.ebay.co.uk/itm/287696507179",
-          "https://www.ebay.co.uk/itm/128089736909"
-        ],
-        "comparators": [
-          [
-            "https://www.ebay.co.uk/itm/128223582816",
-            "LEGO Creator 3 in 1 Retro Gaming Console Building Toy (31380)",
-            14.13,
-            2.26,
-            11.87,
-            "laureashwort_9"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/227519493130",
-            "LEGO 31380 Creator 3in1 Retro Gaming Console 31380,New and Sealed",
-            14.44,
-            2.94,
-            11.5,
-            "yonli_79"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/377387485288",
-            "Lego Creator : Retro Gaming Console 268pcs (31380)8+ New&sealed",
-            14.5,
-            0.0,
-            14.5,
-            "edgeb_14"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/377648494807",
-            "LEGO Creator 3 in 1 31380 Retro Game Console Set New Sealed",
-            14.99,
-            0.0,
-            14.99,
-            "toyfindsuk"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/820315071745",
-            "LEGO Creator Retro Gaming Console 31380 3 in 1 Complete Set 268 pcs 8+",
-            15.2,
-            2.26,
-            12.94,
-            "orvil7642"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/237171871464",
-            "LEGO Creator 3-in-1 31380 Retro Gaming Console Set, 268 Pieces, Age 8+",
-            15.71,
-            3.71,
-            12.0,
-            "teamsmash87"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/227572439811",
-            "LEGO Creator 3in1 Retro Gaming Console 31380",
-            15.99,
-            0.0,
-            15.99,
-            "i-got-to-have-that"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/307309825686",
-            "LEGO Creator 3in1 Retro Gaming Console 31380",
-            15.99,
-            0.0,
-            15.99,
-            "fortivance"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/287696507179",
-            "Lego Creator 31380 Retro Gaming Console 268pcs 3in1 New & Factory Sealed",
-            16.09,
-            2.62,
-            13.47,
-            "darren0800"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/128089736909",
-            "LEGO  31380 Retro Gaming Console",
-            16.14,
-            0.0,
-            16.14,
-            "aileenmcmillanxoxo"
-          ]
-        ],
-        "category": "lego"
-      }
-    },
-    {
       "title": "LEGO City Helicopter, Fire Engine & Submarine Remix 60462 W/Code. Sold by Currys Clearance",
       "url": "https://www.hotukdeals.com/deals/lego-city-helicopter-fire-engine-submarine-remix-60462-sold-by-currys-clearance-wcode-5047792",
       "policy_key": "9df197dcdaf408d23d6970ff",
@@ -16573,8 +15878,8 @@
       "item_price": 20.3,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/150x150/qt/55/5047792_1.jpg"
@@ -17916,8 +17221,8 @@
       "item_price": 22.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/0xwEV/5048043_1/re/300x300/qt/55/5048043_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/0xwEV/5048043_1/re/300x300/qt/55/5048043_1.jpg",
         "https://images.hotukdeals.com/threads/raw/0xwEV/5048043_1/re/150x150/qt/55/5048043_1.jpg",
@@ -18633,8 +17938,8 @@
       "item_price": 29.4,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/150x150/qt/55/5047783_1.jpg",
@@ -19260,8 +18565,8 @@
       "item_price": 36.26,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/150x150/qt/55/5052636_1.jpg"
@@ -19964,6 +19269,617 @@
       }
     },
     {
+      "title": "LEGO Star Wars Anzellan Starship 75445",
+      "url": "https://www.hotukdeals.com/deals/lego-star-wars-anzellan-starship-75445-5046766",
+      "policy_key": "d75eb966bd9eca99bcb0ccf4",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 39.99,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/8PChE/5046766_1/re/300x300/qt/55/5046766_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/8PChE/5046766_1/re/150x150/qt/55/5046766_1.jpg",
+        "https://i.ebayimg.com/images/g/1U4AAeSwGGJqh0Vv/s-l225.jpg"
+      ],
+      "thumb": "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
+      "image_basis": "Reference product image for same exact LEGO set, not actual listing-condition evidence",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-star-wars-anzellan-starship-75445-5052712",
+      "landed_cost": null,
+      "breakeven_sell": 54.8,
+      "sell_for_minimum_profit": 73.96,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-11-25T15:06:51+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Star+Wars+Anzellan+Starship+75445&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "wide_spread",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "LEGO 75445",
+        "category": "lego",
+        "name_terms": [
+          "anzellan",
+          "starship"
+        ],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-11-30T23:35:51+00:00",
+        "date": "2026-11-30",
+        "sample_count": 30,
+        "listed_total_low": 11.32,
+        "listed_total_p25": 50.69,
+        "listed_total_median": 63.48,
+        "listed_total_p75": 69.74,
+        "listed_total_high": 90.35,
+        "status": "wide_spread",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
+          "Wide spread: variants/outliers may remain; no values silently discarded."
+        ],
+        "offers": [
+          {
+            "item_id": "v1|398308594488|0",
+            "seller": "hu749433",
+            "image": "https://i.ebayimg.com/images/g/1U4AAeSwGGJqh0Vv/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/398308594488",
+            "title": "Lego 75445 Anzellan  from Starship [dark Brown Hood).New",
+            "declared_condition": "new",
+            "item_price": 11.32,
+            "shipping": 0.0,
+            "listed_total": 11.32
+          },
+          {
+            "item_id": "v1|398308586546|0",
+            "seller": "hu749433",
+            "image": "https://i.ebayimg.com/images/g/s-wAAeSwZERqh0Sf/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/398308586546",
+            "title": "Lego 75445 Anzellan   from Starship  ( dark Hood).New",
+            "declared_condition": "new",
+            "item_price": 11.86,
+            "shipping": 0.0,
+            "listed_total": 11.86
+          },
+          {
+            "item_id": "v1|840045049090|0",
+            "seller": "brick-kings",
+            "image": "https://i.ebayimg.com/images/g/-kIAAeSwmLZq2N1A/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/840045049090",
+            "title": "LEGO Star Wars - Anzellan Starship Brand New Sealed Secure Post ( 75445 )",
+            "declared_condition": "new",
+            "item_price": 41.26,
+            "shipping": 3.38,
+            "listed_total": 44.64
+          },
+          {
+            "item_id": "v1|147691143643|0",
+            "seller": "rbcoms",
+            "image": "https://i.ebayimg.com/images/g/P84AAeSwXxJrAY6e/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147691143643",
+            "title": "LEGO Star Wars Anzellan Starship 75445 - Brand New & Boxed",
+            "declared_condition": "new",
+            "item_price": 42.99,
+            "shipping": 2.94,
+            "listed_total": 45.93
+          },
+          {
+            "item_id": "v1|880129647244|0",
+            "seller": "jafwh1544-hgkhryc7",
+            "image": "https://i.ebayimg.com/images/g/RhUAAeSwP8Fq1FUV/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/880129647244",
+            "title": "Lego Star Wars 75445 Anzellan Starship",
+            "declared_condition": "new",
+            "item_price": 45.99,
+            "shipping": 0.0,
+            "listed_total": 45.99
+          },
+          {
+            "item_id": "v1|860184432653|0",
+            "seller": "mystore-7510",
+            "image": "https://i.ebayimg.com/images/g/UBIAAeSwZnlrCqnG/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860184432653",
+            "title": "Lego Star Wars 75445 Anzellan Starship",
+            "declared_condition": "new",
+            "item_price": 49.88,
+            "shipping": 0.0,
+            "listed_total": 49.88
+          },
+          {
+            "item_id": "v1|206691583078|0",
+            "seller": "ad_398",
+            "image": "https://i.ebayimg.com/images/g/NRcAAeSwSCBqHcnJ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/206691583078",
+            "title": "LEGO Star Wars | Anzellan Starship (75445)",
+            "declared_condition": "new",
+            "item_price": 49.99,
+            "shipping": 0.0,
+            "listed_total": 49.99
+          },
+          {
+            "item_id": "v1|257822419917|0",
+            "seller": "rystonuk",
+            "image": "https://i.ebayimg.com/images/g/sSIAAeSwtYlq4mIu/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/257822419917",
+            "title": "LEGO 75445 STAR WARS Anzellan Starship NEW & SEALED",
+            "declared_condition": "new",
+            "item_price": 46.99,
+            "shipping": 3.38,
+            "listed_total": 50.37
+          },
+          {
+            "item_id": "v1|860184259155|0",
+            "seller": "az_5977",
+            "image": "https://i.ebayimg.com/images/g/OdsAAeSw~5ZrCpaK/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860184259155",
+            "title": "Lego Star Wars 75445 Anzellan Starship",
+            "declared_condition": "new",
+            "item_price": 51.66,
+            "shipping": 0.0,
+            "listed_total": 51.66
+          },
+          {
+            "item_id": "v1|860121445641|0",
+            "seller": "muha398372",
+            "image": "https://i.ebayimg.com/images/g/e2AAAeSwAwZq7v~5/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860121445641",
+            "title": "LEGO Star Wars 75445 Anzellan Starship Set",
+            "declared_condition": "new",
+            "item_price": 54.77,
+            "shipping": 0.0,
+            "listed_total": 54.77
+          }
+        ],
+        "rejected": {
+          "identity_or_condition": 16
+        },
+        "query_aliases": [
+          "LEGO Star Wars Anzellan Starship 75445"
+        ]
+      },
+      "ask_estimate": {
+        "model": "competitor-asks-v1",
+        "category": "lego",
+        "detail_status": "not_required",
+        "competitor_coupon_unknown": false,
+        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
+        "query": "LEGO 75445",
+        "observed_at": "2026-11-30T23:35:51+00:00",
+        "condition": "new (seller declared)",
+        "region": "GB",
+        "sample_count": 29,
+        "seller_count": 29,
+        "unknown_seller_samples": 0,
+        "low_price_supporting_sellers": 1,
+        "confidence": "low",
+        "wide_spread": true,
+        "competition_low": 11.32,
+        "competition_high": 90.35,
+        "estimated_resale": 10.98,
+        "estimated_range": [
+          10.18,
+          11.32
+        ],
+        "suggested_listing": 11.31,
+        "quick_sale_model": 10.18,
+        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
+        "regular_price_reference": null,
+        "regular_price_status": "Not established; unmarked offers may also be discounted",
+        "advertised_original_range": [
+          67.99,
+          81.99
+        ],
+        "discount_overlap": true,
+        "discount_note": "Same promotion or equally cheap competition exists; no exclusive edge implied",
+        "advertised_discount_competitors": 2,
+        "same_promotion_references_excluded": 0,
+        "acquisition_excluded": 0,
+        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
+        "item_price": 39.99,
+        "delivery_known": false,
+        "landed_cost": null,
+        "net": null,
+        "roi": null,
+        "net_before_unknown_delivery": -36.59,
+        "max_landed_buy": 0,
+        "max_item_buy": null,
+        "delivery_headroom": -39.99,
+        "fees": 1.96,
+        "outbound_postage": 4.79,
+        "packaging": 0.5,
+        "returns_allowance": 0.33,
+        "estimated_opportunity": false,
+        "worth_reviewing": false,
+        "above_budget": false,
+        "policy": {
+          "community_index": 0,
+          "cap": 60.0,
+          "strong_net": 8,
+          "strong_roi": 0.4,
+          "review_net": 10.0,
+          "review_roi": 0.2,
+          "review_stress_drop": 0.1,
+          "review_stress_net": 5.0,
+          "review_stress_roi": 0.1,
+          "watch_ceiling": 150.0
+        },
+        "review_stress_sale": 9.88,
+        "review_stress_net": null,
+        "review_stress_roi": null,
+        "review_stress_passed": false,
+        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
+        "review_max_landed_buy": 0,
+        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "checks": [
+          "Fewer than five independent sellers or fewer than two supporting the low price",
+          "Inbound delivery unknown; profit is only an upper bound",
+          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
+          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
+          "Check current retailer stock, checkout price and exact variant before buying"
+        ],
+        "sources": [
+          {
+            "item_id": "v1|398308594488|0",
+            "seller": "hu749433",
+            "image": "https://i.ebayimg.com/images/g/1U4AAeSwGGJqh0Vv/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/398308594488",
+            "title": "Lego 75445 Anzellan  from Starship [dark Brown Hood).New",
+            "declared_condition": "new",
+            "item_price": 11.32,
+            "shipping": 0.0,
+            "listed_total": 11.32,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|840045049090|0",
+            "seller": "brick-kings",
+            "image": "https://i.ebayimg.com/images/g/-kIAAeSwmLZq2N1A/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/840045049090",
+            "title": "LEGO Star Wars - Anzellan Starship Brand New Sealed Secure Post ( 75445 )",
+            "declared_condition": "new",
+            "item_price": 41.26,
+            "shipping": 3.38,
+            "listed_total": 44.64,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|147691143643|0",
+            "seller": "rbcoms",
+            "image": "https://i.ebayimg.com/images/g/P84AAeSwXxJrAY6e/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147691143643",
+            "title": "LEGO Star Wars Anzellan Starship 75445 - Brand New & Boxed",
+            "declared_condition": "new",
+            "item_price": 42.99,
+            "shipping": 2.94,
+            "listed_total": 45.93,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|880129647244|0",
+            "seller": "jafwh1544-hgkhryc7",
+            "image": "https://i.ebayimg.com/images/g/RhUAAeSwP8Fq1FUV/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/880129647244",
+            "title": "Lego Star Wars 75445 Anzellan Starship",
+            "declared_condition": "new",
+            "item_price": 45.99,
+            "shipping": 0.0,
+            "listed_total": 45.99,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|860184432653|0",
+            "seller": "mystore-7510",
+            "image": "https://i.ebayimg.com/images/g/UBIAAeSwZnlrCqnG/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860184432653",
+            "title": "Lego Star Wars 75445 Anzellan Starship",
+            "declared_condition": "new",
+            "item_price": 49.88,
+            "shipping": 0.0,
+            "listed_total": 49.88,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|206691583078|0",
+            "seller": "ad_398",
+            "image": "https://i.ebayimg.com/images/g/NRcAAeSwSCBqHcnJ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/206691583078",
+            "title": "LEGO Star Wars | Anzellan Starship (75445)",
+            "declared_condition": "new",
+            "item_price": 49.99,
+            "shipping": 0.0,
+            "listed_total": 49.99,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|257822419917|0",
+            "seller": "rystonuk",
+            "image": "https://i.ebayimg.com/images/g/sSIAAeSwtYlq4mIu/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/257822419917",
+            "title": "LEGO 75445 STAR WARS Anzellan Starship NEW & SEALED",
+            "declared_condition": "new",
+            "item_price": 46.99,
+            "shipping": 3.38,
+            "listed_total": 50.37,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|860184259155|0",
+            "seller": "az_5977",
+            "image": "https://i.ebayimg.com/images/g/OdsAAeSw~5ZrCpaK/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860184259155",
+            "title": "Lego Star Wars 75445 Anzellan Starship",
+            "declared_condition": "new",
+            "item_price": 51.66,
+            "shipping": 0.0,
+            "listed_total": 51.66,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|860121445641|0",
+            "seller": "muha398372",
+            "image": "https://i.ebayimg.com/images/g/e2AAAeSwAwZq7v~5/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860121445641",
+            "title": "LEGO Star Wars 75445 Anzellan Starship Set",
+            "declared_condition": "new",
+            "item_price": 54.77,
+            "shipping": 0.0,
+            "listed_total": 54.77,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|227581137632|0",
+            "seller": "ukpricezilla",
+            "image": "https://i.ebayimg.com/images/g/HlMAAeSw~ahq3CUZ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/227581137632",
+            "title": "LEGO Star Wars Anzellan Starship 75445",
+            "declared_condition": "new",
+            "item_price": 55.99,
+            "shipping": 0.0,
+            "listed_total": 55.99,
+            "same_acquisition_promotion": false
+          }
+        ]
+      },
+      "publication_proof": {
+        "ok": false,
+        "reason": "low_price_not_supported"
+      }
+    },
+    {
       "title": "LEGO Botanicals Woodland Mushrooms 11505",
       "url": "https://www.hotukdeals.com/deals/lego-botanicals-woodland-mushrooms-11505-5052854",
       "policy_key": "21f699e4a70b881994ae5e1c",
@@ -19978,8 +19894,8 @@
       "item_price": 43.52,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
         "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/150x150/qt/55/5052854_1.jpg"
@@ -21317,8 +21233,8 @@
       "item_price": 85.51,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/300x300/qt/55/5051996_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/300x300/qt/55/5051996_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/150x150/qt/55/5051996_1.jpg"
@@ -21939,8 +21855,8 @@
       "item_price": 87.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/150x150/qt/55/5050758_1.jpg"
@@ -22652,8 +22568,8 @@
       "item_price": 93.58,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/150x150/qt/55/5047773_1.jpg",
@@ -23286,8 +23202,8 @@
       "item_price": 124.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/300x300/qt/55/5052717_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/300x300/qt/55/5052717_1.jpg",
         "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/150x150/qt/55/5052717_1.jpg"
@@ -23555,7 +23471,7 @@
         "rejected": {
           "identity_or_condition": 4
         },
-        "canonicalized_at": "2026-11-30T22:59:07+00:00",
+        "canonicalized_at": "2026-11-30T23:33:54+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Warrior Cats Clans of the Forest - PS5 - Free C&C"
@@ -23777,7 +23693,7 @@
         "rejected": {
           "identity_or_condition": 2
         },
-        "canonicalized_at": "2026-11-30T22:59:07+00:00",
+        "canonicalized_at": "2026-11-30T23:33:54+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Barbie: Horse Trails (Xbox Series X)"
@@ -24164,7 +24080,7 @@
         "rejected": {
           "identity_or_condition": 42
         },
-        "canonicalized_at": "2026-11-30T22:59:07+00:00",
+        "canonicalized_at": "2026-11-30T23:33:54+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Marvel\u2019s Spider-Man 2 - PS5"
@@ -24737,7 +24653,7 @@
         "rejected": {
           "identity_or_condition": 3
         },
-        "canonicalized_at": "2026-11-30T22:59:07+00:00",
+        "canonicalized_at": "2026-11-30T23:33:54+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Hellraiser: Revival Day One Edition (Xbox Series X)"
@@ -25169,7 +25085,7 @@
         "rejected": {
           "identity_or_condition": 1
         },
-        "canonicalized_at": "2026-11-30T22:59:07+00:00",
+        "canonicalized_at": "2026-11-30T23:33:54+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Sonic Racing: CrossWorlds - Year One Edition (PS5)"
@@ -25509,7 +25425,7 @@
         "rejected": {
           "identity_or_condition": 17
         },
-        "canonicalized_at": "2026-11-30T22:59:07+00:00",
+        "canonicalized_at": "2026-11-30T23:33:54+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Call of duty modern warfare 4 xbox series x with code - free C&C"
@@ -25799,7 +25715,8 @@
             "declared_condition": "new",
             "item_price": 79.99,
             "shipping": 0.0,
-            "listed_total": 79.99
+            "listed_total": 79.99,
+            "observed_at": "2026-11-30T23:01:30+00:00"
           },
           {
             "item_id": "v1|137976369364|0",
@@ -25822,7 +25739,8 @@
             "declared_condition": "new",
             "item_price": 84.99,
             "shipping": 0.0,
-            "listed_total": 84.99
+            "listed_total": 84.99,
+            "observed_at": "2026-11-30T23:01:30+00:00"
           },
           {
             "item_id": "v1|389966476369|0",
@@ -25845,7 +25763,8 @@
             "declared_condition": "new",
             "item_price": 120.0,
             "shipping": 4.99,
-            "listed_total": 124.99
+            "listed_total": 124.99,
+            "observed_at": "2026-11-30T23:01:30+00:00"
           }
         ],
         "rejected": {
@@ -25868,6 +25787,8 @@
           ]
         },
         "detail_status": "awaiting_detail_budget",
+        "canonicalized_at": "2026-11-30T23:33:54+00:00",
+        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "XBOX Wireless Controller - Forza Horizon 6 Limited Edition - Free C&C"
         ]
@@ -25973,6 +25894,7 @@
             "item_price": 79.99,
             "shipping": 0.0,
             "listed_total": 79.99,
+            "observed_at": "2026-11-30T23:01:30+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -25997,6 +25919,7 @@
             "item_price": 84.99,
             "shipping": 0.0,
             "listed_total": 84.99,
+            "observed_at": "2026-11-30T23:01:30+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -26021,6 +25944,7 @@
             "item_price": 120.0,
             "shipping": 4.99,
             "listed_total": 124.99,
+            "observed_at": "2026-11-30T23:01:30+00:00",
             "same_acquisition_promotion": false
           }
         ]
@@ -26221,8 +26145,8 @@
       "item_price": 7.69,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/300x300/qt/55/5051341_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/300x300/qt/55/5051341_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/150x150/qt/55/5051341_1.jpg"
@@ -26599,6 +26523,48 @@
       }
     },
     {
+      "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
+      "url": "https://www.hotukdeals.com/deals/lego-retro-sets-5052759",
+      "policy_key": "c129be09264e055863165759",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 11.99,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/150x150/qt/55/5052759_1.jpg"
+      ],
+      "thumb": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-retro-sets-5052759",
+      "landed_cost": null,
+      "breakeven_sell": 21.27,
+      "sell_for_minimum_profit": 30.85,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-11-30T17:10:00+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Creator+3in1+Retro+Gaming+Console+31380&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "Lego Speed Champions Lightning Mcqueen 77255",
       "url": "https://www.hotukdeals.com/deals/lego-speed-champions-lightning-mcqueen-77255-5049604",
       "policy_key": "6fe127376b0602cdb90a4df3",
@@ -26657,8 +26623,8 @@
       "item_price": 12.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/150x150/qt/55/5052147_1.jpg"
@@ -26743,8 +26709,8 @@
       "item_price": 12.96,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/150x150/qt/55/5052625_1.jpg"
@@ -27005,8 +26971,8 @@
       "item_price": 13.67,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/150x150/qt/55/5051588_1.jpg"
@@ -27482,8 +27448,8 @@
       "item_price": 14.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/150x150/qt/55/5051993_1.jpg",
@@ -27570,8 +27536,8 @@
       "item_price": 15.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/150x150/qt/55/5051994_1.jpg"
@@ -27788,8 +27754,8 @@
       "item_price": 20.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/300x300/qt/55/5051801_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/300x300/qt/55/5051801_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/150x150/qt/55/5051801_1.jpg"
@@ -27830,8 +27796,8 @@
       "item_price": 20.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/300x300/qt/55/5051344_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/300x300/qt/55/5051344_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/150x150/qt/55/5051344_1.jpg"
@@ -27872,8 +27838,8 @@
       "item_price": 21.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/150x150/qt/55/5052119_1.jpg"
@@ -27953,8 +27919,8 @@
       "item_price": 22.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/300x300/qt/55/5051401_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/300x300/qt/55/5051401_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/150x150/qt/55/5051401_1.jpg",
@@ -28083,8 +28049,8 @@
       "item_price": 24.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/300x300/qt/55/5051350_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/300x300/qt/55/5051350_1.jpg",
         "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/150x150/qt/55/5051350_1.jpg",
@@ -28127,8 +28093,8 @@
       "item_price": 24.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/300x300/qt/55/5052624_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/300x300/qt/55/5052624_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/150x150/qt/55/5052624_1.jpg"
@@ -28213,8 +28179,8 @@
       "item_price": 27.42,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/150x150/qt/55/5049252_1.jpg"
@@ -28299,8 +28265,8 @@
       "item_price": 27.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/300x300/qt/55/5051348_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/300x300/qt/55/5051348_1.jpg",
         "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/150x150/qt/55/5051348_1.jpg",
@@ -28517,8 +28483,8 @@
       "item_price": 30.23,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/150x150/qt/55/5051873_1.jpg",
@@ -28561,8 +28527,8 @@
       "item_price": 30.37,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
         "https://images.hotukdeals.com/threads/raw/49tbU/5050238_1/re/300x300/qt/55/5050238_1.jpg",
@@ -28945,8 +28911,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/300x300/qt/55/5052199_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/300x300/qt/55/5052199_1.jpg",
         "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/150x150/qt/55/5052199_1.jpg"
@@ -28987,8 +28953,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/300x300/qt/55/5051521_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/300x300/qt/55/5051521_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/150x150/qt/55/5051521_1.jpg"
@@ -29029,8 +28995,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/150x150/qt/55/5052636_1.jpg",
@@ -29115,8 +29081,8 @@
       "item_price": 36.76,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
         "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/150x150/qt/55/5052745_1.jpg"
@@ -29382,8 +29348,8 @@
       "item_price": 37.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/300x300/qt/55/5051360_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/300x300/qt/55/5051360_1.jpg",
         "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/150x150/qt/55/5051360_1.jpg",
@@ -29426,8 +29392,8 @@
       "item_price": 39.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lV0Np/5046611_1/re/300x300/qt/55/5046611_1.jpg",
@@ -29558,8 +29524,8 @@
       "item_price": 39.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/150x150/qt/55/5051477_1.jpg",
@@ -29676,50 +29642,6 @@
       }
     },
     {
-      "title": "LEGO Star Wars Anzellan Starship 75445",
-      "url": "https://www.hotukdeals.com/deals/lego-star-wars-anzellan-starship-75445-5046766",
-      "policy_key": "d75eb966bd9eca99bcb0ccf4",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 39.99,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/8PChE/5046766_1/re/300x300/qt/55/5046766_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/8PChE/5046766_1/re/150x150/qt/55/5046766_1.jpg",
-        "https://i.ebayimg.com/images/g/1U4AAeSwGGJqh0Vv/s-l225.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
-      "image_basis": "Reference product image for same exact LEGO set, not actual listing-condition evidence",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-star-wars-anzellan-starship-75445-5052712",
-      "landed_cost": null,
-      "breakeven_sell": 54.8,
-      "sell_for_minimum_profit": 73.96,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-25T15:06:51+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Star+Wars+Anzellan+Starship+75445&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "LEGO Icons 10330 McLaren MP4/4 & Ayrton Senna w/code - Free C&C",
       "url": "https://www.hotukdeals.com/deals/lego-icons-10330-mclaren-mp44-ayrton-senna-wcode-free-cc-5048977",
       "policy_key": "7b77a37fd2b29239adb65cf6",
@@ -29778,8 +29700,8 @@
       "item_price": 40.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/300x300/qt/55/5051410_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/300x300/qt/55/5051410_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/150x150/qt/55/5051410_1.jpg",
@@ -29861,8 +29783,8 @@
       "item_price": 43.85,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/300x300/qt/55/5045323_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/300x300/qt/55/5045323_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/150x150/qt/55/5045323_1.jpg"
@@ -29989,8 +29911,8 @@
       "item_price": 44.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/150x150/qt/55/5052485_1.jpg"
@@ -30070,8 +29992,8 @@
       "item_price": 45.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/150x150/qt/55/5052325_1.jpg",
@@ -30158,8 +30080,8 @@
       "item_price": 49.16,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/300x300/qt/55/5045326_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/300x300/qt/55/5045326_1.jpg",
         "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/150x150/qt/55/5045326_1.jpg"
@@ -30244,8 +30166,8 @@
       "item_price": 49.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KPd21/5049023_1/re/300x300/qt/55/5049023_1.jpg",
@@ -30288,8 +30210,8 @@
       "item_price": 52.19,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/150x150/qt/55/5052628_1.jpg"
@@ -30330,8 +30252,8 @@
       "item_price": 53.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
         "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/150x150/qt/55/5051796_1.jpg",
@@ -30418,8 +30340,8 @@
       "item_price": 56.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/300x300/qt/55/5051758_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/300x300/qt/55/5051758_1.jpg",
         "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/150x150/qt/55/5051758_1.jpg"
@@ -30504,8 +30426,8 @@
       "item_price": 61.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/300x300/qt/55/5045330_1.jpg",
-      "image_verified_until": "2026-11-30T23:21:33.221641+00:00",
-      "image_checked_at": "2026-11-30T23:01:33.221641+00:00",
+      "image_verified_until": "2026-11-30T23:55:54.793662+00:00",
+      "image_checked_at": "2026-11-30T23:35:54.793662+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/300x300/qt/55/5045330_1.jpg",
         "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/150x150/qt/55/5045330_1.jpg"
@@ -30585,8 +30507,8 @@
       "item_price": 99.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/UydCp/5052976_1/re/300x300/qt/55/5052976_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/UydCp/5052976_1/re/300x300/qt/55/5052976_1.jpg",
         "https://images.hotukdeals.com/threads/raw/UydCp/5052976_1/re/150x150/qt/55/5052976_1.jpg"
@@ -30689,75 +30611,6 @@
       }
     },
     {
-      "title": "Call Of Duty: Modern Warfare 4 PS5 Game",
-      "url": "https://www.ebay.co.uk/itm/377689422689",
-      "policy_key": "16853f19cac6c0ab029de496",
-      "category": "gaming",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 47.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://i.ebayimg.com/images/g/L0gAAeSw-ltrDYpH/s-l225.jpg",
-      "image_basis": "Own Browse listing image",
-      "image_source_url": "https://www.ebay.co.uk/itm/377689422689",
-      "landed_cost": 47.99,
-      "breakeven_sell": 61.0,
-      "sell_for_minimum_profit": 83.67,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 5,
-      "first_seen": "2026-11-30T22:26:54+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Call+Of+Duty%3A+Modern+Warfare+4+PS5+Game&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "call of duty modern warfare 4 ps5",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T22:26:57+00:00",
-        "date": "2026-11-30",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {
-          "identity_or_condition": 50
-        },
-        "query_aliases": [
-          "Call Of Duty: Modern Warfare 4 PS5 Game",
-          "Call of Duty: Modern Warfare 4 \u2013 PS5 - w/Code (Free C&C)",
-          "Call of Duty: Modern Warfare 4, PS5 - Free C&C"
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "ADIZERO BOSTON 13 M SHOES Mens Running Trainers - Price at Checkout",
       "url": "https://www.hotukdeals.com/deals/adizero-boston-13-m-shoes-ps6160-5052786",
       "policy_key": "b0757cd21bd5034f533b1c5d",
@@ -30796,142 +30649,6 @@
       }
     },
     {
-      "title": "Call of Duty: Modern Warfare 4 (PS5) - Brand New and Sealed",
-      "url": "https://www.ebay.co.uk/itm/920056682294",
-      "policy_key": "0a6e61ab644c48d916a4aa90",
-      "category": "gaming",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 69.45,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://i.ebayimg.com/images/g/~4UAAeSwvvtq1x4R/s-l225.jpg",
-      "image_basis": "Own Browse listing image",
-      "image_source_url": "https://www.ebay.co.uk/itm/920056682294",
-      "landed_cost": 69.45,
-      "breakeven_sell": 86.34,
-      "sell_for_minimum_profit": 119.13,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 5,
-      "first_seen": "2026-11-12T11:07:04+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Call+of+Duty%3A+Modern+Warfare+4+%28PS5%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "call of duty modern warfare 4 ps5",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T22:26:57+00:00",
-        "date": "2026-11-30",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {
-          "identity_or_condition": 50
-        },
-        "query_aliases": [
-          "Call of Duty: Modern Warfare 4 (PS5) - Brand New and Sealed",
-          "Call of Duty: Modern Warfare 4 (PS5) New Sealed Game"
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "Call of Duty: Modern Warfare 4 (PS5) New Sealed Game",
-      "url": "https://www.ebay.co.uk/itm/278377599302",
-      "policy_key": "5d086a3d37ebe7658dcadd16",
-      "category": "gaming",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 70.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://i.ebayimg.com/images/g/DOIAAeSwWVxq2eVR/s-l225.jpg",
-      "image_basis": "Own Browse listing image",
-      "image_source_url": "https://www.ebay.co.uk/itm/278377599302",
-      "landed_cost": 70.99,
-      "breakeven_sell": 88.15,
-      "sell_for_minimum_profit": 121.69,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 5,
-      "first_seen": "2026-11-12T11:07:04+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Call+of+Duty%3A+Modern+Warfare+4+%28PS5%29+New+Sealed+Game&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "call of duty modern warfare 4 ps5",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T22:26:57+00:00",
-        "date": "2026-11-30",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {
-          "identity_or_condition": 50
-        },
-        "query_aliases": [
-          "Call of Duty: Modern Warfare 4 (PS5) - Brand New and Sealed",
-          "Call of Duty: Modern Warfare 4 (PS5) New Sealed Game"
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "Paladone Officially Licensed LEGO Minifigure Head Card Coasters (Set of 8)",
       "url": "https://www.hotukdeals.com/deals/paladone-officially-licensed-lego-minifigure-head-card-coasters-set-of-8-5052524",
       "policy_key": "899d87ea563ee236a4967d5d",
@@ -30946,8 +30663,8 @@
       "item_price": 3.75,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/300x300/qt/55/5052524_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/300x300/qt/55/5052524_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/150x150/qt/55/5052524_1.jpg"
@@ -30988,8 +30705,8 @@
       "item_price": 3.75,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/300x300/qt/55/5052561_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/300x300/qt/55/5052561_1.jpg",
         "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/150x150/qt/55/5052561_1.jpg"
@@ -34556,7 +34273,34 @@
       "priority": 0,
       "first_seen": "2026-11-24T11:26:30+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Grupo+Erik+The+Lord+Of+The+Rings+PS5+Gaming+Controller+Holder+%26+Headphone+Stand&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
+      "ask_status": "no_exact_shipped_samples",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "grupo erik the lord of the rings gaming controller holder headphone stand ps5",
+        "category": "gaming",
+        "name_terms": [],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-11-30T23:35:51+00:00",
+        "date": "2026-11-30",
+        "sample_count": 0,
+        "listed_total_low": null,
+        "listed_total_p25": null,
+        "listed_total_median": null,
+        "listed_total_p75": null,
+        "listed_total_high": null,
+        "status": "no_exact_shipped_samples",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+        ],
+        "offers": [],
+        "rejected": {},
+        "query_aliases": [
+          "Grupo Erik The Lord Of The Rings PS5 Gaming Controller Holder & Headphone Stand"
+        ]
+      },
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -37388,7 +37132,6 @@
           "identity_or_condition": 50
         },
         "query_aliases": [
-          "Call Of Duty: Modern Warfare 4 PS5 Game",
           "Call of Duty: Modern Warfare 4 \u2013 PS5 - w/Code (Free C&C)",
           "Call of Duty: Modern Warfare 4, PS5 - Free C&C"
         ]
@@ -37608,8 +37351,8 @@
       "item_price": 45.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/300x300/qt/55/5052123_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/300x300/qt/55/5052123_1.jpg",
         "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/150x150/qt/55/5052123_1.jpg"
@@ -37890,7 +37633,6 @@
           "identity_or_condition": 50
         },
         "query_aliases": [
-          "Call Of Duty: Modern Warfare 4 PS5 Game",
           "Call of Duty: Modern Warfare 4 \u2013 PS5 - w/Code (Free C&C)",
           "Call of Duty: Modern Warfare 4, PS5 - Free C&C"
         ]
@@ -39517,7 +39259,7 @@
         "identity": {
           "condition": "new"
         },
-        "observed_at": "2026-11-30T17:10:05+00:00",
+        "observed_at": "2026-11-30T23:35:54+00:00",
         "date": "2026-11-30",
         "sample_count": 0,
         "listed_total_low": null,
@@ -39532,7 +39274,7 @@
         ],
         "offers": [],
         "rejected": {
-          "identity_or_condition": 17
+          "identity_or_condition": 18
         },
         "query_aliases": [
           "Xbox Gears of War: E-Day Limited Edition Wireless Controller - Free Click & Collect"
@@ -40281,8 +40023,8 @@
       "item_price": 90.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/300x300/qt/55/5052132_1.jpg",
-      "image_verified_until": "2026-11-30T23:19:18.609878+00:00",
-      "image_checked_at": "2026-11-30T22:59:18.609878+00:00",
+      "image_verified_until": "2026-11-30T23:54:06.039928+00:00",
+      "image_checked_at": "2026-11-30T23:34:06.039928+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/300x300/qt/55/5052132_1.jpg",
         "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/150x150/qt/55/5052132_1.jpg"
@@ -41144,9 +40886,9 @@
       "retailer_unknown_delivery": 513,
       "method": "All-seller NEW UK shipped competition; excludes only acquisition URLs/item IDs and own seller; cheaper independent promotions retained; not a BUY."
     },
-    "scanned": 523,
+    "scanned": 520,
     "priced": 11,
-    "unpriced": 512,
+    "unpriced": 509,
     "affordable": 0,
     "A": 0,
     "B": 0,
@@ -41160,25 +40902,24 @@
     "expiry_unknown": 11,
     "sold_valued": 0,
     "reference_only": 11,
-    "online_eligible": 404,
-    "under_cap_known_delivery": 3,
-    "delivery_known": 10,
+    "online_eligible": 401,
+    "under_cap_known_delivery": 2,
+    "delivery_known": 7,
     "ask_valued": 20,
     "estimated_opportunities": 0,
     "worth_reviewing": 0,
     "above_budget_estimates": 4,
-    "above_budget_candidates": 56,
-    "above_budget_researched": 7,
-    "above_budget_research_candidates": 56,
+    "above_budget_candidates": 54,
+    "above_budget_researched": 5,
+    "above_budget_research_candidates": 54,
     "acquisition_by_source": {
-      "hotukdeals": 520,
-      "ebay_browse": 3
+      "hotukdeals": 520
     },
     "qualified_delivery_unknown": 20,
     "ask_delivery_known": 0,
     "ask_unique_products": 20,
     "ask_research_identities": 20,
-    "without_any_pricing": 492,
+    "without_any_pricing": 489,
     "pricing_coverage": {
       "fragrance": {
         "offers": 33,
@@ -41188,8 +40929,8 @@
         "supported_retailer_identities": 0
       },
       "gaming": {
-        "offers": 139,
-        "exact_identity": 69,
+        "offers": 136,
+        "exact_identity": 66,
         "estimated_offers": 7,
         "estimated_products": 7,
         "supported_retailer_identities": 2
@@ -41199,7 +40940,7 @@
         "exact_identity": 159,
         "estimated_offers": 13,
         "estimated_products": 13,
-        "supported_retailer_identities": 7
+        "supported_retailer_identities": 6
       },
       "other": {
         "offers": 24,
@@ -41232,13 +40973,13 @@
     },
     "browse_usage": {
       "date": "2026-11-30",
-      "calls": 529,
+      "calls": 542,
       "by_purpose": {
-        "persistent-research": 82,
-        "item-details": 164,
-        "acquisition": 164,
-        "asking-affordable": 82,
-        "asking-watch": 37
+        "persistent-research": 84,
+        "item-details": 168,
+        "acquisition": 168,
+        "asking-affordable": 84,
+        "asking-watch": 38
       }
     },
     "warnings": [
@@ -41250,12 +40991,12 @@
         "feeds_ok": 18,
         "feeds_failed": 0,
         "feed_items": 540,
-        "duplicates": 30,
+        "duplicates": 28,
         "old_dropped": 113,
         "age_unknown": 0,
-        "missing_price_or_category": 99,
+        "missing_price_or_category": 101,
         "ambiguous_price": 11,
-        "page_requests": 9
+        "page_requests": 8
       },
       "ebay": {
         "status": "token OK, active listings only (no Insights entitlement confirmed)",
@@ -41263,7 +41004,7 @@
         "research": {
           "purpose": "indicative current asks only; not sold valuation",
           "queries": 2,
-          "cached": 15,
+          "cached": 16,
           "query_budget": 2,
           "queries_by_category": {
             "lego": 1,
@@ -41284,10 +41025,12 @@
           },
           "above_budget_research": {
             "purpose": "indicative current asks only; not sold valuation",
-            "queries": 0,
-            "cached": 6,
+            "queries": 1,
+            "cached": 4,
             "query_budget": 2,
-            "queries_by_category": {},
+            "queries_by_category": {
+              "gaming": 1
+            },
             "candidates_with_samples": 4,
             "status": "ready",
             "errors": []
@@ -41301,60 +41044,61 @@
         "invalid": 0,
         "status": "ok",
         "grades_computed": false,
-        "last_attempt": "2026-11-30T22:50:23.852Z",
-        "last_success": "2026-11-30T22:50:23.852Z"
+        "last_attempt": "2026-11-30T23:30:23.851Z",
+        "last_success": "2026-11-30T23:30:23.851Z"
       },
       "ebay_acquisition": {
         "status": "ready",
         "queries": 4,
-        "candidates": 3,
+        "candidates": 0,
         "errors": [],
         "purpose": "Official active Buy It Now acquisition; NEW only, not sold evidence",
         "query_budget": 4,
         "queries_by_category": {
-          "lego": 2,
-          "gaming": 1,
-          "trainers": 1
+          "lego": 3,
+          "gaming": 1
         },
         "query_details": [
           {
-            "query": "LEGO 60462",
+            "query": "LEGO 21276",
             "category": "lego",
-            "samples": 0,
-            "rejected": {},
-            "sort": "newlyListed",
-            "max_item_price": 19.01,
-            "max_landed_price": 19.01,
-            "target_status": "usable_configured_cost_target",
-            "ceiling_basis": "Item-price filter is necessary only; post-check fixed delivery; revalue against independent competition before any signal"
-          },
-          {
-            "query": "marvels spider man 2 ps5",
-            "category": "gaming",
             "samples": 0,
             "rejected": {
-              "identity_or_condition": 6
+              "identity_or_condition": 1
             },
-            "sort": "newlyListed",
-            "max_item_price": 14.17,
-            "max_landed_price": 14.17,
+            "sort": "price",
+            "max_item_price": 8.05,
+            "max_landed_price": 8.05,
             "target_status": "usable_configured_cost_target",
             "ceiling_basis": "Item-price filter is necessary only; post-check fixed delivery; revalue against independent competition before any signal"
           },
           {
-            "query": "LEGO 11505",
-            "category": "lego",
+            "query": "hellraiser revival day one edition xbox series x",
+            "category": "gaming",
             "samples": 0,
             "rejected": {},
             "sort": "newlyListed",
-            "max_item_price": 31.33,
-            "max_landed_price": 31.33,
+            "max_item_price": 16.23,
+            "max_landed_price": 16.23,
             "target_status": "usable_configured_cost_target",
             "ceiling_basis": "Item-price filter is necessary only; post-check fixed delivery; revalue against independent competition before any signal"
           },
           {
-            "query": "Nike HF5441-100",
-            "category": "trainers",
+            "query": "LEGO 72046",
+            "category": "lego",
+            "samples": 0,
+            "rejected": {
+              "identity_or_condition": 4
+            },
+            "sort": "newlyListed",
+            "max_item_price": 19.43,
+            "max_landed_price": 19.43,
+            "target_status": "usable_configured_cost_target",
+            "ceiling_basis": "Item-price filter is necessary only; post-check fixed delivery; revalue against independent competition before any signal"
+          },
+          {
+            "query": "LEGO 721518",
+            "category": "lego",
             "samples": 0,
             "rejected": {},
             "sort": "price",
@@ -41367,11 +41111,11 @@
         "target_selection": {
           "contexts_examined": 150,
           "context_reasons": {
-            "not_usable": 143,
-            "eligible": 4,
+            "not_usable": 142,
+            "eligible": 5,
             "query_cooldown": 3
           },
-          "eligible_distinct_queries": 4,
+          "eligible_distinct_queries": 5,
           "duplicate_contexts_collapsed": 0,
           "selection_limit": 3,
           "selected_price_queries": 3,
@@ -41380,7 +41124,7 @@
         "price_led_queries": 3,
         "research_discovery_queries": 1,
         "persistent_watchlist": 150,
-        "query": "LEGO 60462",
+        "query": "LEGO 21276",
         "matched_shipped_samples": 0,
         "rejections": {},
         "watchlist_products": 206
@@ -41398,29 +41142,29 @@
         "status": "reviewed exact cash quotes only"
       }
     },
-    "new": 15,
-    "rescanned": 508,
+    "new": 7,
+    "rescanned": 513,
     "price_changed": 0,
-    "previous_success": "2026-11-30T22:28:31+00:00",
-    "gap_minutes": 33.0,
+    "previous_success": "2026-11-30T23:03:18+00:00",
+    "gap_minutes": 32.5,
     "publication_holds": {
-      "eligible": 9,
-      "held": 514,
+      "eligible": 8,
+      "held": 512,
       "reasons": {
-        "no_supported_resale_estimate": 503,
+        "no_supported_resale_estimate": 500,
         "fewer_than_three_exact_independent_comparators": 3,
-        "low_price_not_supported": 5,
+        "low_price_not_supported": 6,
         "uncertain_competitor_coupon": 2,
         "detail_check_pending": 1
       },
       "by_category": {
-        "gaming": 137,
-        "other": 24,
         "tech": 61,
-        "fragrance": 33,
-        "lego": 178,
+        "lego": 179,
+        "gaming": 134,
+        "other": 24,
+        "trainers": 71,
         "tools": 10,
-        "trainers": 71
+        "fragrance": 33
       }
     },
     "excluded_nonphysical": [
@@ -41651,15 +41395,9 @@
       }
     ],
     "source_coverage": {
-      "ebay_browse": {
-        "offers": 3,
-        "new": 0,
-        "estimated": 0,
-        "actionable": 0
-      },
       "hotukdeals": {
         "offers": 520,
-        "new": 15,
+        "new": 7,
         "estimated": 20,
         "actionable": 0
       }
@@ -41703,21 +41441,21 @@
       "reserved_tools": 2
     },
     "publication_stages": {
-      "offers_scanned": 523,
+      "offers_scanned": 520,
       "research_models_generated": 20,
-      "supported_market_estimates": 9,
-      "publication_qualified_cards": 9,
-      "route_eligible_cards": 9,
+      "supported_market_estimates": 8,
+      "publication_qualified_cards": 8,
+      "route_eligible_cards": 8,
       "route_eligibility_scope": "policy/format admission only; live availability, destination, limits and notification deduplication still apply",
       "buying_signals": 0,
       "opportunity_candidates": 0,
-      "research_watch_candidates": 9,
+      "research_watch_candidates": 8,
       "above_budget_priced_watch": 1,
-      "research_holds": 514,
+      "research_holds": 512,
       "hold_reasons": {
-        "no_supported_resale_estimate": 503,
+        "no_supported_resale_estimate": 500,
         "fewer_than_three_exact_independent_comparators": 3,
-        "low_price_not_supported": 5,
+        "low_price_not_supported": 6,
         "uncertain_competitor_coupon": 2,
         "detail_check_pending": 1
       },
@@ -41730,15 +41468,15 @@
         },
         "lego": {
           "offers": 185,
-          "supported": 7,
-          "publication_qualified": 7,
-          "holds": 178
+          "supported": 6,
+          "publication_qualified": 6,
+          "holds": 179
         },
         "gaming": {
-          "offers": 139,
+          "offers": 136,
           "supported": 2,
           "publication_qualified": 2,
-          "holds": 137
+          "holds": 134
         },
         "tools": {
           "offers": 10,
@@ -41765,7 +41503,7 @@
           "holds": 24
         }
       },
-      "inbound_known": 10,
+      "inbound_known": 7,
       "inbound_unknown": 513
     },
     "routing_destinations": {
@@ -41814,7 +41552,7 @@
       "product_messages_delivered": 0,
       "by_route": {}
     },
-    "review_candidates": 373,
+    "review_candidates": 370,
     "lego_image_validation": {
       "checked": 32,
       "cached": 35,
@@ -41824,20 +41562,20 @@
       "paused_hosts": {}
     },
     "pricing_labels": {
-      "exact_priced": 9,
-      "research_model_only": 11,
-      "unpriced": 503,
+      "exact_priced": 8,
+      "research_model_only": 12,
+      "unpriced": 500,
       "approximate_priced": null,
       "label_note": "approximate_priced renamed to research_model_only (Task 16 Part D); exact_priced requires publication.allowed supported selling/listing price"
     },
-    "images_available": 412,
+    "images_available": 409,
     "lego_images_available": 74,
     "delivery_mode": "live",
     "execution": {
       "revision": "46781f85db7c7c71b6ad24f4273500ed70741c9f",
-      "run_id": "46532322694",
+      "run_id": "46537691281",
       "event": "workflow_dispatch",
-      "parent_run_id": "46526741670"
+      "parent_run_id": "46532322694"
     },
     "seen_price_change": {
       "reposts_allowed": 0,
@@ -41860,17 +41598,6 @@
           "title": "LEGO Botanicals Woodland Mushrooms 11505",
           "current_price": 43.52,
           "last_delivered_price": 43.52,
-          "pct_change": 0.0,
-          "would_deliver": false,
-          "reason": "price_change_under_10pct",
-          "is_repost": false
-        },
-        {
-          "identity": "w:ask-model-v1:https://www.hotukdeals.com/deals/lego-retro-sets-5052759",
-          "url": "https://www.hotukdeals.com/deals/lego-retro-sets-5052759",
-          "title": "LEGO Creator 3in1 Retro Gaming Console 31380",
-          "current_price": 11.99,
-          "last_delivered_price": 11.99,
           "pct_change": 0.0,
           "would_deliver": false,
           "reason": "price_change_under_10pct",
