@@ -2,6 +2,830 @@
   "schema_version": 1,
   "candidates": [
     {
+      "title": "LEGO Star Wars Millennium Falcon 75375",
+      "url": "https://www.hotukdeals.com/deals/lego-star-wars-millennium-falcon-75375-5053096",
+      "policy_key": "26cec2e6af35c99853e49257",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 49.99,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/300x300/qt/55/5053096_1.jpg",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/300x300/qt/55/5053096_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/150x150/qt/55/5053096_1.jpg"
+      ],
+      "thumb": "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/300x300/qt/55/5053096_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-star-wars-millennium-falcon-75375-5053096",
+      "landed_cost": null,
+      "breakeven_sell": 66.77,
+      "sell_for_minimum_profit": 90.73,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 20,
+      "first_seen": "2026-12-01T01:21:38+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Star+Wars+Millennium+Falcon+75375&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "wide_spread",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "LEGO 75375",
+        "category": "lego",
+        "name_terms": [
+          "falcon",
+          "millennium"
+        ],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-12-01T01:21:40+00:00",
+        "date": "2026-12-01",
+        "sample_count": 19,
+        "listed_total_low": 29.99,
+        "listed_total_p25": 55.84,
+        "listed_total_median": 58.99,
+        "listed_total_p75": 62.51,
+        "listed_total_high": 65.19,
+        "status": "wide_spread",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
+          "Wide spread: variants/outliers may remain; no values silently discarded."
+        ],
+        "offers": [
+          {
+            "item_id": "v1|336719528346|0",
+            "seller": "bricksaretheway",
+            "image": "https://i.ebayimg.com/images/g/5jgAAeSwwnlqbbhe/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": true,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/336719528346",
+            "title": "Star Wars Millennium Falcon 1052 Piece Building Brick Set Not Lego 75375",
+            "declared_condition": "new",
+            "item_price": 29.99,
+            "shipping": 0.0,
+            "listed_total": 29.99
+          },
+          {
+            "item_id": "v1|900123869193|0",
+            "seller": "pounds_shops",
+            "image": "https://i.ebayimg.com/images/g/o40AAeSwJVdrCFvk/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/900123869193",
+            "title": "LEGO Star Wars Millennium Falcon 75375 Set for Adults Collectible Starship Model",
+            "declared_condition": "new",
+            "item_price": 34.99,
+            "shipping": 0.0,
+            "listed_total": 34.99
+          },
+          {
+            "item_id": "v1|920185037592|0",
+            "seller": "shahtheeagle",
+            "image": "https://i.ebayimg.com/images/g/eK8AAeSwiOVrB2Uk/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/920185037592",
+            "title": "LEGO Star Wars Millennium Falcon 75375 Set for Adults Collectible Starship Model",
+            "declared_condition": "new",
+            "item_price": 35.69,
+            "shipping": 0.0,
+            "listed_total": 35.69
+          },
+          {
+            "item_id": "v1|318163969814|0",
+            "seller": "shanah-3426",
+            "image": "https://i.ebayimg.com/images/g/apEAAeSwPXpp4o2y/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/318163969814",
+            "title": "LEGO Star Wars 75375 Millennium Falcon Building Kit, Age 18+, 921pcs",
+            "declared_condition": "new",
+            "item_price": 50.93,
+            "shipping": 3.71,
+            "listed_total": 54.64
+          },
+          {
+            "item_id": "v1|940068027613|0",
+            "seller": "woz1010",
+            "image": "https://i.ebayimg.com/images/g/wSkAAeSwjzpq7KLH/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/940068027613",
+            "title": "LEGO Star Wars: Millennium Falcon (75375)",
+            "declared_condition": "new",
+            "item_price": 52.7,
+            "shipping": 2.94,
+            "listed_total": 55.64
+          },
+          {
+            "item_id": "v1|168670556373|0",
+            "seller": "dans*bargains45",
+            "image": "https://i.ebayimg.com/images/g/YOMAAeSw7zhqnoKH/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168670556373",
+            "title": "Lego Star Wars : Millennium Falcon ( 75375) Brand new and unopened ",
+            "declared_condition": "new",
+            "item_price": 52.65,
+            "shipping": 3.38,
+            "listed_total": 56.03
+          },
+          {
+            "item_id": "v1|206684016192|0",
+            "seller": "kenadams1177",
+            "image": "https://i.ebayimg.com/images/g/rpAAAeSw1ONq8DAg/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/206684016192",
+            "title": "LEGO Star Wars Millennium Falcon Starship Collection 75375 New Sealed",
+            "declared_condition": "new",
+            "item_price": 52.7,
+            "shipping": 4.06,
+            "listed_total": 56.76
+          },
+          {
+            "item_id": "v1|336510137319|0",
+            "seller": "lakelands25",
+            "image": "https://i.ebayimg.com/images/g/s~cAAeSwiwJpy4On/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/336510137319",
+            "title": "LEGO Star Wars: Millennium Falcon (75375)",
+            "declared_condition": "new",
+            "item_price": 54.3,
+            "shipping": 2.94,
+            "listed_total": 57.24
+          },
+          {
+            "item_id": "v1|940133663885|0",
+            "seller": "mjw8908",
+            "image": "https://i.ebayimg.com/images/g/TsYAAeSwkcdrDUl~/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/940133663885",
+            "title": "LEGO Star Wars Millennium Falcon 75375 - 25th Year - Rare",
+            "declared_condition": "new",
+            "item_price": 54.78,
+            "shipping": 3.38,
+            "listed_total": 58.16
+          },
+          {
+            "item_id": "v1|257879666687|0",
+            "seller": "game_geek_and_beyond",
+            "image": "https://i.ebayimg.com/images/g/bHgAAeSwwrxrDgPe/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/257879666687",
+            "title": "LEGO Star Wars 75375 Millennium Falcon \u2013 25th Anniversary \u2013 921 Pieces \u2013 Sealed",
+            "declared_condition": "new",
+            "item_price": 58.99,
+            "shipping": 0.0,
+            "listed_total": 58.99
+          },
+          {
+            "item_id": "v1|880096342402|0",
+            "seller": "gillfly68",
+            "image": "https://i.ebayimg.com/images/g/gTQAAOSwShBmpcq6/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/880096342402",
+            "title": "LEGO Star Wars 75375 Millennium Falcon 921 pcs Display Model 18",
+            "declared_condition": "new",
+            "item_price": 57.89,
+            "shipping": 3.38,
+            "listed_total": 61.27
+          },
+          {
+            "item_id": "v1|377572566798|0",
+            "seller": "an5718783",
+            "image": "https://i.ebayimg.com/images/g/qUwAAeSwR5Vq0N1w/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377572566798",
+            "title": "LEGO Star Wars Millennium Falcon 75375 \u2013 25th Anniversary \u2013 921 Pieces",
+            "declared_condition": "new",
+            "item_price": 57.89,
+            "shipping": 3.38,
+            "listed_total": 61.27
+          },
+          {
+            "item_id": "v1|257494792457|0",
+            "seller": "rystonuk",
+            "image": "https://i.ebayimg.com/images/g/onoAAeSwZQpp-7NF/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/257494792457",
+            "title": "LEGO 75375 Star Wars Millennium Falcon   New & sealed.",
+            "declared_condition": "new",
+            "item_price": 57.99,
+            "shipping": 3.38,
+            "listed_total": 61.37
+          },
+          {
+            "item_id": "v1|168708216115|0",
+            "seller": "ka657484",
+            "image": "https://i.ebayimg.com/images/g/Q0IAAeSwbw5qspLh/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168708216115",
+            "title": "LEGO 75375  Star Wars Millennium Falcon Set, UNOPENED/BRAND NEW/FREE POSTAGE!",
+            "declared_condition": "new",
+            "item_price": 58.99,
+            "shipping": 2.94,
+            "listed_total": 61.93
+          },
+          {
+            "item_id": "v1|860106648046|0",
+            "seller": "muha398372",
+            "image": "https://i.ebayimg.com/images/g/vXAAAeSwHt1q6NuF/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860106648046",
+            "title": "LEGO Star Wars 75375 Millennium Falcon 25th Anniversary Model Set for Adults",
+            "declared_condition": "new",
+            "item_price": 63.09,
+            "shipping": 0.0,
+            "listed_total": 63.09
+          },
+          {
+            "item_id": "v1|318839281938|0",
+            "seller": "glynikraus3",
+            "image": "https://i.ebayimg.com/images/g/MfQAAeSwKVxqmaI8/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/318839281938",
+            "title": "LEGO 75375  Star Wars Millennium Falcon Set, UNOPENED/BRAND NEW/FREE POSTAGE!",
+            "declared_condition": "new",
+            "item_price": 63.09,
+            "shipping": 0.0,
+            "listed_total": 63.09
+          },
+          {
+            "item_id": "v1|167571978271|0",
+            "seller": "andal-4110",
+            "image": "https://i.ebayimg.com/images/g/gTQAAOSwShBmpcq6/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/167571978271",
+            "title": "LEGO Star Wars: Millennium Falcon (75375)",
+            "declared_condition": "new",
+            "item_price": 63.09,
+            "shipping": 0.0,
+            "listed_total": 63.09
+          },
+          {
+            "item_id": "v1|157816567222|0",
+            "seller": "clearing-way",
+            "image": "https://i.ebayimg.com/images/g/8T0AAeSwwFVp1PSP/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/157816567222",
+            "title": "LEGO Star Wars Millennium Falcon set (75375)",
+            "declared_condition": "new",
+            "item_price": 63.1,
+            "shipping": 0.0,
+            "listed_total": 63.1
+          },
+          {
+            "item_id": "v1|389692076322|0",
+            "seller": "lilypad1306",
+            "image": "https://i.ebayimg.com/images/g/ma4AAeSwa01pph2M/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/389692076322",
+            "title": "LEGO Star Wars: Millennium Falcon (75375) - Sealed In Box",
+            "declared_condition": "new",
+            "item_price": 59.98,
+            "shipping": 5.21,
+            "listed_total": 65.19
+          }
+        ],
+        "rejected": {
+          "identity_or_condition": 28,
+          "multi_variant_listing": 1,
+          "price_currency_or_shipping_unknown": 2
+        },
+        "query_aliases": [
+          "LEGO Star Wars Millennium Falcon 75375"
+        ]
+      },
+      "ask_estimate": {
+        "model": "competitor-asks-v1",
+        "category": "lego",
+        "detail_status": "not_required",
+        "competitor_coupon_unknown": true,
+        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
+        "query": "LEGO 75375",
+        "observed_at": "2026-12-01T01:21:40+00:00",
+        "condition": "new (seller declared)",
+        "region": "GB",
+        "sample_count": 19,
+        "seller_count": 19,
+        "unknown_seller_samples": 0,
+        "low_price_supporting_sellers": 1,
+        "confidence": "low",
+        "wide_spread": true,
+        "competition_low": 29.99,
+        "competition_high": 65.19,
+        "estimated_resale": 29.09,
+        "estimated_range": [
+          26.99,
+          29.99
+        ],
+        "suggested_listing": 29.98,
+        "quick_sale_model": 26.99,
+        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
+        "regular_price_reference": null,
+        "regular_price_status": "Not established; unmarked offers may also be discounted",
+        "advertised_original_range": null,
+        "discount_overlap": true,
+        "discount_note": "Same promotion or equally cheap competition exists; no exclusive edge implied",
+        "advertised_discount_competitors": 0,
+        "same_promotion_references_excluded": 0,
+        "acquisition_excluded": 0,
+        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
+        "item_price": 49.99,
+        "delivery_known": false,
+        "landed_cost": null,
+        "net": null,
+        "roi": null,
+        "net_before_unknown_delivery": -31.47,
+        "max_landed_buy": 10.52,
+        "max_item_buy": null,
+        "delivery_headroom": -39.47,
+        "fees": 4.41,
+        "outbound_postage": 4.79,
+        "packaging": 0.5,
+        "returns_allowance": 0.87,
+        "estimated_opportunity": false,
+        "worth_reviewing": false,
+        "above_budget": false,
+        "policy": {
+          "community_index": 0,
+          "cap": 60.0,
+          "strong_net": 8,
+          "strong_roi": 0.4,
+          "review_net": 10.0,
+          "review_roi": 0.2,
+          "review_stress_drop": 0.1,
+          "review_stress_net": 5.0,
+          "review_stress_roi": 0.1,
+          "watch_ceiling": 150.0
+        },
+        "review_stress_sale": 26.18,
+        "review_stress_net": null,
+        "review_stress_roi": null,
+        "review_stress_passed": false,
+        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
+        "review_max_landed_buy": 8.52,
+        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "checks": [
+          "Fewer than five independent sellers or fewer than two supporting the low price",
+          "Low competing offers advertise coupons; check effective competition before buying",
+          "Inbound delivery unknown; profit is only an upper bound",
+          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
+          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
+          "Check current retailer stock, checkout price and exact variant before buying"
+        ],
+        "sources": [
+          {
+            "item_id": "v1|336719528346|0",
+            "seller": "bricksaretheway",
+            "image": "https://i.ebayimg.com/images/g/5jgAAeSwwnlqbbhe/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": true,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/336719528346",
+            "title": "Star Wars Millennium Falcon 1052 Piece Building Brick Set Not Lego 75375",
+            "declared_condition": "new",
+            "item_price": 29.99,
+            "shipping": 0.0,
+            "listed_total": 29.99,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|900123869193|0",
+            "seller": "pounds_shops",
+            "image": "https://i.ebayimg.com/images/g/o40AAeSwJVdrCFvk/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/900123869193",
+            "title": "LEGO Star Wars Millennium Falcon 75375 Set for Adults Collectible Starship Model",
+            "declared_condition": "new",
+            "item_price": 34.99,
+            "shipping": 0.0,
+            "listed_total": 34.99,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|920185037592|0",
+            "seller": "shahtheeagle",
+            "image": "https://i.ebayimg.com/images/g/eK8AAeSwiOVrB2Uk/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/920185037592",
+            "title": "LEGO Star Wars Millennium Falcon 75375 Set for Adults Collectible Starship Model",
+            "declared_condition": "new",
+            "item_price": 35.69,
+            "shipping": 0.0,
+            "listed_total": 35.69,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|318163969814|0",
+            "seller": "shanah-3426",
+            "image": "https://i.ebayimg.com/images/g/apEAAeSwPXpp4o2y/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/318163969814",
+            "title": "LEGO Star Wars 75375 Millennium Falcon Building Kit, Age 18+, 921pcs",
+            "declared_condition": "new",
+            "item_price": 50.93,
+            "shipping": 3.71,
+            "listed_total": 54.64,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|940068027613|0",
+            "seller": "woz1010",
+            "image": "https://i.ebayimg.com/images/g/wSkAAeSwjzpq7KLH/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/940068027613",
+            "title": "LEGO Star Wars: Millennium Falcon (75375)",
+            "declared_condition": "new",
+            "item_price": 52.7,
+            "shipping": 2.94,
+            "listed_total": 55.64,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|168670556373|0",
+            "seller": "dans*bargains45",
+            "image": "https://i.ebayimg.com/images/g/YOMAAeSw7zhqnoKH/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168670556373",
+            "title": "Lego Star Wars : Millennium Falcon ( 75375) Brand new and unopened ",
+            "declared_condition": "new",
+            "item_price": 52.65,
+            "shipping": 3.38,
+            "listed_total": 56.03,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|206684016192|0",
+            "seller": "kenadams1177",
+            "image": "https://i.ebayimg.com/images/g/rpAAAeSw1ONq8DAg/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/206684016192",
+            "title": "LEGO Star Wars Millennium Falcon Starship Collection 75375 New Sealed",
+            "declared_condition": "new",
+            "item_price": 52.7,
+            "shipping": 4.06,
+            "listed_total": 56.76,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|336510137319|0",
+            "seller": "lakelands25",
+            "image": "https://i.ebayimg.com/images/g/s~cAAeSwiwJpy4On/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/336510137319",
+            "title": "LEGO Star Wars: Millennium Falcon (75375)",
+            "declared_condition": "new",
+            "item_price": 54.3,
+            "shipping": 2.94,
+            "listed_total": 57.24,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|940133663885|0",
+            "seller": "mjw8908",
+            "image": "https://i.ebayimg.com/images/g/TsYAAeSwkcdrDUl~/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/940133663885",
+            "title": "LEGO Star Wars Millennium Falcon 75375 - 25th Year - Rare",
+            "declared_condition": "new",
+            "item_price": 54.78,
+            "shipping": 3.38,
+            "listed_total": 58.16,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|257879666687|0",
+            "seller": "game_geek_and_beyond",
+            "image": "https://i.ebayimg.com/images/g/bHgAAeSwwrxrDgPe/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/257879666687",
+            "title": "LEGO Star Wars 75375 Millennium Falcon \u2013 25th Anniversary \u2013 921 Pieces \u2013 Sealed",
+            "declared_condition": "new",
+            "item_price": 58.99,
+            "shipping": 0.0,
+            "listed_total": 58.99,
+            "same_acquisition_promotion": false
+          }
+        ]
+      },
+      "publication_proof": {
+        "ok": false,
+        "reason": "uncertain_competitor_coupon"
+      }
+    },
+    {
       "title": "LEGO Botanicals Cosmos Flowers 11514, 171 Pieces, 3 Faux Flowers, DIY Bouquet, Bedroom Decor, Ages 9+",
       "url": "https://www.hotukdeals.com/deals/lego-botanicals-cosmos-flowers-11514-171-pieces-3-faux-flowers-diy-bouquet-bedroom-decor-ages-9-5052950",
       "policy_key": "b4420e8d44871f06e127bd7c",
@@ -16,8 +840,8 @@
       "item_price": 8.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/dH6Bd/5052950_1/re/300x300/qt/55/5052950_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/dH6Bd/5052950_1/re/300x300/qt/55/5052950_1.jpg",
         "https://images.hotukdeals.com/threads/raw/dH6Bd/5052950_1/re/150x150/qt/55/5052950_1.jpg"
@@ -1191,8 +2015,8 @@
       "item_price": 11.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/h5N1t/5045322_1/re/300x300/qt/55/5045322_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/h5N1t/5045322_1/re/300x300/qt/55/5045322_1.jpg",
         "https://images.hotukdeals.com/threads/raw/h5N1t/5045322_1/re/150x150/qt/55/5045322_1.jpg",
@@ -2215,8 +3039,8 @@
       "item_price": 20.3,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/150x150/qt/55/5047792_1.jpg"
@@ -3805,8 +4629,8 @@
       "item_price": 22.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/0xwEV/5048043_1/re/300x300/qt/55/5048043_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/0xwEV/5048043_1/re/300x300/qt/55/5048043_1.jpg",
         "https://images.hotukdeals.com/threads/raw/0xwEV/5048043_1/re/150x150/qt/55/5048043_1.jpg",
@@ -5220,8 +6044,8 @@
       "item_price": 29.4,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/150x150/qt/55/5047783_1.jpg",
@@ -6474,8 +7298,8 @@
       "item_price": 39.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
         "https://images.hotukdeals.com/threads/raw/8PChE/5046766_1/re/300x300/qt/55/5046766_1.jpg",
@@ -7515,1036 +8339,6 @@
       }
     },
     {
-      "title": "LEGO Botanicals Woodland Mushrooms 11505",
-      "url": "https://www.hotukdeals.com/deals/lego-botanicals-woodland-mushrooms-11505-5052854",
-      "policy_key": "21f699e4a70b881994ae5e1c",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon Germany",
-      "item_price": 43.52,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/150x150/qt/55/5052854_1.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-botanicals-woodland-mushrooms-11505-5052854",
-      "landed_cost": null,
-      "breakeven_sell": 59.03,
-      "sell_for_minimum_profit": 79.88,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-30T18:55:07+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Botanicals+Woodland+Mushrooms+11505&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "LEGO 11505",
-        "category": "lego",
-        "name_terms": [
-          "botanicals",
-          "mushrooms",
-          "woodland"
-        ],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T18:55:08+00:00",
-        "date": "2026-11-30",
-        "sample_count": 24,
-        "listed_total_low": 61.28,
-        "listed_total_p25": 68.31,
-        "listed_total_median": 72.61,
-        "listed_total_p75": 79.09,
-        "listed_total_high": 103.54,
-        "status": "wide_spread",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
-          "Wide spread: variants/outliers may remain; no values silently discarded."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|366849487898|0",
-            "seller": "micks_pick_and_mix_brix",
-            "image": "https://i.ebayimg.com/images/g/96QAAeSwe-9rDXFr/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/366849487898",
-            "title": "LEGO Botanicals Woodland Mushrooms Set 11505 806pcs 18+ Box Separator",
-            "declared_condition": "new",
-            "item_price": 57.9,
-            "shipping": 3.38,
-            "listed_total": 61.28
-          },
-          {
-            "item_id": "v1|407304110982|0",
-            "seller": "arbab2145",
-            "image": "https://i.ebayimg.com/images/g/6GgAAeSwx8xq14zO/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/407304110982",
-            "title": "LEGO Botanicals Woodland Mushrooms, Artificial Plants Set for Adults, 11505",
-            "declared_condition": "new",
-            "item_price": 64.81,
-            "shipping": 0.0,
-            "listed_total": 64.81
-          },
-          {
-            "item_id": "v1|318643519255|0",
-            "seller": "brick404shop",
-            "image": "https://i.ebayimg.com/images/g/-XwAAeSwUFpqZ9Im/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/318643519255",
-            "title": "Lego Woodland Mushroom Botanicals 11505 Display Flower Set - BRAND NEW & SEALED!",
-            "declared_condition": "new",
-            "item_price": 61.99,
-            "shipping": 3.38,
-            "listed_total": 65.37
-          },
-          {
-            "item_id": "v1|860106645329|0",
-            "seller": "muha398372",
-            "image": "https://i.ebayimg.com/images/g/fMcAAeSwOZRq6NtA/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860106645329",
-            "title": "LEGO Botanicals 11505 Woodland Mushrooms Set for Adults",
-            "declared_condition": "new",
-            "item_price": 65.69,
-            "shipping": 0.0,
-            "listed_total": 65.69
-          },
-          {
-            "item_id": "v1|117543259700|0",
-            "seller": "davies8021",
-            "image": "https://i.ebayimg.com/images/g/~ysAAeSwLqhrCB7l/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/117543259700",
-            "title": "LEGO Botanicals Woodland Mushrooms Decor Complete Set 11505",
-            "declared_condition": "new",
-            "item_price": 66.21,
-            "shipping": 0.0,
-            "listed_total": 66.21
-          },
-          {
-            "item_id": "v1|307182484757|0",
-            "seller": "good.online.shop",
-            "image": "https://i.ebayimg.com/images/g/UhYAAeSwBKJqqrZ~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/307182484757",
-            "title": "LEGO Botanicals: 11505 Woodland Mushrooms Brand New Sealed Excellent Condition",
-            "declared_condition": "new",
-            "item_price": 65.18,
-            "shipping": 2.94,
-            "listed_total": 68.12
-          },
-          {
-            "item_id": "v1|168498624966|0",
-            "seller": "smartshoppingwithsoze",
-            "image": "https://i.ebayimg.com/images/g/eRYAAeSw7uhqQRZM/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168498624966",
-            "title": "LEGO Botanicals: Woodland Mushrooms (11505)",
-            "declared_condition": "new",
-            "item_price": 64.99,
-            "shipping": 3.38,
-            "listed_total": 68.37
-          },
-          {
-            "item_id": "v1|398011711796|0",
-            "seller": "jadlamracing",
-            "image": "https://i.ebayimg.com/images/g/3HcAAeSwOhZq~z2W/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/398011711796",
-            "title": "LEGO Botanicals 11505 Woodland Mushrooms Age 18+ 806pcs",
-            "declared_condition": "new",
-            "item_price": 69.99,
-            "shipping": 0.0,
-            "listed_total": 69.99
-          },
-          {
-            "item_id": "v1|407309693234|0",
-            "seller": "weirdtoystreeshop",
-            "image": "https://i.ebayimg.com/images/g/r3EAAeSwoVBq2mqX/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/407309693234",
-            "title": "LEGO Botanicals 11505 Woodland Mushrooms Set for Adults",
-            "declared_condition": "new",
-            "item_price": 67.74,
-            "shipping": 2.94,
-            "listed_total": 70.68
-          },
-          {
-            "item_id": "v1|168473039134|0",
-            "seller": "planszowki",
-            "image": "https://i.ebayimg.com/images/g/fE0AAeSw8n5qNQVN/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168473039134",
-            "title": "LEGO\u00ae Botanicals 11505 Forest Mushrooms",
-            "declared_condition": "new",
-            "item_price": 70.99,
-            "shipping": 0.0,
-            "listed_total": 70.99
-          },
-          {
-            "item_id": "v1|336834657988|0",
-            "seller": "manifoldmakes",
-            "image": "https://i.ebayimg.com/images/g/TcgAAeSw5d9qxyY0/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/336834657988",
-            "title": "LEGO Botanicals 11505 Woodland Mushrooms NEW SEALED 806 Pieces",
-            "declared_condition": "new",
-            "item_price": 68.29,
-            "shipping": 3.38,
-            "listed_total": 71.67
-          },
-          {
-            "item_id": "v1|267702878224|0",
-            "seller": "zatugames",
-            "image": "https://i.ebayimg.com/images/g/H7oAAeSw2MlqM8nv/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267702878224",
-            "title": "Lego Botanicals 11505 Woodland Mushrooms  - Brand New",
-            "declared_condition": "new",
-            "item_price": 72.27,
-            "shipping": 0.0,
-            "listed_total": 72.27
-          },
-          {
-            "item_id": "v1|198427996409|0",
-            "seller": "rarebrix",
-            "image": "https://i.ebayimg.com/images/g/BBUAAeSw-CFq6iX~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/198427996409",
-            "title": "LEGO Botanicals Woodland Mushrooms Building Set 11505",
-            "declared_condition": "new",
-            "item_price": 72.95,
-            "shipping": 0.0,
-            "listed_total": 72.95
-          },
-          {
-            "item_id": "v1|298635100268|0",
-            "seller": "curiousmindsuk",
-            "image": "https://i.ebayimg.com/images/g/mQoAAeSwbr9qjahz/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/298635100268",
-            "title": "Lego Botanicals 11505 Woodland Mushrooms Decor Set for Adults Ages 18+",
-            "declared_condition": "new",
-            "item_price": 74.99,
-            "shipping": 0.0,
-            "listed_total": 74.99
-          },
-          {
-            "item_id": "v1|267841528881|0",
-            "seller": "j7806",
-            "image": "https://i.ebayimg.com/images/g/asgAAeSwqlBq9agU/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267841528881",
-            "title": "LEGO Botanicals 11505 Woodland Mushrooms Age 18+ 806pcs",
-            "declared_condition": "new",
-            "item_price": 73.5,
-            "shipping": 2.94,
-            "listed_total": 76.44
-          },
-          {
-            "item_id": "v1|188576310003|0",
-            "seller": "brickbase13",
-            "image": "https://i.ebayimg.com/images/g/wF8AAeSw5ehqQonh/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/188576310003",
-            "title": "LEGO Botanicals: Woodland Mushrooms (11505)",
-            "declared_condition": "new",
-            "item_price": 73.5,
-            "shipping": 3.38,
-            "listed_total": 76.88
-          },
-          {
-            "item_id": "v1|236850800548|0",
-            "seller": "jameseastbourne",
-            "image": "https://i.ebayimg.com/images/g/khEAAeSwkRRqHfAt/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/236850800548",
-            "title": "LEGO Botanicals Woodland Mushrooms 11505 | Brand New in Sealed Box",
-            "declared_condition": "new",
-            "item_price": 74.99,
-            "shipping": 2.94,
-            "listed_total": 77.93
-          },
-          {
-            "item_id": "v1|960162972109|0",
-            "seller": "theorienthoney",
-            "image": "https://i.ebayimg.com/images/g/iFQAAeSwZbdq7hY6/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/960162972109",
-            "title": "LEGO Botanicals Woodland Mushrooms 11505 Multicolor",
-            "declared_condition": "new",
-            "item_price": 78.79,
-            "shipping": 0.0,
-            "listed_total": 78.79
-          },
-          {
-            "item_id": "v1|318410196401|0",
-            "seller": "jadesshop",
-            "image": "https://i.ebayimg.com/images/g/3QEAAeSwycNqIdu1/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/318410196401",
-            "title": "LEGO Botanicals Woodland Mushrooms Building Set 11505 Display Model 806 pcs 18+",
-            "declared_condition": "new",
-            "item_price": 79.97,
-            "shipping": 0.0,
-            "listed_total": 79.97
-          },
-          {
-            "item_id": "v1|287367354968|0",
-            "seller": "toysntuck",
-            "image": "https://i.ebayimg.com/images/g/pYMAAeSwDQtqHXzB/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287367354968",
-            "title": "Lego 11505 Botanicals Woodland Mushrooms",
-            "declared_condition": "new",
-            "item_price": 88.0,
-            "shipping": 0.0,
-            "listed_total": 88.0
-          },
-          {
-            "item_id": "v1|820281554034|0",
-            "seller": "rarewaves-outlet",
-            "image": "https://i.ebayimg.com/images/g/7MEAAeSw3ntq-NXY/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "advertised_discount",
-            "advertised_original_total": 91.19,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820281554034",
-            "title": "LEGO Botanicals Woodland Mushrooms 11505",
-            "declared_condition": "new",
-            "item_price": 90.65,
-            "shipping": 0.0,
-            "listed_total": 90.65
-          },
-          {
-            "item_id": "v1|800978734193|0",
-            "seller": "normay",
-            "image": "https://i.ebayimg.com/images/g/BN8AAeSwWEBrC16O/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/800978734193",
-            "title": "LEGO Botanicals Woodland Mushrooms 11505",
-            "declared_condition": "new",
-            "item_price": 98.58,
-            "shipping": 0.0,
-            "listed_total": 98.58
-          },
-          {
-            "item_id": "v1|237170579974|0",
-            "seller": "dapperdot",
-            "image": "https://i.ebayimg.com/images/g/B-8AAeSwSk1q7-L2/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/237170579974",
-            "title": "LEGO Botanicals Woodland Mushrooms 11505",
-            "declared_condition": "new",
-            "item_price": 99.53,
-            "shipping": 0.0,
-            "listed_total": 99.53
-          },
-          {
-            "item_id": "v1|860123477157|0",
-            "seller": "primehaven99",
-            "image": "https://i.ebayimg.com/images/g/H2wAAeSwMcFq7-Lb/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860123477157",
-            "title": "LEGO Botanicals Woodland Mushrooms 11505",
-            "declared_condition": "new",
-            "item_price": 103.54,
-            "shipping": 0.0,
-            "listed_total": 103.54
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 8
-        },
-        "query_aliases": [
-          "LEGO Botanicals Woodland Mushrooms 11505"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "lego",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "LEGO 11505",
-        "observed_at": "2026-11-30T18:55:08+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 24,
-        "seller_count": 24,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 5,
-        "confidence": "limited",
-        "wide_spread": true,
-        "competition_low": 61.28,
-        "competition_high": 103.54,
-        "estimated_resale": 59.44,
-        "estimated_range": [
-          55.15,
-          61.28
-        ],
-        "suggested_listing": 61.27,
-        "quick_sale_model": 55.15,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": [
-          91.19,
-          91.19
-        ],
-        "discount_overlap": false,
-        "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 1,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 43.52,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": 0.35,
-        "max_landed_buy": 31.33,
-        "max_item_buy": null,
-        "delivery_headroom": -12.19,
-        "fees": 8.5,
-        "outbound_postage": 4.79,
-        "packaging": 0.5,
-        "returns_allowance": 1.78,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 53.49,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 33.87,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|366849487898|0",
-            "seller": "micks_pick_and_mix_brix",
-            "image": "https://i.ebayimg.com/images/g/96QAAeSwe-9rDXFr/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/366849487898",
-            "title": "LEGO Botanicals Woodland Mushrooms Set 11505 806pcs 18+ Box Separator",
-            "declared_condition": "new",
-            "item_price": 57.9,
-            "shipping": 3.38,
-            "listed_total": 61.28,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|407304110982|0",
-            "seller": "arbab2145",
-            "image": "https://i.ebayimg.com/images/g/6GgAAeSwx8xq14zO/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/407304110982",
-            "title": "LEGO Botanicals Woodland Mushrooms, Artificial Plants Set for Adults, 11505",
-            "declared_condition": "new",
-            "item_price": 64.81,
-            "shipping": 0.0,
-            "listed_total": 64.81,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|318643519255|0",
-            "seller": "brick404shop",
-            "image": "https://i.ebayimg.com/images/g/-XwAAeSwUFpqZ9Im/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/318643519255",
-            "title": "Lego Woodland Mushroom Botanicals 11505 Display Flower Set - BRAND NEW & SEALED!",
-            "declared_condition": "new",
-            "item_price": 61.99,
-            "shipping": 3.38,
-            "listed_total": 65.37,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|860106645329|0",
-            "seller": "muha398372",
-            "image": "https://i.ebayimg.com/images/g/fMcAAeSwOZRq6NtA/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860106645329",
-            "title": "LEGO Botanicals 11505 Woodland Mushrooms Set for Adults",
-            "declared_condition": "new",
-            "item_price": 65.69,
-            "shipping": 0.0,
-            "listed_total": 65.69,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|117543259700|0",
-            "seller": "davies8021",
-            "image": "https://i.ebayimg.com/images/g/~ysAAeSwLqhrCB7l/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/117543259700",
-            "title": "LEGO Botanicals Woodland Mushrooms Decor Complete Set 11505",
-            "declared_condition": "new",
-            "item_price": 66.21,
-            "shipping": 0.0,
-            "listed_total": 66.21,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|307182484757|0",
-            "seller": "good.online.shop",
-            "image": "https://i.ebayimg.com/images/g/UhYAAeSwBKJqqrZ~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/307182484757",
-            "title": "LEGO Botanicals: 11505 Woodland Mushrooms Brand New Sealed Excellent Condition",
-            "declared_condition": "new",
-            "item_price": 65.18,
-            "shipping": 2.94,
-            "listed_total": 68.12,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|168498624966|0",
-            "seller": "smartshoppingwithsoze",
-            "image": "https://i.ebayimg.com/images/g/eRYAAeSw7uhqQRZM/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168498624966",
-            "title": "LEGO Botanicals: Woodland Mushrooms (11505)",
-            "declared_condition": "new",
-            "item_price": 64.99,
-            "shipping": 3.38,
-            "listed_total": 68.37,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|398011711796|0",
-            "seller": "jadlamracing",
-            "image": "https://i.ebayimg.com/images/g/3HcAAeSwOhZq~z2W/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/398011711796",
-            "title": "LEGO Botanicals 11505 Woodland Mushrooms Age 18+ 806pcs",
-            "declared_condition": "new",
-            "item_price": 69.99,
-            "shipping": 0.0,
-            "listed_total": 69.99,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|407309693234|0",
-            "seller": "weirdtoystreeshop",
-            "image": "https://i.ebayimg.com/images/g/r3EAAeSwoVBq2mqX/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/407309693234",
-            "title": "LEGO Botanicals 11505 Woodland Mushrooms Set for Adults",
-            "declared_condition": "new",
-            "item_price": 67.74,
-            "shipping": 2.94,
-            "listed_total": 70.68,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|168473039134|0",
-            "seller": "planszowki",
-            "image": "https://i.ebayimg.com/images/g/fE0AAeSw8n5qNQVN/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168473039134",
-            "title": "LEGO\u00ae Botanicals 11505 Forest Mushrooms",
-            "declared_condition": "new",
-            "item_price": 70.99,
-            "shipping": 0.0,
-            "listed_total": 70.99,
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": true,
-        "title": "LEGO Botanicals Woodland Mushrooms 11505",
-        "query": "LEGO 11505",
-        "kind": "active_ask",
-        "listing": 61.27,
-        "observed_at": "2026-11-30T18:55:08+00:00",
-        "valid_until": "2026-12-01T00:55:08+00:00",
-        "sources": [
-          "https://www.ebay.co.uk/itm/366849487898",
-          "https://www.ebay.co.uk/itm/407304110982",
-          "https://www.ebay.co.uk/itm/318643519255",
-          "https://www.ebay.co.uk/itm/860106645329",
-          "https://www.ebay.co.uk/itm/117543259700",
-          "https://www.ebay.co.uk/itm/307182484757",
-          "https://www.ebay.co.uk/itm/168498624966",
-          "https://www.ebay.co.uk/itm/398011711796",
-          "https://www.ebay.co.uk/itm/407309693234",
-          "https://www.ebay.co.uk/itm/168473039134"
-        ],
-        "comparators": [
-          [
-            "https://www.ebay.co.uk/itm/366849487898",
-            "LEGO Botanicals Woodland Mushrooms Set 11505 806pcs 18+ Box Separator",
-            61.28,
-            3.38,
-            57.9,
-            "micks_pick_and_mix_brix"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/407304110982",
-            "LEGO Botanicals Woodland Mushrooms, Artificial Plants Set for Adults, 11505",
-            64.81,
-            0.0,
-            64.81,
-            "arbab2145"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/318643519255",
-            "Lego Woodland Mushroom Botanicals 11505 Display Flower Set - BRAND NEW & SEALED!",
-            65.37,
-            3.38,
-            61.99,
-            "brick404shop"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/860106645329",
-            "LEGO Botanicals 11505 Woodland Mushrooms Set for Adults",
-            65.69,
-            0.0,
-            65.69,
-            "muha398372"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/117543259700",
-            "LEGO Botanicals Woodland Mushrooms Decor Complete Set 11505",
-            66.21,
-            0.0,
-            66.21,
-            "davies8021"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/307182484757",
-            "LEGO Botanicals: 11505 Woodland Mushrooms Brand New Sealed Excellent Condition",
-            68.12,
-            2.94,
-            65.18,
-            "good.online.shop"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/168498624966",
-            "LEGO Botanicals: Woodland Mushrooms (11505)",
-            68.37,
-            3.38,
-            64.99,
-            "smartshoppingwithsoze"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/398011711796",
-            "LEGO Botanicals 11505 Woodland Mushrooms Age 18+ 806pcs",
-            69.99,
-            0.0,
-            69.99,
-            "jadlamracing"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/407309693234",
-            "LEGO Botanicals 11505 Woodland Mushrooms Set for Adults",
-            70.68,
-            2.94,
-            67.74,
-            "weirdtoystreeshop"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/168473039134",
-            "LEGO\u00ae Botanicals 11505 Forest Mushrooms",
-            70.99,
-            0.0,
-            70.99,
-            "planszowki"
-          ]
-        ],
-        "category": "lego"
-      }
-    },
-    {
       "title": "LEGO Pok\u00e9mon SMART Play: Mewtwo\u2019s Lab Break 72163",
       "url": "https://www.hotukdeals.com/deals/lego-pokemon-smart-play-mewtwos-lab-break-72163-5045185",
       "policy_key": "ccb5a26bfbb6c8dddcff3953",
@@ -8559,8 +8353,8 @@
       "item_price": 48.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6OCIs/5045185_1/re/300x300/qt/55/5045185_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6OCIs/5045185_1/re/300x300/qt/55/5045185_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6OCIs/5045185_1/re/150x150/qt/55/5045185_1.jpg",
@@ -10804,8 +10598,8 @@
       "item_price": 85.51,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/300x300/qt/55/5051996_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/300x300/qt/55/5051996_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ZjGvP/5051996_1/re/150x150/qt/55/5051996_1.jpg"
@@ -11824,8 +11618,8 @@
       "item_price": 87.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/150x150/qt/55/5050758_1.jpg"
@@ -12779,8 +12573,8 @@
       "item_price": 93.58,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/150x150/qt/55/5047773_1.jpg",
@@ -14065,8 +13859,8 @@
       "item_price": 124.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/300x300/qt/55/5052717_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/300x300/qt/55/5052717_1.jpg",
         "https://images.hotukdeals.com/threads/raw/xJBCj/5052717_1/re/150x150/qt/55/5052717_1.jpg"
@@ -14252,1142 +14046,6 @@
       }
     },
     {
-      "title": "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
-      "url": "https://www.ebay.co.uk/itm/377689465965",
-      "policy_key": "092a139aee910e475c499e11",
-      "category": "gaming",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 47.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://i.ebayimg.com/images/g/KukAAeSwDQFrDY5t/s-l225.jpg",
-      "image_basis": "Own Browse listing image",
-      "image_source_url": "https://www.ebay.co.uk/itm/377689465965",
-      "landed_cost": 47.99,
-      "breakeven_sell": 61.0,
-      "sell_for_minimum_profit": 83.67,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 5,
-      "first_seen": "2026-12-01T00:10:17+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Call+Of+Duty%3A+Modern+Warfare+4+Xbox+Series+X+Game&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "indicative_only",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "call of duty modern warfare 4 xbox series x",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-01T00:10:22+00:00",
-        "date": "2026-12-01",
-        "sample_count": 5,
-        "listed_total_low": 47.99,
-        "listed_total_p25": 70.85,
-        "listed_total_median": 70.95,
-        "listed_total_p75": 70.99,
-        "listed_total_high": 71.65,
-        "status": "indicative_only",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|377689465965|0",
-            "seller": "bazamo_0",
-            "image": "https://i.ebayimg.com/images/g/KukAAeSwDQFrDY5t/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377689465965",
-            "title": "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
-            "declared_condition": "new",
-            "item_price": 47.99,
-            "shipping": 0.0,
-            "listed_total": 47.99,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|178498809678|0",
-            "seller": "shopto_outlet",
-            "image": "https://i.ebayimg.com/images/g/Hy4AAeSwp1dqqUmz/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/178498809678",
-            "title": "Call of Duty: Modern Warfare 4 - Xbox Series X",
-            "declared_condition": "new",
-            "item_price": 70.85,
-            "shipping": 0.0,
-            "listed_total": 70.85,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|800714106875|0",
-            "seller": "thegamecollectionoutlet",
-            "image": "https://i.ebayimg.com/images/g/lr8AAeSw6oFq2Mct/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/800714106875",
-            "title": "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING",
-            "declared_condition": "new",
-            "item_price": 70.95,
-            "shipping": 0.0,
-            "listed_total": 70.95,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|287588215722|0",
-            "seller": "itemdropuk",
-            "image": "https://i.ebayimg.com/images/g/tMEAAeSwOwdq2el5/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287588215722",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) New Sealed Game",
-            "declared_condition": "new",
-            "item_price": 70.99,
-            "shipping": 0.0,
-            "listed_total": 70.99,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|920056682366|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/TT0AAeSwl-xq1x5S/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/920056682366",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 71.65,
-            "shipping": 0.0,
-            "listed_total": 71.65,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 17
-        },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
-        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
-        "query_aliases": [
-          "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
-          "Call of duty modern warfare 4 xbox series x with code - free C&C"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "gaming",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "call of duty modern warfare 4 xbox series x",
-        "observed_at": "2026-12-01T00:10:22+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 4,
-        "seller_count": 4,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 4,
-        "confidence": "low",
-        "wide_spread": false,
-        "competition_low": 70.85,
-        "competition_high": 71.65,
-        "estimated_resale": 68.72,
-        "estimated_range": [
-          63.76,
-          70.85
-        ],
-        "suggested_listing": 70.84,
-        "quick_sale_model": 63.76,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": false,
-        "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 1,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 47.99,
-        "delivery_known": true,
-        "landed_cost": 47.99,
-        "net": 6.54,
-        "roi": 13.6,
-        "net_before_unknown_delivery": null,
-        "max_landed_buy": 38.95,
-        "max_item_buy": 38.95,
-        "delivery_headroom": -9.04,
-        "fees": 8.93,
-        "outbound_postage": 2.7,
-        "packaging": 0.5,
-        "returns_allowance": 2.06,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 61.84,
-        "review_stress_net": 0.7,
-        "review_stress_roi": 1.5,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 43.69,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|178498809678|0",
-            "seller": "shopto_outlet",
-            "image": "https://i.ebayimg.com/images/g/Hy4AAeSwp1dqqUmz/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/178498809678",
-            "title": "Call of Duty: Modern Warfare 4 - Xbox Series X",
-            "declared_condition": "new",
-            "item_price": 70.85,
-            "shipping": 0.0,
-            "listed_total": 70.85,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|800714106875|0",
-            "seller": "thegamecollectionoutlet",
-            "image": "https://i.ebayimg.com/images/g/lr8AAeSw6oFq2Mct/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/800714106875",
-            "title": "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING",
-            "declared_condition": "new",
-            "item_price": 70.95,
-            "shipping": 0.0,
-            "listed_total": 70.95,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|287588215722|0",
-            "seller": "itemdropuk",
-            "image": "https://i.ebayimg.com/images/g/tMEAAeSwOwdq2el5/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287588215722",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) New Sealed Game",
-            "declared_condition": "new",
-            "item_price": 70.99,
-            "shipping": 0.0,
-            "listed_total": 70.99,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|920056682366|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/TT0AAeSwl-xq1x5S/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/920056682366",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 71.65,
-            "shipping": 0.0,
-            "listed_total": 71.65,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": true,
-        "title": "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
-        "query": "call of duty modern warfare 4 xbox series x",
-        "kind": "active_ask",
-        "listing": 70.84,
-        "observed_at": "2026-12-01T00:10:22+00:00",
-        "valid_until": "2026-12-01T06:10:22+00:00",
-        "sources": [
-          "https://www.ebay.co.uk/itm/178498809678",
-          "https://www.ebay.co.uk/itm/800714106875",
-          "https://www.ebay.co.uk/itm/287588215722",
-          "https://www.ebay.co.uk/itm/920056682366"
-        ],
-        "comparators": [
-          [
-            "https://www.ebay.co.uk/itm/178498809678",
-            "Call of Duty: Modern Warfare 4 - Xbox Series X",
-            70.85,
-            0.0,
-            70.85,
-            "shopto_outlet"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/800714106875",
-            "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING",
-            70.95,
-            0.0,
-            70.95,
-            "thegamecollectionoutlet"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/287588215722",
-            "Call of Duty: Modern Warfare 4 (Xbox Series X) New Sealed Game",
-            70.99,
-            0.0,
-            70.99,
-            "itemdropuk"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/920056682366",
-            "Call of Duty: Modern Warfare 4 (Xbox Series X) - Brand New and Sealed",
-            71.65,
-            0.0,
-            71.65,
-            "hitcouk"
-          ]
-        ],
-        "category": "gaming"
-      }
-    },
-    {
-      "title": "Call of Duty: Modern Warfare 4 - Xbox Series X",
-      "url": "https://www.ebay.co.uk/itm/178498809678",
-      "policy_key": "59c492e549c0556e0f6ca618",
-      "category": "gaming",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 70.85,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://i.ebayimg.com/images/g/Hy4AAeSwp1dqqUmz/s-l225.jpg",
-      "image_basis": "Own Browse listing image",
-      "image_source_url": "https://www.ebay.co.uk/itm/178498809678",
-      "landed_cost": 70.85,
-      "breakeven_sell": 87.99,
-      "sell_for_minimum_profit": 121.45,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 5,
-      "first_seen": "2026-11-23T21:58:39+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Call+of+Duty%3A+Modern+Warfare+4&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "indicative_only",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "call of duty modern warfare 4 xbox series x",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-01T00:10:22+00:00",
-        "date": "2026-12-01",
-        "sample_count": 5,
-        "listed_total_low": 47.99,
-        "listed_total_p25": 70.85,
-        "listed_total_median": 70.95,
-        "listed_total_p75": 70.99,
-        "listed_total_high": 71.65,
-        "status": "indicative_only",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|377689465965|0",
-            "seller": "bazamo_0",
-            "image": "https://i.ebayimg.com/images/g/KukAAeSwDQFrDY5t/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377689465965",
-            "title": "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
-            "declared_condition": "new",
-            "item_price": 47.99,
-            "shipping": 0.0,
-            "listed_total": 47.99,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|178498809678|0",
-            "seller": "shopto_outlet",
-            "image": "https://i.ebayimg.com/images/g/Hy4AAeSwp1dqqUmz/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/178498809678",
-            "title": "Call of Duty: Modern Warfare 4 - Xbox Series X",
-            "declared_condition": "new",
-            "item_price": 70.85,
-            "shipping": 0.0,
-            "listed_total": 70.85,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|800714106875|0",
-            "seller": "thegamecollectionoutlet",
-            "image": "https://i.ebayimg.com/images/g/lr8AAeSw6oFq2Mct/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/800714106875",
-            "title": "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING",
-            "declared_condition": "new",
-            "item_price": 70.95,
-            "shipping": 0.0,
-            "listed_total": 70.95,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|287588215722|0",
-            "seller": "itemdropuk",
-            "image": "https://i.ebayimg.com/images/g/tMEAAeSwOwdq2el5/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287588215722",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) New Sealed Game",
-            "declared_condition": "new",
-            "item_price": 70.99,
-            "shipping": 0.0,
-            "listed_total": 70.99,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|920056682366|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/TT0AAeSwl-xq1x5S/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/920056682366",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 71.65,
-            "shipping": 0.0,
-            "listed_total": 71.65,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 17
-        },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
-        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
-        "query_aliases": [
-          "Call of Duty: Modern Warfare 4 - Xbox Series X",
-          "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "gaming",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "call of duty modern warfare 4 xbox series x",
-        "observed_at": "2026-12-01T00:10:22+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 4,
-        "seller_count": 4,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 1,
-        "confidence": "low",
-        "wide_spread": false,
-        "competition_low": 47.99,
-        "competition_high": 71.65,
-        "estimated_resale": 46.55,
-        "estimated_range": [
-          43.19,
-          47.99
-        ],
-        "suggested_listing": 47.98,
-        "quick_sale_model": 43.19,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": true,
-        "discount_note": "Same promotion or equally cheap competition exists; no exclusive edge implied",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 1,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 70.85,
-        "delivery_known": true,
-        "landed_cost": 70.85,
-        "net": -35.11,
-        "roi": -49.6,
-        "net_before_unknown_delivery": null,
-        "max_landed_buy": 25.52,
-        "max_item_buy": 25.52,
-        "delivery_headroom": -45.33,
-        "fees": 6.21,
-        "outbound_postage": 2.7,
-        "packaging": 0.5,
-        "returns_allowance": 1.4,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": true,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 41.89,
-        "review_stress_net": -39.05,
-        "review_stress_roi": -55.1,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 25.73,
-        "signal": "ABOVE BUDGET \u2014 WATCH ONLY",
-        "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "ABOVE BUDGET \u2014 WATCH ONLY; no purchase approval",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|377689465965|0",
-            "seller": "bazamo_0",
-            "image": "https://i.ebayimg.com/images/g/KukAAeSwDQFrDY5t/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377689465965",
-            "title": "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
-            "declared_condition": "new",
-            "item_price": 47.99,
-            "shipping": 0.0,
-            "listed_total": 47.99,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|800714106875|0",
-            "seller": "thegamecollectionoutlet",
-            "image": "https://i.ebayimg.com/images/g/lr8AAeSw6oFq2Mct/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/800714106875",
-            "title": "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING",
-            "declared_condition": "new",
-            "item_price": 70.95,
-            "shipping": 0.0,
-            "listed_total": 70.95,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|287588215722|0",
-            "seller": "itemdropuk",
-            "image": "https://i.ebayimg.com/images/g/tMEAAeSwOwdq2el5/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287588215722",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) New Sealed Game",
-            "declared_condition": "new",
-            "item_price": 70.99,
-            "shipping": 0.0,
-            "listed_total": 70.99,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|920056682366|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/TT0AAeSwl-xq1x5S/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/920056682366",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 71.65,
-            "shipping": 0.0,
-            "listed_total": 71.65,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "low_price_not_supported"
-      }
-    },
-    {
-      "title": "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING",
-      "url": "https://www.ebay.co.uk/itm/800714106875",
-      "policy_key": "f4c32a756d85f2e32e95ec74",
-      "category": "gaming",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 70.95,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://i.ebayimg.com/images/g/lr8AAeSw6oFq2Mct/s-l225.jpg",
-      "image_basis": "Own Browse listing image",
-      "image_source_url": "https://www.ebay.co.uk/itm/800714106875",
-      "landed_cost": 70.95,
-      "breakeven_sell": 88.11,
-      "sell_for_minimum_profit": 121.63,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 5,
-      "first_seen": "2026-11-23T21:58:39+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Call+of+Duty%3A+Modern+Warfare+4+Xbox+Series+X+BRAND+NEW+AND+SEALED+FREE+SHIPPING&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "indicative_only",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "call of duty modern warfare 4 xbox series x",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-01T00:10:22+00:00",
-        "date": "2026-12-01",
-        "sample_count": 5,
-        "listed_total_low": 47.99,
-        "listed_total_p25": 70.85,
-        "listed_total_median": 70.95,
-        "listed_total_p75": 70.99,
-        "listed_total_high": 71.65,
-        "status": "indicative_only",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|377689465965|0",
-            "seller": "bazamo_0",
-            "image": "https://i.ebayimg.com/images/g/KukAAeSwDQFrDY5t/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377689465965",
-            "title": "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
-            "declared_condition": "new",
-            "item_price": 47.99,
-            "shipping": 0.0,
-            "listed_total": 47.99,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|178498809678|0",
-            "seller": "shopto_outlet",
-            "image": "https://i.ebayimg.com/images/g/Hy4AAeSwp1dqqUmz/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/178498809678",
-            "title": "Call of Duty: Modern Warfare 4 - Xbox Series X",
-            "declared_condition": "new",
-            "item_price": 70.85,
-            "shipping": 0.0,
-            "listed_total": 70.85,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|800714106875|0",
-            "seller": "thegamecollectionoutlet",
-            "image": "https://i.ebayimg.com/images/g/lr8AAeSw6oFq2Mct/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/800714106875",
-            "title": "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING",
-            "declared_condition": "new",
-            "item_price": 70.95,
-            "shipping": 0.0,
-            "listed_total": 70.95,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|287588215722|0",
-            "seller": "itemdropuk",
-            "image": "https://i.ebayimg.com/images/g/tMEAAeSwOwdq2el5/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287588215722",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) New Sealed Game",
-            "declared_condition": "new",
-            "item_price": 70.99,
-            "shipping": 0.0,
-            "listed_total": 70.99,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          },
-          {
-            "item_id": "v1|920056682366|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/TT0AAeSwl-xq1x5S/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/920056682366",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 71.65,
-            "shipping": 0.0,
-            "listed_total": 71.65,
-            "observed_at": "2026-12-01T00:10:22+00:00"
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 17
-        },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
-        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
-        "query_aliases": [
-          "Call of Duty: Modern Warfare 4 - Xbox Series X",
-          "Call of Duty: Modern Warfare 4 Xbox Series X BRAND NEW AND SEALED  FREE SHIPPING"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "gaming",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "call of duty modern warfare 4 xbox series x",
-        "observed_at": "2026-12-01T00:10:22+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 4,
-        "seller_count": 4,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 1,
-        "confidence": "low",
-        "wide_spread": false,
-        "competition_low": 47.99,
-        "competition_high": 71.65,
-        "estimated_resale": 46.55,
-        "estimated_range": [
-          43.19,
-          47.99
-        ],
-        "suggested_listing": 47.98,
-        "quick_sale_model": 43.19,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": true,
-        "discount_note": "Same promotion or equally cheap competition exists; no exclusive edge implied",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 1,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 70.95,
-        "delivery_known": true,
-        "landed_cost": 70.95,
-        "net": -35.21,
-        "roi": -49.6,
-        "net_before_unknown_delivery": null,
-        "max_landed_buy": 25.52,
-        "max_item_buy": 25.52,
-        "delivery_headroom": -45.43,
-        "fees": 6.21,
-        "outbound_postage": 2.7,
-        "packaging": 0.5,
-        "returns_allowance": 1.4,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": true,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 41.89,
-        "review_stress_net": -39.15,
-        "review_stress_roi": -55.2,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 25.74,
-        "signal": "ABOVE BUDGET \u2014 WATCH ONLY",
-        "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "ABOVE BUDGET \u2014 WATCH ONLY; no purchase approval",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|377689465965|0",
-            "seller": "bazamo_0",
-            "image": "https://i.ebayimg.com/images/g/KukAAeSwDQFrDY5t/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/377689465965",
-            "title": "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
-            "declared_condition": "new",
-            "item_price": 47.99,
-            "shipping": 0.0,
-            "listed_total": 47.99,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|178498809678|0",
-            "seller": "shopto_outlet",
-            "image": "https://i.ebayimg.com/images/g/Hy4AAeSwp1dqqUmz/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/178498809678",
-            "title": "Call of Duty: Modern Warfare 4 - Xbox Series X",
-            "declared_condition": "new",
-            "item_price": 70.85,
-            "shipping": 0.0,
-            "listed_total": 70.85,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|287588215722|0",
-            "seller": "itemdropuk",
-            "image": "https://i.ebayimg.com/images/g/tMEAAeSwOwdq2el5/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287588215722",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) New Sealed Game",
-            "declared_condition": "new",
-            "item_price": 70.99,
-            "shipping": 0.0,
-            "listed_total": 70.99,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|920056682366|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/TT0AAeSwl-xq1x5S/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/920056682366",
-            "title": "Call of Duty: Modern Warfare 4 (Xbox Series X) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 71.65,
-            "shipping": 0.0,
-            "listed_total": 71.65,
-            "observed_at": "2026-12-01T00:10:22+00:00",
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "low_price_not_supported"
-      }
-    },
-    {
       "title": "Hell is Us (PS5)",
       "url": "https://www.hotukdeals.com/deals/hell-is-us-ps5-5051307",
       "policy_key": "12cb6e3d8d9b897064cc87dc",
@@ -15494,7 +14152,7 @@
         "rejected": {
           "identity_or_condition": 24
         },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
+        "canonicalized_at": "2026-12-01T01:18:39+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Hell is Us (PS5)"
@@ -15624,252 +14282,6 @@
             "shipping": 0.0,
             "listed_total": 39.99,
             "observed_at": "2026-12-01T00:10:18+00:00",
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "fewer_than_three_exact_independent_comparators"
-      }
-    },
-    {
-      "title": "Barbie: Horse Trails (Xbox Series X)",
-      "url": "https://www.hotukdeals.com/deals/barbie-horse-trails-xbox-5050941",
-      "policy_key": "fbe3200d25d68bb06525b255",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 18.17,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/md0mA/5050941_1/re/150x150/qt/55/5050941_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/barbie-horse-trails-xbox-5050941",
-      "landed_cost": null,
-      "breakeven_sell": 25.79,
-      "sell_for_minimum_profit": 35.24,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-11-28T15:47:29+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Barbie%3A+Horse+Trails+%28Xbox+Series+X%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "small_sample",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "barbie horse trails xbox series x",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-11-30T18:55:08+00:00",
-        "date": "2026-11-30",
-        "sample_count": 2,
-        "listed_total_low": 19.54,
-        "listed_total_p25": 24.5675,
-        "listed_total_median": 29.595,
-        "listed_total_p75": 34.6225,
-        "listed_total_high": 39.65,
-        "status": "small_sample",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
-          "Wide spread: variants/outliers may remain; no values silently discarded."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|407358355930|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/rf0AAeSwBU9q9eNT/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/407358355930",
-            "title": "Barbie: Horse Trails (Xbox Series X) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 19.54,
-            "shipping": 0.0,
-            "listed_total": 19.54,
-            "observed_at": "2026-11-30T18:55:08+00:00"
-          },
-          {
-            "item_id": "v1|406178784985|0",
-            "seller": "thegamecollectionoutlet",
-            "image": "https://i.ebayimg.com/images/g/kjAAAeSw8V9otZXV/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/406178784985",
-            "title": "Barbie Horse Trails Xbox Series X - BRAND NEW AND SEALED - FREE SHIPPING",
-            "declared_condition": "new",
-            "item_price": 39.65,
-            "shipping": 0.0,
-            "listed_total": 39.65,
-            "observed_at": "2026-11-30T18:55:08+00:00"
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 2
-        },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
-        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
-        "query_aliases": [
-          "Barbie: Horse Trails (Xbox Series X)"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "gaming",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "barbie horse trails xbox series x",
-        "observed_at": "2026-11-30T18:55:08+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 2,
-        "seller_count": 2,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 1,
-        "confidence": "low",
-        "wide_spread": true,
-        "competition_low": 19.54,
-        "competition_high": 39.65,
-        "estimated_resale": 18.95,
-        "estimated_range": [
-          17.58,
-          19.54
-        ],
-        "suggested_listing": 19.53,
-        "quick_sale_model": 17.58,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": false,
-        "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 18.17,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": -5.8,
-        "max_landed_buy": 4.36,
-        "max_item_buy": null,
-        "delivery_headroom": -13.81,
-        "fees": 2.81,
-        "outbound_postage": 2.7,
-        "packaging": 0.5,
-        "returns_allowance": 0.57,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 17.05,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 2.37,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|407358355930|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/rf0AAeSwBU9q9eNT/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/407358355930",
-            "title": "Barbie: Horse Trails (Xbox Series X) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 19.54,
-            "shipping": 0.0,
-            "listed_total": 19.54,
-            "observed_at": "2026-11-30T18:55:08+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|406178784985|0",
-            "seller": "thegamecollectionoutlet",
-            "image": "https://i.ebayimg.com/images/g/kjAAAeSw8V9otZXV/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/406178784985",
-            "title": "Barbie Horse Trails Xbox Series X - BRAND NEW AND SEALED - FREE SHIPPING",
-            "declared_condition": "new",
-            "item_price": 39.65,
-            "shipping": 0.0,
-            "listed_total": 39.65,
-            "observed_at": "2026-11-30T18:55:08+00:00",
             "same_acquisition_promotion": false
           }
         ]
@@ -16127,7 +14539,7 @@
         "rejected": {
           "identity_or_condition": 42
         },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
+        "canonicalized_at": "2026-12-01T01:18:39+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Marvel\u2019s Spider-Man 2 - PS5"
@@ -16544,9 +14956,9 @@
         "date": "2026-12-01",
         "sample_count": 3,
         "listed_total_low": 34.82,
-        "listed_total_p25": 34.84,
+        "listed_total_p25": 34.835,
         "listed_total_median": 34.85,
-        "listed_total_p75": 35.28,
+        "listed_total_p75": 35.285,
         "listed_total_high": 35.72,
         "status": "indicative_only",
         "warnings": [
@@ -16574,7 +14986,8 @@
             "declared_condition": "new",
             "item_price": 34.82,
             "shipping": 0.0,
-            "listed_total": 34.82
+            "listed_total": 34.82,
+            "observed_at": "2026-12-01T00:45:46+00:00"
           },
           {
             "item_id": "v1|177894263788|0",
@@ -16596,7 +15009,8 @@
             "declared_condition": "new",
             "item_price": 34.85,
             "shipping": 0.0,
-            "listed_total": 34.85
+            "listed_total": 34.85,
+            "observed_at": "2026-12-01T00:45:46+00:00"
           },
           {
             "item_id": "v1|227335429244|0",
@@ -16618,12 +15032,15 @@
             "declared_condition": "new",
             "item_price": 35.72,
             "shipping": 0.0,
-            "listed_total": 35.72
+            "listed_total": 35.72,
+            "observed_at": "2026-12-01T00:45:46+00:00"
           }
         ],
         "rejected": {
           "identity_or_condition": 7
         },
+        "canonicalized_at": "2026-12-01T01:18:39+00:00",
+        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "REANIMAL (Xbox Series X)"
         ]
@@ -16727,6 +15144,7 @@
             "item_price": 34.82,
             "shipping": 0.0,
             "listed_total": 34.82,
+            "observed_at": "2026-12-01T00:45:46+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -16750,6 +15168,7 @@
             "item_price": 34.85,
             "shipping": 0.0,
             "listed_total": 34.85,
+            "observed_at": "2026-12-01T00:45:46+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -16773,6 +15192,7 @@
             "item_price": 35.72,
             "shipping": 0.0,
             "listed_total": 35.72,
+            "observed_at": "2026-12-01T00:45:46+00:00",
             "same_acquisition_promotion": false
           }
         ]
@@ -17021,7 +15441,7 @@
         "rejected": {
           "identity_or_condition": 3
         },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
+        "canonicalized_at": "2026-12-01T01:18:39+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Hellraiser: Revival Day One Edition (Xbox Series X)"
@@ -17453,7 +15873,7 @@
         "rejected": {
           "identity_or_condition": 1
         },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
+        "canonicalized_at": "2026-12-01T01:18:39+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Sonic Racing: CrossWorlds - Year One Edition (PS5)"
@@ -17793,10 +16213,9 @@
         "rejected": {
           "identity_or_condition": 17
         },
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
+        "canonicalized_at": "2026-12-01T01:18:39+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
-          "Call Of Duty: Modern Warfare 4 Xbox Series X Game",
           "Call of duty modern warfare 4 xbox series x with code - free C&C"
         ]
       },
@@ -18156,7 +16575,7 @@
           ]
         },
         "detail_status": "awaiting_detail_budget",
-        "canonicalized_at": "2026-12-01T00:42:49+00:00",
+        "canonicalized_at": "2026-12-01T01:18:39+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "XBOX Wireless Controller - Forza Horizon 6 Limited Edition - Free C&C"
@@ -18514,8 +16933,8 @@
       "item_price": 7.69,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/300x300/qt/55/5051341_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/300x300/qt/55/5051341_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Y9f37/5051341_1/re/150x150/qt/55/5051341_1.jpg"
@@ -18862,8 +17281,8 @@
       "item_price": 11.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/150x150/qt/55/5052759_1.jpg"
@@ -18948,8 +17367,8 @@
       "item_price": 12.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/150x150/qt/55/5052147_1.jpg"
@@ -19034,8 +17453,8 @@
       "item_price": 12.96,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/150x150/qt/55/5052625_1.jpg"
@@ -19296,8 +17715,8 @@
       "item_price": 13.67,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/150x150/qt/55/5051588_1.jpg"
@@ -19773,8 +18192,8 @@
       "item_price": 14.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/150x150/qt/55/5051993_1.jpg",
@@ -19861,8 +18280,8 @@
       "item_price": 15.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/150x150/qt/55/5051994_1.jpg"
@@ -20079,8 +18498,8 @@
       "item_price": 20.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/300x300/qt/55/5051801_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/300x300/qt/55/5051801_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/150x150/qt/55/5051801_1.jpg"
@@ -20121,8 +18540,8 @@
       "item_price": 20.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/300x300/qt/55/5051344_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/300x300/qt/55/5051344_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ECr2u/5051344_1/re/150x150/qt/55/5051344_1.jpg"
@@ -20163,8 +18582,8 @@
       "item_price": 21.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/150x150/qt/55/5052119_1.jpg"
@@ -20244,8 +18663,8 @@
       "item_price": 22.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/300x300/qt/55/5051401_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/300x300/qt/55/5051401_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/150x150/qt/55/5051401_1.jpg",
@@ -20374,8 +18793,8 @@
       "item_price": 24.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/300x300/qt/55/5051350_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/300x300/qt/55/5051350_1.jpg",
         "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/150x150/qt/55/5051350_1.jpg",
@@ -20418,8 +18837,8 @@
       "item_price": 24.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/300x300/qt/55/5052624_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/300x300/qt/55/5052624_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gxU0k/5052624_1/re/150x150/qt/55/5052624_1.jpg"
@@ -20504,8 +18923,8 @@
       "item_price": 27.42,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/150x150/qt/55/5049252_1.jpg"
@@ -20590,8 +19009,8 @@
       "item_price": 27.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/300x300/qt/55/5051348_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/300x300/qt/55/5051348_1.jpg",
         "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/150x150/qt/55/5051348_1.jpg",
@@ -20808,8 +19227,8 @@
       "item_price": 30.23,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/150x150/qt/55/5051873_1.jpg",
@@ -20852,8 +19271,8 @@
       "item_price": 30.37,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
         "https://images.hotukdeals.com/threads/raw/49tbU/5050238_1/re/300x300/qt/55/5050238_1.jpg",
@@ -21041,45 +19460,6 @@
       "priority": 10,
       "first_seen": "2026-11-25T12:53:35+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=DEWALT+18V+XR+4Ah+Battery%2C+DCB182-XJ&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "The Adventures of Elliot: The Millennium Tales (PlayStation 5)",
-      "url": "https://www.hotukdeals.com/deals/the-adventures-of-elliot-the-millennium-tales-playstation-5-5053084",
-      "policy_key": "306170686efa054402c1b021",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 35.0,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/2RlrJ/5053084_1/re/150x150/qt/55/5053084_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/the-adventures-of-elliot-the-millennium-tales-playstation-5-5053084",
-      "landed_cost": null,
-      "breakeven_sell": 45.67,
-      "sell_for_minimum_profit": 62.2,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-12-01T00:45:44+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=The+Adventures+of+Elliot%3A+The+Millennium+Tales+%28PlayStation+5%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -21275,8 +19655,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/300x300/qt/55/5052199_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/300x300/qt/55/5052199_1.jpg",
         "https://images.hotukdeals.com/threads/raw/0oZmJ/5052199_1/re/150x150/qt/55/5052199_1.jpg"
@@ -21317,8 +19697,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/300x300/qt/55/5051521_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/300x300/qt/55/5051521_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ozDJv/5051521_1/re/150x150/qt/55/5051521_1.jpg"
@@ -21359,8 +19739,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/150x150/qt/55/5052636_1.jpg",
@@ -21445,8 +19825,8 @@
       "item_price": 36.26,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/150x150/qt/55/5052636_1.jpg"
@@ -21487,8 +19867,8 @@
       "item_price": 36.76,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
         "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/150x150/qt/55/5052745_1.jpg"
@@ -21754,8 +20134,8 @@
       "item_price": 37.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/300x300/qt/55/5051360_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/300x300/qt/55/5051360_1.jpg",
         "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/150x150/qt/55/5051360_1.jpg",
@@ -21798,8 +20178,8 @@
       "item_price": 39.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lV0Np/5046611_1/re/300x300/qt/55/5046611_1.jpg",
@@ -21930,8 +20310,8 @@
       "item_price": 39.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/300x300/qt/55/5051477_1.jpg",
         "https://images.hotukdeals.com/threads/raw/W5dC3/5051477_1/re/150x150/qt/55/5051477_1.jpg",
@@ -22106,8 +20486,8 @@
       "item_price": 40.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/300x300/qt/55/5051410_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/300x300/qt/55/5051410_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Mclgh/5051410_1/re/150x150/qt/55/5051410_1.jpg",
@@ -22175,6 +20555,48 @@
       }
     },
     {
+      "title": "LEGO Botanicals Woodland Mushrooms 11505",
+      "url": "https://www.hotukdeals.com/deals/lego-botanicals-woodland-mushrooms-11505-5052854",
+      "policy_key": "21f699e4a70b881994ae5e1c",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon Germany",
+      "item_price": 43.52,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/150x150/qt/55/5052854_1.jpg"
+      ],
+      "thumb": "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-botanicals-woodland-mushrooms-11505-5052854",
+      "landed_cost": null,
+      "breakeven_sell": 59.03,
+      "sell_for_minimum_profit": 79.88,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-11-30T18:55:07+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Botanicals+Woodland+Mushrooms+11505&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "LEGO Editions Scuderia Ferrari HP Lewis Hamilton Helmet - 43022 (Used / Like New) - At Checkout - Sold By Amazon Resale",
       "url": "https://www.hotukdeals.com/deals/lego-editions-scuderia-ferrari-hp-lewis-hamilton-helmet-43022-5045323",
       "policy_key": "6296aef4bb8be28d194608a5",
@@ -22189,8 +20611,8 @@
       "item_price": 43.85,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/300x300/qt/55/5045323_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/300x300/qt/55/5045323_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6spU5/5045323_1/re/150x150/qt/55/5045323_1.jpg"
@@ -22317,8 +20739,8 @@
       "item_price": 44.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/150x150/qt/55/5052485_1.jpg"
@@ -22398,8 +20820,8 @@
       "item_price": 45.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/150x150/qt/55/5052325_1.jpg",
@@ -22442,8 +20864,8 @@
       "item_price": 49.16,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/300x300/qt/55/5045326_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/300x300/qt/55/5045326_1.jpg",
         "https://images.hotukdeals.com/threads/raw/k7jei/5045326_1/re/150x150/qt/55/5045326_1.jpg"
@@ -22528,8 +20950,8 @@
       "item_price": 49.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KPd21/5049023_1/re/300x300/qt/55/5049023_1.jpg",
@@ -22572,8 +20994,8 @@
       "item_price": 52.19,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/150x150/qt/55/5052628_1.jpg"
@@ -22614,8 +21036,8 @@
       "item_price": 53.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
         "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/150x150/qt/55/5051796_1.jpg",
@@ -22702,8 +21124,8 @@
       "item_price": 56.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/300x300/qt/55/5051758_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/300x300/qt/55/5051758_1.jpg",
         "https://images.hotukdeals.com/threads/raw/9nTH4/5051758_1/re/150x150/qt/55/5051758_1.jpg"
@@ -22788,8 +21210,8 @@
       "item_price": 61.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/300x300/qt/55/5045330_1.jpg",
-      "image_verified_until": "2026-12-01T01:05:50.121646+00:00",
-      "image_checked_at": "2026-12-01T00:45:50.121646+00:00",
+      "image_verified_until": "2026-12-01T01:41:44.041983+00:00",
+      "image_checked_at": "2026-12-01T01:21:44.041983+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/300x300/qt/55/5045330_1.jpg",
         "https://images.hotukdeals.com/threads/raw/tW5Uv/5045330_1/re/150x150/qt/55/5045330_1.jpg"
@@ -22809,45 +21231,6 @@
       "priority": 10,
       "first_seen": "2026-11-24T11:59:21+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Icons+Ford+Model+T&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "Sony MDR-7506 Closed-Back Studio Monitor Headphones",
-      "url": "https://www.hotukdeals.com/deals/sony-mdr-7506-closed-back-studio-monitor-headphones-5053073",
-      "policy_key": "2ba92140640fe0951a5f4262",
-      "category": "tech",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 68.95,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/4QTDt/5053073_1/re/150x150/qt/55/5053073_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/sony-mdr-7506-closed-back-studio-monitor-headphones-5053073",
-      "landed_cost": null,
-      "breakeven_sell": 89.98,
-      "sell_for_minimum_profit": 123.99,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-12-01T00:45:44+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony+MDR-7506+Closed-Back+Studio+Monitor+Headphones&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -22908,8 +21291,8 @@
       "item_price": 99.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/UydCp/5052976_1/re/300x300/qt/55/5052976_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/UydCp/5052976_1/re/300x300/qt/55/5052976_1.jpg",
         "https://images.hotukdeals.com/threads/raw/UydCp/5052976_1/re/150x150/qt/55/5052976_1.jpg"
@@ -22929,6 +21312,45 @@
       "priority": 10,
       "first_seen": "2026-11-30T21:15:17+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Ideas+Tintin+Moon+Rocket+21367%2C+1%2C283+Pieces%2C+5+Minifigures+%26+Snowy%2C+Display+Model%2C+Adults%27+Gift&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Beats studio pro certified open box (Sold by Currys)",
+      "url": "https://www.hotukdeals.com/deals/beats-studio-pro-certified-open-box-5053089",
+      "policy_key": "424178349a5bec9a85d26ae1",
+      "category": "tech",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "eBay",
+      "item_price": 123.24,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/GDySL/5053089_1/re/150x150/qt/55/5053089_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/beats-studio-pro-certified-open-box-5053089",
+      "landed_cost": null,
+      "breakeven_sell": 156.92,
+      "sell_for_minimum_profit": 217.7,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-12-01T01:21:38+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Beats+studio+pro+certified+open+box+%28Sold+by+Currys%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -23064,8 +21486,8 @@
       "item_price": 3.75,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/300x300/qt/55/5052524_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/300x300/qt/55/5052524_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6Y68Z/5052524_1/re/150x150/qt/55/5052524_1.jpg"
@@ -23106,8 +21528,8 @@
       "item_price": 3.75,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/300x300/qt/55/5052561_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/300x300/qt/55/5052561_1.jpg",
         "https://images.hotukdeals.com/threads/raw/zZsQe/5052561_1/re/150x150/qt/55/5052561_1.jpg"
@@ -23361,45 +21783,6 @@
       "priority": 0,
       "first_seen": "2026-11-29T19:15:21+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Womens+Adidas+3-Stripes+C-Back+Swimsuit+Pink+or+Cyan&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "Battlefield 6 Standard Edition PS5 | Disc | VideoGame | English (Used Very Good) 15% Discount at Checkout by Amazon Resale",
-      "url": "https://www.hotukdeals.com/deals/battlefield-6-standard-edition-ps5-disc-videogame-english-used-very-good-15-discount-at-checkout-5044854",
-      "policy_key": "8efc2f7e8553acb4b3833cb8",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 7.64,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/rZ5Lm/5044854_1/re/150x150/qt/55/5044854_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/battlefield-6-standard-edition-ps5-disc-videogame-english-used-very-good-15-discount-at-checkout-5044854",
-      "landed_cost": null,
-      "breakeven_sell": 13.36,
-      "sell_for_minimum_profit": 22.81,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-11-24T01:25:13+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Battlefield+6+Standard+Edition+PS5&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -24725,6 +23108,45 @@
       "first_seen": "2026-11-30T15:23:17+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Belkin+SoundForm+Mini+2+On-Ear+Wireless+Headphones+for+Kids&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Barbie: Horse Trails (Xbox Series X)",
+      "url": "https://www.hotukdeals.com/deals/barbie-horse-trails-xbox-5050941",
+      "policy_key": "fbe3200d25d68bb06525b255",
+      "category": "gaming",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 18.17,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/md0mA/5050941_1/re/150x150/qt/55/5050941_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/barbie-horse-trails-xbox-5050941",
+      "landed_cost": null,
+      "breakeven_sell": 25.79,
+      "sell_for_minimum_profit": 35.24,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-11-28T15:47:29+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Barbie%3A+Horse+Trails+%28Xbox+Series+X%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -27723,7 +26145,37 @@
       "priority": 0,
       "first_seen": "2026-11-26T05:30:38+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Star+Wars%3A+Galactic+Racer+Xbox+Series+X&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
+      "ask_status": "no_exact_shipped_samples",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "star wars galactic racer xbox series x",
+        "category": "gaming",
+        "name_terms": [],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-12-01T01:21:40+00:00",
+        "date": "2026-12-01",
+        "sample_count": 0,
+        "listed_total_low": null,
+        "listed_total_p25": null,
+        "listed_total_median": null,
+        "listed_total_p75": null,
+        "listed_total_high": null,
+        "status": "no_exact_shipped_samples",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+        ],
+        "offers": [],
+        "rejected": {
+          "identity_or_condition": 6
+        },
+        "query_aliases": [
+          "STAR WARS: Galactic Racer (Xbox Series X)",
+          "Star Wars: Galactic Racer Xbox Series X - Free C&C"
+        ]
+      },
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -28130,6 +26582,45 @@
       "priority": 0,
       "first_seen": "2026-11-30T08:40:42+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=New+Balance+Fresh+Foam+X+Garo%C3%A9+V2+Running+Shoes%2C+Sizes+6.5-12.5&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "The Adventures of Elliot: The Millennium Tales (PlayStation 5)",
+      "url": "https://www.hotukdeals.com/deals/the-adventures-of-elliot-the-millennium-tales-playstation-5-5053084",
+      "policy_key": "306170686efa054402c1b021",
+      "category": "gaming",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 35.0,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/2RlrJ/5053084_1/re/150x150/qt/55/5053084_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/the-adventures-of-elliot-the-millennium-tales-playstation-5-5053084",
+      "landed_cost": null,
+      "breakeven_sell": 45.67,
+      "sell_for_minimum_profit": 62.2,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-12-01T00:45:44+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=The+Adventures+of+Elliot%3A+The+Millennium+Tales+%28PlayStation+5%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -28662,7 +27153,37 @@
       "priority": 0,
       "first_seen": "2026-11-24T20:01:01+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=STAR+WARS%3A+Galactic+Racer+%28Xbox+Series+X%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
+      "ask_status": "no_exact_shipped_samples",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "star wars galactic racer xbox series x",
+        "category": "gaming",
+        "name_terms": [],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-12-01T01:21:40+00:00",
+        "date": "2026-12-01",
+        "sample_count": 0,
+        "listed_total_low": null,
+        "listed_total_p25": null,
+        "listed_total_median": null,
+        "listed_total_p75": null,
+        "listed_total_high": null,
+        "status": "no_exact_shipped_samples",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+        ],
+        "offers": [],
+        "rejected": {
+          "identity_or_condition": 6
+        },
+        "query_aliases": [
+          "STAR WARS: Galactic Racer (Xbox Series X)",
+          "Star Wars: Galactic Racer Xbox Series X - Free C&C"
+        ]
+      },
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -29557,8 +28078,8 @@
       "item_price": 45.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/300x300/qt/55/5052123_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/300x300/qt/55/5052123_1.jpg",
         "https://images.hotukdeals.com/threads/raw/cygVF/5052123_1/re/150x150/qt/55/5052123_1.jpg"
@@ -31559,6 +30080,45 @@
       }
     },
     {
+      "title": "Sony MDR-7506 Closed-Back Studio Monitor Headphones",
+      "url": "https://www.hotukdeals.com/deals/sony-mdr-7506-closed-back-studio-monitor-headphones-5053073",
+      "policy_key": "2ba92140640fe0951a5f4262",
+      "category": "tech",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 68.95,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/4QTDt/5053073_1/re/150x150/qt/55/5053073_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/sony-mdr-7506-closed-back-studio-monitor-headphones-5053073",
+      "landed_cost": null,
+      "breakeven_sell": 89.98,
+      "sell_for_minimum_profit": 123.99,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-12-01T00:45:44+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony+MDR-7506+Closed-Back+Studio+Monitor+Headphones&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "Kayali Vanilla Royale Sugared Patchouli EdP Intense 100ml - w/Code (more examples in the deal post)",
       "url": "https://www.hotukdeals.com/deals/kayali-vanilla-royale-sugared-patchouli-edp-intense-100ml-with-voucher-more-examples-in-the-deal-post-5052522",
       "policy_key": "585a8bbe485224eae2b22e78",
@@ -32229,8 +30789,8 @@
       "item_price": 90.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/300x300/qt/55/5052132_1.jpg",
-      "image_verified_until": "2026-12-01T01:02:59.973285+00:00",
-      "image_checked_at": "2026-12-01T00:42:59.973285+00:00",
+      "image_verified_until": "2026-12-01T01:38:49.956501+00:00",
+      "image_checked_at": "2026-12-01T01:18:49.956501+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/300x300/qt/55/5052132_1.jpg",
         "https://images.hotukdeals.com/threads/raw/s5MPY/5052132_1/re/150x150/qt/55/5052132_1.jpg"
