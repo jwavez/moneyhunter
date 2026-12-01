@@ -2,6 +2,1334 @@
   "schema_version": 1,
   "candidates": [
     {
+      "title": "LEGO Fortnite Tomatohead 77079",
+      "url": "https://www.hotukdeals.com/deals/lego-fortnite-tomatohead-77079-5049642",
+      "policy_key": "140bcea453e7066f60ba0d34",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 7.99,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/mJT1n/5049642_1/re/300x300/qt/55/5049642_1.jpg",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/mJT1n/5049642_1/re/300x300/qt/55/5049642_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/mJT1n/5049642_1/re/150x150/qt/55/5049642_1.jpg",
+        "https://i.ebayimg.com/images/g/dpMAAeSweXhrCyO-/s-l225.jpg",
+        "https://i.ebayimg.com/images/g/j7gAAeSwpo1rDA63/s-l225.jpg"
+      ],
+      "thumb": "https://images.hotukdeals.com/threads/raw/mJT1n/5049642_1/re/300x300/qt/55/5049642_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-fortnite-tomatohead-77079-5049642",
+      "landed_cost": null,
+      "breakeven_sell": 16.47,
+      "sell_for_minimum_profit": 26.06,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-11-27T12:11:32+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Fortnite+Tomatohead+77079&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "wide_spread",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "LEGO 77079",
+        "category": "lego",
+        "name_terms": [
+          "fortnite",
+          "tomatohead"
+        ],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-12-01T21:17:14+00:00",
+        "date": "2026-12-01",
+        "sample_count": 37,
+        "listed_total_low": 8.78,
+        "listed_total_p25": 11.99,
+        "listed_total_median": 12.94,
+        "listed_total_p75": 15.56,
+        "listed_total_high": 17.25,
+        "status": "wide_spread",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
+          "Wide spread: variants/outliers may remain; no values silently discarded."
+        ],
+        "offers": [
+          {
+            "item_id": "v1|860098604066|0",
+            "seller": "nat-24939",
+            "image": "https://i.ebayimg.com/images/g/xyYAAeSwzQZq5Orx/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860098604066",
+            "title": "LEGO Fortnite Tomatohead Set 77079 210pcs Age 10+ Plastic Box In-game Pack",
+            "declared_condition": "new",
+            "item_price": 6.52,
+            "shipping": 2.26,
+            "listed_total": 8.78
+          },
+          {
+            "item_id": "v1|237199730102|0",
+            "seller": "untouch8ball",
+            "image": "https://i.ebayimg.com/images/g/GCAAAeSwAq5rA0x3/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/237199730102",
+            "title": "LEGO Fortnite Tomatohead 77079 210pcs Decor Pack Included Age 10+ Plastic",
+            "declared_condition": "new",
+            "item_price": 7.05,
+            "shipping": 2.26,
+            "listed_total": 9.31
+          },
+          {
+            "item_id": "v1|237214416432|0",
+            "seller": "koggins",
+            "image": "https://i.ebayimg.com/images/g/42AAAeSw66xrC2PQ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/237214416432",
+            "title": "Brand new LEGO Fortnite 77079 Tomatohead 210pcs Complete Set (Box) 10+",
+            "declared_condition": "new",
+            "item_price": 7.05,
+            "shipping": 2.26,
+            "listed_total": 9.31
+          },
+          {
+            "item_id": "v1|137967783060|0",
+            "seller": "aa844840",
+            "image": "https://i.ebayimg.com/images/g/DS0AAeSw~-1rCZ0-/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/137967783060",
+            "title": "LEGO Fortnite Tomatohead 77079 210pcs Bonus Pack Included 10+",
+            "declared_condition": "new",
+            "item_price": 7.59,
+            "shipping": 2.26,
+            "listed_total": 9.85
+          },
+          {
+            "item_id": "v1|820251188763|0",
+            "seller": "beausb_71",
+            "image": "https://i.ebayimg.com/images/g/r1MAAeSwSWhq1Ilv/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/820251188763",
+            "title": "LEGO Fortnite 77079 Tomatohead Set 210pcs Age 10+ Boxed + In-Game Decor Pack",
+            "declared_condition": "new",
+            "item_price": 8.12,
+            "shipping": 2.62,
+            "listed_total": 10.74
+          },
+          {
+            "item_id": "v1|377689988356|0",
+            "seller": "musras68",
+            "image": "https://i.ebayimg.com/images/g/QPoAAeSwwrxrDbnn/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377689988356",
+            "title": "LEGO Fortnite Tomatohead 77079 210 Pieces NEW SEALED Building Toy 10+",
+            "declared_condition": "new",
+            "item_price": 10.74,
+            "shipping": 0.0,
+            "listed_total": 10.74
+          },
+          {
+            "item_id": "v1|168896251848|0",
+            "seller": "holgate1972",
+            "image": "https://i.ebayimg.com/images/g/cvgAAeSwjzFrDah~/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168896251848",
+            "title": "LEGO Fortnite: Tomatohead Playset 77079",
+            "declared_condition": "new",
+            "item_price": 10.8,
+            "shipping": 0.0,
+            "listed_total": 10.8
+          },
+          {
+            "item_id": "v1|820041192145|0",
+            "seller": "gmac_online",
+            "image": "https://i.ebayimg.com/images/g/eOcAAeSwBD9qjB8Q/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/820041192145",
+            "title": "LEGO Fortnite Tomatohead Figure Building Toy for Kids 77079",
+            "declared_condition": "new",
+            "item_price": 8.99,
+            "shipping": 2.26,
+            "listed_total": 11.25
+          },
+          {
+            "item_id": "v1|880122248966|0",
+            "seller": "stewaltosteva",
+            "image": "https://i.ebayimg.com/images/g/28kAAeSwizRq-qoJ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/880122248966",
+            "title": "LEGO Fortnite 77079 Tomatohead 210pcs Complete Set (Box) 10+",
+            "declared_condition": "new",
+            "item_price": 9.19,
+            "shipping": 2.26,
+            "listed_total": 11.45
+          },
+          {
+            "item_id": "v1|147517491126|0",
+            "seller": "e-clearbay",
+            "image": "https://i.ebayimg.com/images/g/ckEAAeSw-95qhu22/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147517491126",
+            "title": "LEGO Fortnite 77079 Tomatohead Complete Set  210 pcs Ages 10+ In-Game Decor Pack",
+            "declared_condition": "new",
+            "item_price": 9.73,
+            "shipping": 2.26,
+            "listed_total": 11.99
+          },
+          {
+            "item_id": "v1|318908076121|0",
+            "seller": "donwe88xbricks",
+            "image": "https://i.ebayimg.com/images/g/mCYAAeSwHgdqs8eB/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/318908076121",
+            "title": "LEGO Fortnite Tomatohead (77079) 210 pcs (includes In-Game Bonus)",
+            "declared_condition": "new",
+            "item_price": 9.73,
+            "shipping": 2.26,
+            "listed_total": 11.99
+          },
+          {
+            "item_id": "v1|820051840875|0",
+            "seller": "hikari2025",
+            "image": "https://i.ebayimg.com/images/g/gogAAeSwQe1qj3g4/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/820051840875",
+            "title": "LEGO Fortnite Tomatohead Set 77079 Gaming Collectible with Pizza Pit",
+            "declared_condition": "new",
+            "item_price": 11.99,
+            "shipping": 0.0,
+            "listed_total": 11.99
+          },
+          {
+            "item_id": "v1|168801212792|0",
+            "seller": "allthingsbright2013*1",
+            "image": "https://i.ebayimg.com/images/g/tfYAAeSwcgRq1P0h/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168801212792",
+            "title": "LEGO Fortnite 77079 Tomatohead Set BNIB",
+            "declared_condition": "new",
+            "item_price": 12.0,
+            "shipping": 0.0,
+            "listed_total": 12.0
+          },
+          {
+            "item_id": "v1|327437135587|0",
+            "seller": "llt_treasures",
+            "image": "https://i.ebayimg.com/images/g/-zMAAeSwYjFq6bbd/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/327437135587",
+            "title": "LEGO Fortnite Tomatohead 77079 Complete Set 210 pcs Redeemable Code Mini Build",
+            "declared_condition": "new",
+            "item_price": 9.99,
+            "shipping": 2.26,
+            "listed_total": 12.25
+          },
+          {
+            "item_id": "v1|960183472975|0",
+            "seller": "chelsea052010",
+            "image": "https://i.ebayimg.com/images/g/MhMAAeSws9Nq9Jp1/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/960183472975",
+            "title": "LEGO Fortnite 77079 Tomatohead 210pcs New Sealed Bonus In-Game Decor Pack",
+            "declared_condition": "new",
+            "item_price": 9.99,
+            "shipping": 2.26,
+            "listed_total": 12.25
+          },
+          {
+            "item_id": "v1|366585740894|0",
+            "seller": "wastwaterbrickstall",
+            "image": "https://i.ebayimg.com/images/g/j1oAAeSwuzZqceEx/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/366585740894",
+            "title": "LEGO Fortnite Tomatohead Figure Building Toy for Kids 77079",
+            "declared_condition": "new",
+            "item_price": 10.26,
+            "shipping": 2.26,
+            "listed_total": 12.52
+          },
+          {
+            "item_id": "v1|377400086429|0",
+            "seller": "edgeb_14",
+            "image": "https://i.ebayimg.com/images/g/QjoAAeSwcShqdQx3/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377400086429",
+            "title": "LEGO Fortnite : Tomatohead 210pcs (77079)10+ New&sealed",
+            "declared_condition": "new",
+            "item_price": 12.75,
+            "shipping": 0.0,
+            "listed_total": 12.75
+          },
+          {
+            "item_id": "v1|257656558708|0",
+            "seller": "isaacbay123",
+            "image": "https://i.ebayimg.com/images/g/-AgAAeSwDCFqbu7r/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/257656558708",
+            "title": "LEGO Fortnite Tomatohead 77079 - Brand New & Sealed",
+            "declared_condition": "new",
+            "item_price": 12.89,
+            "shipping": 0.0,
+            "listed_total": 12.89
+          },
+          {
+            "item_id": "v1|168445694567|0",
+            "seller": "dziqs87",
+            "image": "https://i.ebayimg.com/images/g/Av0AAeSwTuVqKLw8/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168445694567",
+            "title": "LEGO Fortnite, 10+ 210 pcs, 77079, Tomatohead",
+            "declared_condition": "new",
+            "item_price": 12.94,
+            "shipping": 0.0,
+            "listed_total": 12.94
+          },
+          {
+            "item_id": "v1|407229377244|0",
+            "seller": "naschou_60",
+            "image": "https://i.ebayimg.com/images/g/f~UAAeSwy4NqrpdY/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/407229377244",
+            "title": "LEGO Fortnite Tomatohead Figure Building Toy for Kids 77079",
+            "declared_condition": "new",
+            "item_price": 12.99,
+            "shipping": 0.0,
+            "listed_total": 12.99
+          },
+          {
+            "item_id": "v1|800749514095|0",
+            "seller": "sparkzshop",
+            "image": "https://i.ebayimg.com/images/g/rhQAAeSwVABqwAc7/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/800749514095",
+            "title": "LEGO Fortnite Tomatohead 77079 Complete Set 210pcs Boxed In-Game Bonus",
+            "declared_condition": "new",
+            "item_price": 10.8,
+            "shipping": 2.26,
+            "listed_total": 13.06
+          },
+          {
+            "item_id": "v1|168784916280|0",
+            "seller": "chmin_52",
+            "image": "https://i.ebayimg.com/images/g/9UYAAeSwhDxqyzn4/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168784916280",
+            "title": "LEGO Fortnite Tomatohead 77079 Building Set 210pcs Age 10+ In-Game Decor Pack",
+            "declared_condition": "new",
+            "item_price": 10.8,
+            "shipping": 2.26,
+            "listed_total": 13.06
+          },
+          {
+            "item_id": "v1|880126552321|0",
+            "seller": "parki_kisayr",
+            "image": "https://i.ebayimg.com/images/g/TZAAAeSwqdFq~GxH/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/880126552321",
+            "title": "LEGO Fortnite Tomatohead 77079 Building Set 210pcs 10+ In-Game Decor Pack",
+            "declared_condition": "new",
+            "item_price": 10.8,
+            "shipping": 2.26,
+            "listed_total": 13.06
+          },
+          {
+            "item_id": "v1|407372928249|0",
+            "seller": "harrybob_66",
+            "image": "https://i.ebayimg.com/images/g/ZLEAAeSwEglq~d7S/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/407372928249",
+            "title": "LEGO Fortnite Tomatohead Building Set 77079",
+            "declared_condition": "new",
+            "item_price": 10.8,
+            "shipping": 2.26,
+            "listed_total": 13.06
+          },
+          {
+            "item_id": "v1|128169071139|0",
+            "seller": "maisonbrickette",
+            "image": "https://i.ebayimg.com/images/g/FhcAAeSwkiFq57FO/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/128169071139",
+            "title": "LEGO Fortnite 77079 Tomatohead 210pc Building Set 10+ Complete Set Box",
+            "declared_condition": "new",
+            "item_price": 10.8,
+            "shipping": 2.62,
+            "listed_total": 13.42
+          },
+          {
+            "item_id": "v1|377592499611|0",
+            "seller": "funkykitten123",
+            "image": "https://i.ebayimg.com/images/g/5cgAAeSwd~lq23VY/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377592499611",
+            "title": "LEGO Fortnite Tomatohead 77079 Building Set \u2013 Fortnite Collectible",
+            "declared_condition": "new",
+            "item_price": 11.87,
+            "shipping": 2.26,
+            "listed_total": 14.13
+          },
+          {
+            "item_id": "v1|366427107518|0",
+            "seller": "wwsm2006",
+            "image": "https://i.ebayimg.com/images/g/yWQAAeSwPAZqVjKJ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "advertised_discount",
+            "advertised_original_total": 16.99,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/366427107518",
+            "title": "LEGO Fortnite Tomatohead Set 77079 Gaming Collectible with Pizza Pit",
+            "declared_condition": "new",
+            "item_price": 15.29,
+            "shipping": 0.0,
+            "listed_total": 15.29
+          },
+          {
+            "item_id": "v1|358876067778|0",
+            "seller": "dsaunderson393",
+            "image": "https://i.ebayimg.com/images/g/miYAAeSw2Vhqb9Hd/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/358876067778",
+            "title": "LEGO Fortnite 77079 Tomatohead 210-Piece Set Age 10+ In-Game Decor Pack",
+            "declared_condition": "new",
+            "item_price": 12.94,
+            "shipping": 2.62,
+            "listed_total": 15.56
+          },
+          {
+            "item_id": "v1|880166695287|0",
+            "seller": "shah-3173",
+            "image": "https://i.ebayimg.com/images/g/f70AAeSw1nRrDhG8/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/880166695287",
+            "title": "LEGO Fortnite Tomatohead 77079 Building Set 210pcs Bonus In-Game Pack BRAND NEW",
+            "declared_condition": "new",
+            "item_price": 12.99,
+            "shipping": 2.62,
+            "listed_total": 15.61
+          },
+          {
+            "item_id": "v1|198657842749|0",
+            "seller": "nicb-c",
+            "image": "https://i.ebayimg.com/images/g/mp0AAeSwGClqsX8n/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/198657842749",
+            "title": "LEGO Fortnite : Tomatohead 210pcs (77079)10+ New&sealed",
+            "declared_condition": "new",
+            "item_price": 13.47,
+            "shipping": 2.26,
+            "listed_total": 15.73
+          },
+          {
+            "item_id": "v1|168423922047|0",
+            "seller": "true_toys",
+            "image": "https://i.ebayimg.com/images/g/Z-AAAeSwKzZqcJrq/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168423922047",
+            "title": "LEGO Fortnite Tomatohead Building Set 77079",
+            "declared_condition": "new",
+            "item_price": 15.99,
+            "shipping": 0.0,
+            "listed_total": 15.99
+          },
+          {
+            "item_id": "v1|306991851097|0",
+            "seller": "workstation51",
+            "image": "https://i.ebayimg.com/images/g/aVUAAeSwdQdqJ-h3/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/306991851097",
+            "title": "LEGO Fortnite Tomatohead Set 77079 Gaming Collectible with Pizza Pit",
+            "declared_condition": "new",
+            "item_price": 15.99,
+            "shipping": 0.0,
+            "listed_total": 15.99
+          },
+          {
+            "item_id": "v1|407216000858|0",
+            "seller": "willt_57",
+            "image": "https://i.ebayimg.com/images/g/G0sAAeSwHAJqp-1V/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/407216000858",
+            "title": "LEGO Fortnite 77079 Tomatohead Complete Set 210 pcs Age 10+ Box Decor Pack",
+            "declared_condition": "new",
+            "item_price": 13.74,
+            "shipping": 2.26,
+            "listed_total": 16.0
+          },
+          {
+            "item_id": "v1|307096397068|0",
+            "seller": "crumbleee",
+            "image": "https://i.ebayimg.com/images/g/OI8AAeSwR-dqa7dn/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/307096397068",
+            "title": "LEGO Fortnite Tomatohead 77079 Building Set Collectible Ages 10+",
+            "declared_condition": "new",
+            "item_price": 14.01,
+            "shipping": 2.26,
+            "listed_total": 16.27
+          },
+          {
+            "item_id": "v1|358819324435|0",
+            "seller": "gmac_online",
+            "image": "https://i.ebayimg.com/images/g/mZ0AAeSwhZ9qXdDF/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/358819324435",
+            "title": "LEGO Fortnite Tomatohead Figure Building Toy for Kids 77079",
+            "declared_condition": "new",
+            "item_price": 14.54,
+            "shipping": 2.26,
+            "listed_total": 16.8
+          },
+          {
+            "item_id": "v1|267702878309|0",
+            "seller": "zatugames",
+            "image": "https://i.ebayimg.com/images/g/Z4YAAeSwMWtqM8m4/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/267702878309",
+            "title": "Lego Fortnite 77079 Tomatohead  - Brand New",
+            "declared_condition": "new",
+            "item_price": 16.94,
+            "shipping": 0.0,
+            "listed_total": 16.94
+          },
+          {
+            "item_id": "v1|267772255424|0",
+            "seller": "bricktopia_collectables",
+            "image": "https://i.ebayimg.com/images/g/KqoAAeSwcXFqlabl/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/267772255424",
+            "title": "LEGO LEGO Fortnite: Tomatohead (77079) New & Sealed",
+            "declared_condition": "new",
+            "item_price": 14.99,
+            "shipping": 2.26,
+            "listed_total": 17.25
+          }
+        ],
+        "rejected": {
+          "identity_or_condition": 13
+        },
+        "query_aliases": [
+          "LEGO Fortnite Tomatohead 77079"
+        ]
+      },
+      "ask_estimate": {
+        "model": "competitor-asks-v1",
+        "category": "lego",
+        "detail_status": "not_required",
+        "competitor_coupon_unknown": false,
+        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
+        "query": "LEGO 77079",
+        "observed_at": "2026-12-01T21:17:14+00:00",
+        "condition": "new (seller declared)",
+        "region": "GB",
+        "sample_count": 36,
+        "seller_count": 36,
+        "unknown_seller_samples": 0,
+        "low_price_supporting_sellers": 3,
+        "confidence": "limited",
+        "wide_spread": true,
+        "competition_low": 8.78,
+        "competition_high": 17.25,
+        "estimated_resale": 8.51,
+        "estimated_range": [
+          7.9,
+          8.78
+        ],
+        "suggested_listing": 8.77,
+        "quick_sale_model": 7.9,
+        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
+        "regular_price_reference": null,
+        "regular_price_status": "Not established; unmarked offers may also be discounted",
+        "advertised_original_range": [
+          16.99,
+          16.99
+        ],
+        "discount_overlap": false,
+        "discount_note": "No exclusive discount advantage verified",
+        "advertised_discount_competitors": 1,
+        "same_promotion_references_excluded": 0,
+        "acquisition_excluded": 0,
+        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
+        "item_price": 7.99,
+        "delivery_known": false,
+        "landed_cost": null,
+        "net": null,
+        "roi": null,
+        "net_before_unknown_delivery": -6.54,
+        "max_landed_buy": 0,
+        "max_item_buy": null,
+        "delivery_headroom": -7.99,
+        "fees": 1.51,
+        "outbound_postage": 4.79,
+        "packaging": 0.5,
+        "returns_allowance": 0.26,
+        "estimated_opportunity": false,
+        "worth_reviewing": false,
+        "above_budget": false,
+        "policy": {
+          "community_index": 0,
+          "cap": 60.0,
+          "strong_net": 8,
+          "strong_roi": 0.4,
+          "review_net": 10.0,
+          "review_roi": 0.2,
+          "review_stress_drop": 0.1,
+          "review_stress_net": 5.0,
+          "review_stress_roi": 0.1,
+          "watch_ceiling": 150.0
+        },
+        "review_stress_sale": 7.65,
+        "review_stress_net": null,
+        "review_stress_roi": null,
+        "review_stress_passed": false,
+        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
+        "review_max_landed_buy": 0,
+        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "checks": [
+          "Inbound delivery unknown; profit is only an upper bound",
+          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
+          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
+          "Check current retailer stock, checkout price and exact variant before buying"
+        ],
+        "sources": [
+          {
+            "item_id": "v1|860098604066|0",
+            "seller": "nat-24939",
+            "image": "https://i.ebayimg.com/images/g/xyYAAeSwzQZq5Orx/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860098604066",
+            "title": "LEGO Fortnite Tomatohead Set 77079 210pcs Age 10+ Plastic Box In-game Pack",
+            "declared_condition": "new",
+            "item_price": 6.52,
+            "shipping": 2.26,
+            "listed_total": 8.78,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|237199730102|0",
+            "seller": "untouch8ball",
+            "image": "https://i.ebayimg.com/images/g/GCAAAeSwAq5rA0x3/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/237199730102",
+            "title": "LEGO Fortnite Tomatohead 77079 210pcs Decor Pack Included Age 10+ Plastic",
+            "declared_condition": "new",
+            "item_price": 7.05,
+            "shipping": 2.26,
+            "listed_total": 9.31,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|237214416432|0",
+            "seller": "koggins",
+            "image": "https://i.ebayimg.com/images/g/42AAAeSw66xrC2PQ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/237214416432",
+            "title": "Brand new LEGO Fortnite 77079 Tomatohead 210pcs Complete Set (Box) 10+",
+            "declared_condition": "new",
+            "item_price": 7.05,
+            "shipping": 2.26,
+            "listed_total": 9.31,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|137967783060|0",
+            "seller": "aa844840",
+            "image": "https://i.ebayimg.com/images/g/DS0AAeSw~-1rCZ0-/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/137967783060",
+            "title": "LEGO Fortnite Tomatohead 77079 210pcs Bonus Pack Included 10+",
+            "declared_condition": "new",
+            "item_price": 7.59,
+            "shipping": 2.26,
+            "listed_total": 9.85,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|820251188763|0",
+            "seller": "beausb_71",
+            "image": "https://i.ebayimg.com/images/g/r1MAAeSwSWhq1Ilv/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/820251188763",
+            "title": "LEGO Fortnite 77079 Tomatohead Set 210pcs Age 10+ Boxed + In-Game Decor Pack",
+            "declared_condition": "new",
+            "item_price": 8.12,
+            "shipping": 2.62,
+            "listed_total": 10.74,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|377689988356|0",
+            "seller": "musras68",
+            "image": "https://i.ebayimg.com/images/g/QPoAAeSwwrxrDbnn/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377689988356",
+            "title": "LEGO Fortnite Tomatohead 77079 210 Pieces NEW SEALED Building Toy 10+",
+            "declared_condition": "new",
+            "item_price": 10.74,
+            "shipping": 0.0,
+            "listed_total": 10.74,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|168896251848|0",
+            "seller": "holgate1972",
+            "image": "https://i.ebayimg.com/images/g/cvgAAeSwjzFrDah~/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/168896251848",
+            "title": "LEGO Fortnite: Tomatohead Playset 77079",
+            "declared_condition": "new",
+            "item_price": 10.8,
+            "shipping": 0.0,
+            "listed_total": 10.8,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|820041192145|0",
+            "seller": "gmac_online",
+            "image": "https://i.ebayimg.com/images/g/eOcAAeSwBD9qjB8Q/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/820041192145",
+            "title": "LEGO Fortnite Tomatohead Figure Building Toy for Kids 77079",
+            "declared_condition": "new",
+            "item_price": 8.99,
+            "shipping": 2.26,
+            "listed_total": 11.25,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|880122248966|0",
+            "seller": "stewaltosteva",
+            "image": "https://i.ebayimg.com/images/g/28kAAeSwizRq-qoJ/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/880122248966",
+            "title": "LEGO Fortnite 77079 Tomatohead 210pcs Complete Set (Box) 10+",
+            "declared_condition": "new",
+            "item_price": 9.19,
+            "shipping": 2.26,
+            "listed_total": 11.45,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|147517491126|0",
+            "seller": "e-clearbay",
+            "image": "https://i.ebayimg.com/images/g/ckEAAeSw-95qhu22/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147517491126",
+            "title": "LEGO Fortnite 77079 Tomatohead Complete Set  210 pcs Ages 10+ In-Game Decor Pack",
+            "declared_condition": "new",
+            "item_price": 9.73,
+            "shipping": 2.26,
+            "listed_total": 11.99,
+            "same_acquisition_promotion": false
+          }
+        ]
+      },
+      "publication_proof": {
+        "ok": true,
+        "title": "LEGO Fortnite Tomatohead 77079",
+        "query": "LEGO 77079",
+        "kind": "active_ask",
+        "listing": 8.77,
+        "observed_at": "2026-12-01T21:17:14+00:00",
+        "valid_until": "2026-12-02T03:17:14+00:00",
+        "sources": [
+          "https://www.ebay.co.uk/itm/860098604066",
+          "https://www.ebay.co.uk/itm/237199730102",
+          "https://www.ebay.co.uk/itm/237214416432",
+          "https://www.ebay.co.uk/itm/137967783060",
+          "https://www.ebay.co.uk/itm/820251188763",
+          "https://www.ebay.co.uk/itm/377689988356",
+          "https://www.ebay.co.uk/itm/168896251848",
+          "https://www.ebay.co.uk/itm/820041192145",
+          "https://www.ebay.co.uk/itm/880122248966",
+          "https://www.ebay.co.uk/itm/147517491126"
+        ],
+        "comparators": [
+          [
+            "https://www.ebay.co.uk/itm/860098604066",
+            "LEGO Fortnite Tomatohead Set 77079 210pcs Age 10+ Plastic Box In-game Pack",
+            8.78,
+            2.26,
+            6.52,
+            "nat-24939"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/237199730102",
+            "LEGO Fortnite Tomatohead 77079 210pcs Decor Pack Included Age 10+ Plastic",
+            9.31,
+            2.26,
+            7.05,
+            "untouch8ball"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/237214416432",
+            "Brand new LEGO Fortnite 77079 Tomatohead 210pcs Complete Set (Box) 10+",
+            9.31,
+            2.26,
+            7.05,
+            "koggins"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/137967783060",
+            "LEGO Fortnite Tomatohead 77079 210pcs Bonus Pack Included 10+",
+            9.85,
+            2.26,
+            7.59,
+            "aa844840"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/820251188763",
+            "LEGO Fortnite 77079 Tomatohead Set 210pcs Age 10+ Boxed + In-Game Decor Pack",
+            10.74,
+            2.62,
+            8.12,
+            "beausb_71"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/377689988356",
+            "LEGO Fortnite Tomatohead 77079 210 Pieces NEW SEALED Building Toy 10+",
+            10.74,
+            0.0,
+            10.74,
+            "musras68"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/168896251848",
+            "LEGO Fortnite: Tomatohead Playset 77079",
+            10.8,
+            0.0,
+            10.8,
+            "holgate1972"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/820041192145",
+            "LEGO Fortnite Tomatohead Figure Building Toy for Kids 77079",
+            11.25,
+            2.26,
+            8.99,
+            "gmac_online"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/880122248966",
+            "LEGO Fortnite 77079 Tomatohead 210pcs Complete Set (Box) 10+",
+            11.45,
+            2.26,
+            9.19,
+            "stewaltosteva"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/147517491126",
+            "LEGO Fortnite 77079 Tomatohead Complete Set  210 pcs Ages 10+ In-Game Decor Pack",
+            11.99,
+            2.26,
+            9.73,
+            "e-clearbay"
+          ]
+        ],
+        "category": "lego"
+      }
+    },
+    {
       "title": "LEGO Speed Champions Visa Cash App RB VCARB 01 F1 Race Car 77246",
       "url": "https://www.hotukdeals.com/deals/lego-speed-champions-visa-cash-app-rb-vcarb-01-f1-race-car-77246-5049525",
       "policy_key": "95033a8c4cce7162ea91a2ef",
@@ -926,8 +2254,8 @@
       "item_price": 15.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/300x300/qt/55/5053834_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/300x300/qt/55/5053834_1.jpg",
         "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/150x150/qt/55/5053834_1.jpg"
@@ -1544,8 +2872,8 @@
       "item_price": 22.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/300x300/qt/55/5051401_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/300x300/qt/55/5051401_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lf3tX/5051401_1/re/150x150/qt/55/5051401_1.jpg",
@@ -2889,8 +4217,8 @@
       "item_price": 24.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/300x300/qt/55/5051350_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/300x300/qt/55/5051350_1.jpg",
         "https://images.hotukdeals.com/threads/raw/TB0CO/5051350_1/re/150x150/qt/55/5051350_1.jpg",
@@ -4036,8 +5364,8 @@
       "item_price": 27.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/300x300/qt/55/5051348_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/300x300/qt/55/5051348_1.jpg",
         "https://images.hotukdeals.com/threads/raw/T8LxD/5051348_1/re/150x150/qt/55/5051348_1.jpg",
@@ -4474,8 +5802,8 @@
       "item_price": 34.83,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/woeNV/5050505_1/re/300x300/qt/55/5050505_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/woeNV/5050505_1/re/300x300/qt/55/5050505_1.jpg",
         "https://images.hotukdeals.com/threads/raw/woeNV/5050505_1/re/150x150/qt/55/5050505_1.jpg",
@@ -5076,8 +6404,8 @@
       "item_price": 37.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/300x300/qt/55/5051360_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/300x300/qt/55/5051360_1.jpg",
         "https://images.hotukdeals.com/threads/raw/h8A5h/5051360_1/re/150x150/qt/55/5051360_1.jpg",
@@ -7091,665 +8419,6 @@
       }
     },
     {
-      "title": "LEGO City Downtown Tram and Station 60423 - With Code - Free C&C",
-      "url": "https://www.hotukdeals.com/deals/lego-city-downtown-tram-and-station-60423-with-code-free-cc-5049057",
-      "policy_key": "9c66c9f02b4e7aaf67ed4164",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Very",
-      "item_price": 49.5,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/6PDjM/5049057_1/re/300x300/qt/55/5049057_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/6PDjM/5049057_1/re/300x300/qt/55/5049057_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/6PDjM/5049057_1/re/150x150/qt/55/5049057_1.jpg",
-        "https://i.ebayimg.com/images/g/N0wAAeSwhYFrBKM0/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/exAAAeSwKgprDp5e/s-l225.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/6PDjM/5049057_1/re/300x300/qt/55/5049057_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-city-downtown-tram-and-station-60423-with-code-free-cc-5049057",
-      "landed_cost": null,
-      "breakeven_sell": 66.2,
-      "sell_for_minimum_profit": 89.91,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-27T06:32:00+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+City+Downtown+Tram+and+Station+60423&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "LEGO 60423",
-        "category": "lego",
-        "name_terms": [
-          "city",
-          "downtown",
-          "station",
-          "tram"
-        ],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-01T14:50:56+00:00",
-        "date": "2026-12-01",
-        "sample_count": 9,
-        "listed_total_low": 66.53,
-        "listed_total_p25": 73.49,
-        "listed_total_median": 84.74,
-        "listed_total_p75": 98.55,
-        "listed_total_high": 126.99,
-        "status": "wide_spread",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
-          "Wide spread: variants/outliers may remain; no values silently discarded."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|820389899094|0",
-            "seller": "zano_store",
-            "image": "https://i.ebayimg.com/images/g/N0wAAeSwhYFrBKM0/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820389899094",
-            "title": "Lego City Downtown Streetcar 60423 brand new and sealed",
-            "declared_condition": "new",
-            "item_price": 61.32,
-            "shipping": 5.21,
-            "listed_total": 66.53
-          },
-          {
-            "item_id": "v1|227065926459|0",
-            "seller": "yonli_79",
-            "image": "https://i.ebayimg.com/images/g/exAAAeSwKgprDp5e/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227065926459",
-            "title": "LEGO 60423 City Downtown Tram and Station 60423**Brand New",
-            "declared_condition": "new",
-            "item_price": 65.0,
-            "shipping": 5.15,
-            "listed_total": 70.15
-          },
-          {
-            "item_id": "v1|860054651359|0",
-            "seller": "glynikraus3",
-            "image": "https://i.ebayimg.com/images/g/NDYAAeSw85dq04xP/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860054651359",
-            "title": "LEGO 60423 City Trains Downtown Streetcar and Station  Sealed Brand New!FREE P&P",
-            "declared_condition": "new",
-            "item_price": 73.49,
-            "shipping": 0.0,
-            "listed_total": 73.49
-          },
-          {
-            "item_id": "v1|168082036358|0",
-            "seller": "mimijolie2",
-            "image": "https://i.ebayimg.com/images/g/WF0AAeSwlxdpZ6o1/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168082036358",
-            "title": "LEGO City 60423 Downtown Tram New Sealed In Box",
-            "declared_condition": "new",
-            "item_price": 73.5,
-            "shipping": 0.0,
-            "listed_total": 73.5
-          },
-          {
-            "item_id": "v1|267339487859|0",
-            "seller": "zatugames",
-            "image": "https://i.ebayimg.com/images/g/s~4AAeSwz1logHvF/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267339487859",
-            "title": "LEGO 60423 City Trains Downtown Streetcar and Station  - Brand New",
-            "declared_condition": "new",
-            "item_price": 84.74,
-            "shipping": 0.0,
-            "listed_total": 84.74
-          },
-          {
-            "item_id": "v1|168787544251|0",
-            "seller": "tryareboot",
-            "image": "https://i.ebayimg.com/images/g/7F0AAeSwqIBqzMn~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168787544251",
-            "title": "LEGO 60423 City Downtown Tram and Station NEW",
-            "declared_condition": "new",
-            "item_price": 79.99,
-            "shipping": 4.99,
-            "listed_total": 84.98
-          },
-          {
-            "item_id": "v1|327399102354|0",
-            "seller": "ihaveit_music",
-            "image": "https://i.ebayimg.com/images/g/NJQAAeSwsqZrDBjy/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/327399102354",
-            "title": "Lego - 60423 City Treinen Stadstram En Station - construct - S2222z",
-            "declared_condition": "new",
-            "item_price": 98.55,
-            "shipping": 0.0,
-            "listed_total": 98.55
-          },
-          {
-            "item_id": "v1|197914980028|0",
-            "seller": "pinkwalls203red",
-            "image": "https://i.ebayimg.com/images/g/z~UAAeSwdLRpLg88/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/197914980028",
-            "title": "LEGO City 60423 Downtown Tram and Station Train Set Brand New In Box. Sealed",
-            "declared_condition": "new",
-            "item_price": 104.69,
-            "shipping": 5.99,
-            "listed_total": 110.68
-          },
-          {
-            "item_id": "v1|227639931096|0",
-            "seller": "ukpricezilla",
-            "image": "https://i.ebayimg.com/images/g/17UAAeSwGelrDbx8/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227639931096",
-            "title": "LEGO City Downtown Tram and Station 60423",
-            "declared_condition": "new",
-            "item_price": 126.99,
-            "shipping": 0.0,
-            "listed_total": 126.99
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 15
-        },
-        "query_aliases": [
-          "LEGO City Downtown Tram and Station 60423 - With Code - Free C&C"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "lego",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "LEGO 60423",
-        "observed_at": "2026-12-01T14:50:56+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 9,
-        "seller_count": 9,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 2,
-        "confidence": "limited",
-        "wide_spread": true,
-        "competition_low": 66.53,
-        "competition_high": 126.99,
-        "estimated_resale": 64.53,
-        "estimated_range": [
-          59.87,
-          66.53
-        ],
-        "suggested_listing": 66.52,
-        "quick_sale_model": 59.87,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": false,
-        "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 49.5,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": -1.39,
-        "max_landed_buy": 34.36,
-        "max_item_buy": null,
-        "delivery_headroom": -15.14,
-        "fees": 9.19,
-        "outbound_postage": 4.79,
-        "packaging": 0.5,
-        "returns_allowance": 1.94,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 58.07,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 37.72,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|820389899094|0",
-            "seller": "zano_store",
-            "image": "https://i.ebayimg.com/images/g/N0wAAeSwhYFrBKM0/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820389899094",
-            "title": "Lego City Downtown Streetcar 60423 brand new and sealed",
-            "declared_condition": "new",
-            "item_price": 61.32,
-            "shipping": 5.21,
-            "listed_total": 66.53,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|227065926459|0",
-            "seller": "yonli_79",
-            "image": "https://i.ebayimg.com/images/g/exAAAeSwKgprDp5e/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227065926459",
-            "title": "LEGO 60423 City Downtown Tram and Station 60423**Brand New",
-            "declared_condition": "new",
-            "item_price": 65.0,
-            "shipping": 5.15,
-            "listed_total": 70.15,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|860054651359|0",
-            "seller": "glynikraus3",
-            "image": "https://i.ebayimg.com/images/g/NDYAAeSw85dq04xP/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860054651359",
-            "title": "LEGO 60423 City Trains Downtown Streetcar and Station  Sealed Brand New!FREE P&P",
-            "declared_condition": "new",
-            "item_price": 73.49,
-            "shipping": 0.0,
-            "listed_total": 73.49,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|168082036358|0",
-            "seller": "mimijolie2",
-            "image": "https://i.ebayimg.com/images/g/WF0AAeSwlxdpZ6o1/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168082036358",
-            "title": "LEGO City 60423 Downtown Tram New Sealed In Box",
-            "declared_condition": "new",
-            "item_price": 73.5,
-            "shipping": 0.0,
-            "listed_total": 73.5,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|267339487859|0",
-            "seller": "zatugames",
-            "image": "https://i.ebayimg.com/images/g/s~4AAeSwz1logHvF/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267339487859",
-            "title": "LEGO 60423 City Trains Downtown Streetcar and Station  - Brand New",
-            "declared_condition": "new",
-            "item_price": 84.74,
-            "shipping": 0.0,
-            "listed_total": 84.74,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|168787544251|0",
-            "seller": "tryareboot",
-            "image": "https://i.ebayimg.com/images/g/7F0AAeSwqIBqzMn~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168787544251",
-            "title": "LEGO 60423 City Downtown Tram and Station NEW",
-            "declared_condition": "new",
-            "item_price": 79.99,
-            "shipping": 4.99,
-            "listed_total": 84.98,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|327399102354|0",
-            "seller": "ihaveit_music",
-            "image": "https://i.ebayimg.com/images/g/NJQAAeSwsqZrDBjy/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/327399102354",
-            "title": "Lego - 60423 City Treinen Stadstram En Station - construct - S2222z",
-            "declared_condition": "new",
-            "item_price": 98.55,
-            "shipping": 0.0,
-            "listed_total": 98.55,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|197914980028|0",
-            "seller": "pinkwalls203red",
-            "image": "https://i.ebayimg.com/images/g/z~UAAeSwdLRpLg88/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/197914980028",
-            "title": "LEGO City 60423 Downtown Tram and Station Train Set Brand New In Box. Sealed",
-            "declared_condition": "new",
-            "item_price": 104.69,
-            "shipping": 5.99,
-            "listed_total": 110.68,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|227639931096|0",
-            "seller": "ukpricezilla",
-            "image": "https://i.ebayimg.com/images/g/17UAAeSwGelrDbx8/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227639931096",
-            "title": "LEGO City Downtown Tram and Station 60423",
-            "declared_condition": "new",
-            "item_price": 126.99,
-            "shipping": 0.0,
-            "listed_total": 126.99,
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": true,
-        "title": "LEGO City Downtown Tram and Station 60423 - With Code - Free C&C",
-        "query": "LEGO 60423",
-        "kind": "active_ask",
-        "listing": 66.52,
-        "observed_at": "2026-12-01T14:50:56+00:00",
-        "valid_until": "2026-12-01T20:50:56+00:00",
-        "sources": [
-          "https://www.ebay.co.uk/itm/820389899094",
-          "https://www.ebay.co.uk/itm/227065926459",
-          "https://www.ebay.co.uk/itm/860054651359",
-          "https://www.ebay.co.uk/itm/168082036358",
-          "https://www.ebay.co.uk/itm/267339487859",
-          "https://www.ebay.co.uk/itm/168787544251",
-          "https://www.ebay.co.uk/itm/327399102354",
-          "https://www.ebay.co.uk/itm/197914980028",
-          "https://www.ebay.co.uk/itm/227639931096"
-        ],
-        "comparators": [
-          [
-            "https://www.ebay.co.uk/itm/820389899094",
-            "Lego City Downtown Streetcar 60423 brand new and sealed",
-            66.53,
-            5.21,
-            61.32,
-            "zano_store"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/227065926459",
-            "LEGO 60423 City Downtown Tram and Station 60423**Brand New",
-            70.15,
-            5.15,
-            65.0,
-            "yonli_79"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/860054651359",
-            "LEGO 60423 City Trains Downtown Streetcar and Station  Sealed Brand New!FREE P&P",
-            73.49,
-            0.0,
-            73.49,
-            "glynikraus3"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/168082036358",
-            "LEGO City 60423 Downtown Tram New Sealed In Box",
-            73.5,
-            0.0,
-            73.5,
-            "mimijolie2"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/267339487859",
-            "LEGO 60423 City Trains Downtown Streetcar and Station  - Brand New",
-            84.74,
-            0.0,
-            84.74,
-            "zatugames"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/168787544251",
-            "LEGO 60423 City Downtown Tram and Station NEW",
-            84.98,
-            4.99,
-            79.99,
-            "tryareboot"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/327399102354",
-            "Lego - 60423 City Treinen Stadstram En Station - construct - S2222z",
-            98.55,
-            0.0,
-            98.55,
-            "ihaveit_music"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/197914980028",
-            "LEGO City 60423 Downtown Tram and Station Train Set Brand New In Box. Sealed",
-            110.68,
-            5.99,
-            104.69,
-            "pinkwalls203red"
-          ],
-          [
-            "https://www.ebay.co.uk/itm/227639931096",
-            "LEGO City Downtown Tram and Station 60423",
-            126.99,
-            0.0,
-            126.99,
-            "ukpricezilla"
-          ]
-        ],
-        "category": "lego"
-      }
-    },
-    {
       "title": "LEGO Architecture New York City \u2013 The Big Apple 21066",
       "url": "https://www.hotukdeals.com/deals/lego-architecture-new-york-city-the-big-apple-21066-5050758",
       "policy_key": "7ad046676c484743373274af",
@@ -7764,8 +8433,8 @@
       "item_price": 87.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/150x150/qt/55/5050758_1.jpg"
@@ -8719,8 +9388,8 @@
       "item_price": 93.58,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/150x150/qt/55/5047773_1.jpg",
@@ -10006,8 +10675,8 @@
       "item_price": 102.15,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/R0vI7/5053283_1/re/300x300/qt/55/5053283_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/R0vI7/5053283_1/re/300x300/qt/55/5053283_1.jpg",
         "https://images.hotukdeals.com/threads/raw/R0vI7/5053283_1/re/150x150/qt/55/5053283_1.jpg"
@@ -10446,8 +11115,8 @@
       "item_price": 129.39,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/r5hnU/5053913_1/re/300x300/qt/55/5053913_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/r5hnU/5053913_1/re/300x300/qt/55/5053913_1.jpg",
         "https://images.hotukdeals.com/threads/raw/r5hnU/5053913_1/re/150x150/qt/55/5053913_1.jpg"
@@ -11239,8 +11908,8 @@
       "item_price": 143.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/tnicg/5053976_1/re/300x300/qt/55/5053976_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/tnicg/5053976_1/re/300x300/qt/55/5053976_1.jpg",
         "https://images.hotukdeals.com/threads/raw/tnicg/5053976_1/re/150x150/qt/55/5053976_1.jpg"
@@ -12735,7 +13404,7 @@
           }
         ],
         "rejected": {},
-        "canonicalized_at": "2026-12-01T20:39:16+00:00",
+        "canonicalized_at": "2026-12-01T21:15:22+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Star Trek: Voyager - Across The Unknown Deluxe Edition (PS5)",
@@ -13121,7 +13790,7 @@
           }
         ],
         "rejected": {},
-        "canonicalized_at": "2026-12-01T20:39:16+00:00",
+        "canonicalized_at": "2026-12-01T21:15:22+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Star Trek: Voyager - Across The Unknown Deluxe Edition (PS5)",
@@ -13486,7 +14155,7 @@
         "rejected": {
           "identity_or_condition": 22
         },
-        "canonicalized_at": "2026-12-01T20:39:16+00:00",
+        "canonicalized_at": "2026-12-01T21:15:22+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "STAR WARS: Galactic Racer (Playstation 5/PS5)"
@@ -13769,7 +14438,7 @@
           }
         ],
         "rejected": {},
-        "canonicalized_at": "2026-12-01T20:39:16+00:00",
+        "canonicalized_at": "2026-12-01T21:15:22+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Marvel's Wolverine (PS5) - New Box, Very Good Disc - W/code - Sold by Boomerang Video Games"
@@ -13992,7 +14661,7 @@
         "rejected": {
           "identity_or_condition": 16
         },
-        "canonicalized_at": "2026-12-01T20:39:16+00:00",
+        "canonicalized_at": "2026-12-01T21:15:22+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Marvel\u2019s Spider-Man: Miles Morales Ultimate Edition \u2013 PS5"
@@ -14132,6 +14801,312 @@
       }
     },
     {
+      "title": "Sony DualSense PS5 Wireless Controller - Midnight Black",
+      "url": "https://www.hotukdeals.com/deals/sony-dualsense-ps5-wireless-controller-midnight-black-5046097",
+      "policy_key": "fcddbd20dc4d9e71cb7cee86",
+      "category": "gaming",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Joybuy",
+      "item_price": 39.99,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/AuPps/5046097_1/re/150x150/qt/55/5046097_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/sony-dualsense-ps5-wireless-controller-midnight-black-5046097",
+      "landed_cost": null,
+      "breakeven_sell": 51.56,
+      "sell_for_minimum_profit": 70.44,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-11-25T02:07:17+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony+DualSense+PS5+Wireless+Controller&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "indicative_only",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "sony dualsense wireless controller midnight black ps5",
+        "category": "gaming",
+        "name_terms": [],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-12-01T21:17:14+00:00",
+        "date": "2026-12-01",
+        "sample_count": 3,
+        "listed_total_low": 53.56,
+        "listed_total_p25": 58.25,
+        "listed_total_median": 62.93,
+        "listed_total_p75": 64.47,
+        "listed_total_high": 66.0,
+        "status": "indicative_only",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+        ],
+        "offers": [
+          {
+            "item_id": "v1|407120437175|0",
+            "seller": "anegana0",
+            "image": "https://i.ebayimg.com/images/g/vEMAAeSwENVqckTK/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/407120437175",
+            "title": "Sony PS5  PlayStation 5 DualSense Wireless Controller - Midnight Black",
+            "declared_condition": "new",
+            "item_price": 50.62,
+            "shipping": 2.94,
+            "listed_total": 53.56
+          },
+          {
+            "item_id": "v1|960209845578|0",
+            "seller": "toysallaround",
+            "image": "https://i.ebayimg.com/images/g/hqoAAeSwNuBq~Q~p/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/960209845578",
+            "title": "Sony DualSense PS5 Wireless Controller - Midnight Black",
+            "declared_condition": "new",
+            "item_price": 59.99,
+            "shipping": 2.94,
+            "listed_total": 62.93
+          },
+          {
+            "item_id": "v1|326444295414|0",
+            "seller": "frost_gaming",
+            "image": "https://i.ebayimg.com/images/g/6bkAAeSwViBnr7gY/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/326444295414",
+            "title": "Sony DualSense Wireless Controller - Midnight Black (PS5)",
+            "declared_condition": "new",
+            "item_price": 66.0,
+            "shipping": 0.0,
+            "listed_total": 66.0
+          }
+        ],
+        "rejected": {
+          "identity_or_condition": 47
+        },
+        "detail_required": true,
+        "lowest_detail": {
+          "status": "awaiting_detail_budget",
+          "reasons": [
+            "Bounded getItem verification pending; cheap ask retained, not replaced by higher prices"
+          ],
+          "sub_checks": [
+            {
+              "sub_check_failed": "other",
+              "expected": "verified_fields within detail budget",
+              "observed": "awaiting_detail_budget",
+              "reason": "Bounded getItem verification pending; cheap ask retained, not replaced by higher prices",
+              "note": "detail allocation window closed this scan"
+            }
+          ]
+        },
+        "detail_status": "awaiting_detail_budget",
+        "query_aliases": [
+          "Sony DualSense PS5 Wireless Controller - Midnight Black"
+        ]
+      },
+      "ask_estimate": {
+        "model": "competitor-asks-v1",
+        "category": "gaming",
+        "detail_status": "awaiting_detail_budget",
+        "competitor_coupon_unknown": false,
+        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
+        "query": "sony dualsense wireless controller midnight black ps5",
+        "observed_at": "2026-12-01T21:17:14+00:00",
+        "condition": "new (seller declared)",
+        "region": "GB",
+        "sample_count": 3,
+        "seller_count": 3,
+        "unknown_seller_samples": 0,
+        "low_price_supporting_sellers": 1,
+        "confidence": "low",
+        "wide_spread": false,
+        "competition_low": 53.56,
+        "competition_high": 66.0,
+        "estimated_resale": 51.95,
+        "estimated_range": [
+          48.2,
+          53.56
+        ],
+        "suggested_listing": 53.55,
+        "quick_sale_model": 48.2,
+        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
+        "regular_price_reference": null,
+        "regular_price_status": "Not established; unmarked offers may also be discounted",
+        "advertised_original_range": null,
+        "discount_overlap": false,
+        "discount_note": "No exclusive discount advantage verified",
+        "advertised_discount_competitors": 0,
+        "same_promotion_references_excluded": 0,
+        "acquisition_excluded": 0,
+        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
+        "item_price": 39.99,
+        "delivery_known": false,
+        "landed_cost": null,
+        "net": null,
+        "roi": null,
+        "net_before_unknown_delivery": 0.33,
+        "max_landed_buy": 28.8,
+        "max_item_buy": null,
+        "delivery_headroom": -11.19,
+        "fees": 6.87,
+        "outbound_postage": 2.7,
+        "packaging": 0.5,
+        "returns_allowance": 1.56,
+        "estimated_opportunity": false,
+        "worth_reviewing": false,
+        "above_budget": false,
+        "policy": {
+          "community_index": 0,
+          "cap": 60.0,
+          "strong_net": 8,
+          "strong_roi": 0.4,
+          "review_net": 10.0,
+          "review_roi": 0.2,
+          "review_stress_drop": 0.1,
+          "review_stress_net": 5.0,
+          "review_stress_roi": 0.1,
+          "watch_ceiling": 150.0
+        },
+        "review_stress_sale": 46.75,
+        "review_stress_net": null,
+        "review_stress_roi": null,
+        "review_stress_passed": false,
+        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
+        "review_max_landed_buy": 30.32,
+        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "checks": [
+          "Fewer than five independent sellers or fewer than two supporting the low price",
+          "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
+          "Inbound delivery unknown; profit is only an upper bound",
+          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
+          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
+          "Check current retailer stock, checkout price and exact variant before buying"
+        ],
+        "sources": [
+          {
+            "item_id": "v1|407120437175|0",
+            "seller": "anegana0",
+            "image": "https://i.ebayimg.com/images/g/vEMAAeSwENVqckTK/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/407120437175",
+            "title": "Sony PS5  PlayStation 5 DualSense Wireless Controller - Midnight Black",
+            "declared_condition": "new",
+            "item_price": 50.62,
+            "shipping": 2.94,
+            "listed_total": 53.56,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|960209845578|0",
+            "seller": "toysallaround",
+            "image": "https://i.ebayimg.com/images/g/hqoAAeSwNuBq~Q~p/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/960209845578",
+            "title": "Sony DualSense PS5 Wireless Controller - Midnight Black",
+            "declared_condition": "new",
+            "item_price": 59.99,
+            "shipping": 2.94,
+            "listed_total": 62.93,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|326444295414|0",
+            "seller": "frost_gaming",
+            "image": "https://i.ebayimg.com/images/g/6bkAAeSwViBnr7gY/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/326444295414",
+            "title": "Sony DualSense Wireless Controller - Midnight Black (PS5)",
+            "declared_condition": "new",
+            "item_price": 66.0,
+            "shipping": 0.0,
+            "listed_total": 66.0,
+            "same_acquisition_promotion": false
+          }
+        ]
+      },
+      "publication_proof": {
+        "ok": false,
+        "reason": "detail_check_pending"
+      }
+    },
+    {
       "title": "Xbox Wireless Controller \u2013 Carbon Black Series X|S, One, PCs, TVs, mobile, and more",
       "url": "https://www.hotukdeals.com/deals/xbox-wireless-controller-carbon-black-series-xs-one-pcs-tvs-mobile-and-more-5053778",
       "policy_key": "1437a38dd30a42f516cba217",
@@ -14252,7 +15227,7 @@
           ]
         },
         "detail_status": "awaiting_detail_budget",
-        "canonicalized_at": "2026-12-01T20:39:16+00:00",
+        "canonicalized_at": "2026-12-01T21:15:22+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Xbox Wireless Controller \u2013 Carbon Black Series X|S, One, PCs, TVs, mobile, and more"
@@ -14390,132 +15365,6 @@
       "publication_proof": {
         "ok": false,
         "reason": "detail_check_pending"
-      }
-    },
-    {
-      "title": "LEGO Speed Champions Jaguar Project 7 & Land Rover Defender 77264 - 5978-1-M",
-      "url": "https://www.ebay.co.uk/itm/237152474464",
-      "policy_key": "894f11383cc4551cd0aee4c4",
-      "category": "lego",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 34.0,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/150x150/qt/55/5053209_1.jpg",
-        "https://i.ebayimg.com/images/g/yqEAAeSw03Nq5Gqp/s-l225.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_basis": "Reference product image for same exact LEGO set, not actual listing-condition evidence",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-speed-champions-jaguar-f-type-project-7-land-rover-defender-77264-free-cc-5053209",
-      "landed_cost": 39.95,
-      "breakeven_sell": 54.75,
-      "sell_for_minimum_profit": 73.91,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 15,
-      "first_seen": "2026-11-28T23:21:26+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Speed+Champions+Jaguar+Project+7+%26+Land+Rover+Defender+77264&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "LEGO Speed Champions Jaguar Project 7 & Land Rover Construction Set 77264",
-      "url": "https://www.ebay.co.uk/itm/168578462800",
-      "policy_key": "58f48f875e564ff87f911086",
-      "category": "lego",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 39.99,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/150x150/qt/55/5053209_1.jpg",
-        "https://i.ebayimg.com/images/g/mnQAAeSw2AdqcJni/s-l225.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_basis": "Reference product image for same exact LEGO set, not actual listing-condition evidence",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-speed-champions-jaguar-f-type-project-7-land-rover-defender-77264-free-cc-5053209",
-      "landed_cost": 39.99,
-      "breakeven_sell": 54.8,
-      "sell_for_minimum_profit": 73.96,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 15,
-      "first_seen": "2026-11-28T23:21:26+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Speed+Champions+Jaguar+Project+7+%26+Land+Rover+Construction+Set+77264&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "LEGO Speed Champions Jaguar F-TYPE Project 7 & Defender 77264 740pcs 10+",
-      "url": "https://www.ebay.co.uk/itm/398450913130",
-      "policy_key": "1d3124640f51f6f0547bd45c",
-      "category": "lego",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 39.99,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/150x150/qt/55/5053209_1.jpg",
-        "https://i.ebayimg.com/images/g/N9AAAeSwtYNqvnak/s-l225.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_basis": "Reference product image for same exact LEGO set, not actual listing-condition evidence",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-speed-champions-jaguar-f-type-project-7-land-rover-defender-77264-free-cc-5053209",
-      "landed_cost": 43.410000000000004,
-      "breakeven_sell": 58.9,
-      "sell_for_minimum_profit": 79.7,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "landed",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 15,
-      "first_seen": "2026-11-28T23:21:26+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Speed+Champions+Jaguar+F-TYPE+Project+7+%26+Defender+77264+740pcs+10%2B&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
       }
     },
     {
@@ -14693,50 +15542,6 @@
       }
     },
     {
-      "title": "LEGO Fortnite Tomatohead 77079",
-      "url": "https://www.hotukdeals.com/deals/lego-fortnite-tomatohead-77079-5049642",
-      "policy_key": "140bcea453e7066f60ba0d34",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 7.99,
-      "image_status": "pending_photo",
-      "image_verified_url": "",
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/mJT1n/5049642_1/re/300x300/qt/55/5049642_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/mJT1n/5049642_1/re/150x150/qt/55/5049642_1.jpg",
-        "https://i.ebayimg.com/images/g/dpMAAeSweXhrCyO-/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/j7gAAeSwpo1rDA63/s-l225.jpg"
-      ],
-      "thumb": "",
-      "image_basis": "",
-      "image_source_url": "",
-      "landed_cost": null,
-      "breakeven_sell": 16.47,
-      "sell_for_minimum_profit": 26.06,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-27T12:11:32+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Fortnite+Tomatohead+77079&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "Lego Botanicals 11514 Cosmos Flowers Building Set - \u00a32.95 c&c",
       "url": "https://www.hotukdeals.com/deals/botanicals-11514-cosmos-flowers-building-set-5053484",
       "policy_key": "fff06638619efb264f2df70c",
@@ -14751,8 +15556,8 @@
       "item_price": 8.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/300x300/qt/55/5053484_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/300x300/qt/55/5053484_1.jpg",
         "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/150x150/qt/55/5053484_1.jpg"
@@ -14793,8 +15598,8 @@
       "item_price": 8.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/300x300/qt/55/5053484_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/300x300/qt/55/5053484_1.jpg",
         "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/150x150/qt/55/5053484_1.jpg",
@@ -14911,45 +15716,6 @@
       }
     },
     {
-      "title": "Women's Running Trainers, Lightweight Breathable Air Cushion Sneakers - Black Pink UK 5.5",
-      "url": "https://www.hotukdeals.com/deals/running-trainers-5053987",
-      "policy_key": "20b88a74e79ca14c25c311a4",
-      "category": "trainers",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "BargainFox",
-      "item_price": 9.09,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/HRvMp/5053987_1/re/150x150/qt/55/5053987_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/running-trainers-5053987",
-      "landed_cost": null,
-      "breakeven_sell": 16.52,
-      "sell_for_minimum_profit": 26.24,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-12-01T20:42:22+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Women%27s+Running+Trainers%2C+Lightweight+Breathable+Air+Cushion+Sneakers&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "LEGO Harry Potter 76460 Hogwarts Castle Sorting Hat Ceremony (+\u00a32.95 C&C)",
       "url": "https://www.hotukdeals.com/deals/harry-potter-76460-hogwarts-castle-sorting-hat-ceremony-5053491",
       "policy_key": "9e90b65d3e07c0fc2889ed94",
@@ -14964,8 +15730,8 @@
       "item_price": 10.39,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/300x300/qt/55/5053491_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/300x300/qt/55/5053491_1.jpg",
         "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/150x150/qt/55/5053491_1.jpg"
@@ -15006,8 +15772,8 @@
       "item_price": 10.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/aOHfD/5053371_1/re/300x300/qt/55/5053371_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/aOHfD/5053371_1/re/300x300/qt/55/5053371_1.jpg",
         "https://images.hotukdeals.com/threads/raw/aOHfD/5053371_1/re/150x150/qt/55/5053371_1.jpg"
@@ -15212,8 +15978,8 @@
       "item_price": 11.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/150x150/qt/55/5052759_1.jpg",
@@ -15300,8 +16066,8 @@
       "item_price": 12.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/150x150/qt/55/5052147_1.jpg",
@@ -15344,8 +16110,8 @@
       "item_price": 12.96,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/150x150/qt/55/5052625_1.jpg",
@@ -15564,8 +16330,8 @@
       "item_price": 13.67,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/150x150/qt/55/5051588_1.jpg"
@@ -15735,8 +16501,8 @@
       "item_price": 14.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/X971Y/5053275_1/re/300x300/qt/55/5053275_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/X971Y/5053275_1/re/300x300/qt/55/5053275_1.jpg",
         "https://images.hotukdeals.com/threads/raw/X971Y/5053275_1/re/150x150/qt/55/5053275_1.jpg"
@@ -15951,8 +16717,8 @@
       "item_price": 14.98,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/I75Jw/5053473_1/re/300x300/qt/55/5053473_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/I75Jw/5053473_1/re/300x300/qt/55/5053473_1.jpg",
         "https://images.hotukdeals.com/threads/raw/I75Jw/5053473_1/re/150x150/qt/55/5053473_1.jpg"
@@ -16081,8 +16847,8 @@
       "item_price": 14.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/150x150/qt/55/5051993_1.jpg",
@@ -16125,8 +16891,8 @@
       "item_price": 15.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/MGDi0/5053299_1/re/300x300/qt/55/5053299_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/MGDi0/5053299_1/re/300x300/qt/55/5053299_1.jpg",
         "https://images.hotukdeals.com/threads/raw/MGDi0/5053299_1/re/150x150/qt/55/5053299_1.jpg"
@@ -16211,8 +16977,8 @@
       "item_price": 15.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/150x150/qt/55/5051994_1.jpg",
@@ -16299,8 +17065,8 @@
       "item_price": 16.25,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Bvi5D/5053153_1/re/300x300/qt/55/5053153_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Bvi5D/5053153_1/re/300x300/qt/55/5053153_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Bvi5D/5053153_1/re/150x150/qt/55/5053153_1.jpg"
@@ -16321,73 +17087,6 @@
       "first_seen": "2026-12-01T06:37:11+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Botanicals+Plum+Blossom+10369&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "Zenith Deep by French Avenue 100ml Eau De Parfum (Bleu de Chanel edp dupe)",
-      "url": "https://www.hotukdeals.com/deals/zenith-deep-by-french-avenue-100ml-eau-de-parfum-bleu-de-chanel-edp-dupe-5054005",
-      "policy_key": "ba937065e09f5cdffe59b153",
-      "category": "fragrance",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Notino",
-      "item_price": 16.3,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/CZekS/5054005_1/re/150x150/qt/55/5054005_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/zenith-deep-by-french-avenue-100ml-eau-de-parfum-bleu-de-chanel-edp-dupe-5054005",
-      "landed_cost": null,
-      "breakeven_sell": 25.19,
-      "sell_for_minimum_profit": 34.76,
-      "transport_scenario": {
-        "profile": {
-          "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
-          "checked_at": "2026-11-07",
-          "rate_source": "https://www.royalmail.com/sending/uk/tracked-48",
-          "rules_source": "https://www.postoffice.co.uk/mail/what-can-i-send",
-          "royal_mail_rules_source": "https://personal.help.royalmail.com/app/answers/detail/a_id/96",
-          "ml": 100,
-          "postage": 3.75,
-          "status": "conditional_tariff_scenario",
-          "actual_parcel_verified": false,
-          "scope": "UK domestic only; no international service",
-          "requirements": "One bottle in original retail packaging, cushioned strong outer with leak containment; ID8000 label and sender return address; present at Post Office counter \u2014 NOT collection or postbox. Confirm packed weight <=2kg and dimensions <=45 x 35 x 16cm. Published rule allows at most 4 items <=150ml each; this scenario assumes ONE.",
-          "liability": "Published cover up to \u00a375 or item value, whichever lower; exclusions/claim conditions apply. Not proof perfume breakage, leakage or full resale value is insured.",
-          "packaging_assumption": 0.5,
-          "packaging_basis": "Configured allowance only, not a verified protective-packaging quote",
-          "reason": "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval."
-        },
-        "status": "conditional_tariff_scenario",
-        "breakeven": 25.19,
-        "required_resale": 34.76,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": null,
-        "inbound_known": false,
-        "cost": 16.3,
-        "basis": "CONDITIONAL scenario; published online tariff + configured packaging allowance, not actual verified parcel costs; inbound delivery UNKNOWN: required prices are minimums and profit is an upper bound"
-      },
-      "outbound_transport_status": "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
-      "cost_basis": "Conditional published Royal Mail tariff scenario, not actual verified parcel costs",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-12-01T20:42:22+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Zenith+Deep+by+French+Avenue+100ml+Eau+De+Parfum+%28Bleu+de+Chanel+edp+dupe%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -16496,8 +17195,8 @@
       "item_price": 20.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/300x300/qt/55/5051801_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/300x300/qt/55/5051801_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6A9f7/5051801_1/re/150x150/qt/55/5051801_1.jpg"
@@ -16580,8 +17279,8 @@
       "item_price": 20.3,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/150x150/qt/55/5047792_1.jpg"
@@ -16622,8 +17321,8 @@
       "item_price": 21.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/150x150/qt/55/5052119_1.jpg"
@@ -16921,8 +17620,8 @@
       "item_price": 27.42,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/150x150/qt/55/5049252_1.jpg"
@@ -17137,8 +17836,8 @@
       "item_price": 29.4,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
         "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/150x150/qt/55/5053209_1.jpg",
@@ -17181,8 +17880,8 @@
       "item_price": 29.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
         "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/150x150/qt/55/5053209_1.jpg"
@@ -17223,8 +17922,8 @@
       "item_price": 30.23,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/150x150/qt/55/5051873_1.jpg",
@@ -17267,8 +17966,8 @@
       "item_price": 30.37,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/300x300/qt/55/5053209_1.jpg",
         "https://images.hotukdeals.com/threads/raw/AyLAu/5053209_1/re/150x150/qt/55/5053209_1.jpg",
@@ -17311,8 +18010,8 @@
       "item_price": 30.6,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/IUjR5/5053282_1/re/300x300/qt/55/5053282_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/IUjR5/5053282_1/re/300x300/qt/55/5053282_1.jpg",
         "https://images.hotukdeals.com/threads/raw/IUjR5/5053282_1/re/150x150/qt/55/5053282_1.jpg"
@@ -17431,8 +18130,8 @@
       "item_price": 33.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/BFwAX/5053490_1/re/300x300/qt/55/5053490_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/BFwAX/5053490_1/re/300x300/qt/55/5053490_1.jpg",
         "https://images.hotukdeals.com/threads/raw/BFwAX/5053490_1/re/150x150/qt/55/5053490_1.jpg"
@@ -17770,8 +18469,8 @@
       "item_price": 36.26,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/150x150/qt/55/5052636_1.jpg",
@@ -17814,8 +18513,8 @@
       "item_price": 36.76,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
         "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/150x150/qt/55/5052745_1.jpg",
@@ -17943,8 +18642,8 @@
       "item_price": 37.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/300x300/qt/55/5053229_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/300x300/qt/55/5053229_1.jpg",
         "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/150x150/qt/55/5053229_1.jpg"
@@ -18027,8 +18726,8 @@
       "item_price": 37.35,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/300x300/qt/55/5053229_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/300x300/qt/55/5053229_1.jpg",
         "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/150x150/qt/55/5053229_1.jpg",
@@ -18071,8 +18770,8 @@
       "item_price": 38.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/EOPCl/5053479_1/re/300x300/qt/55/5053479_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/EOPCl/5053479_1/re/300x300/qt/55/5053479_1.jpg",
         "https://images.hotukdeals.com/threads/raw/EOPCl/5053479_1/re/150x150/qt/55/5053479_1.jpg"
@@ -18201,8 +18900,8 @@
       "item_price": 39.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/woeNV/5050505_1/re/300x300/qt/55/5050505_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/woeNV/5050505_1/re/300x300/qt/55/5050505_1.jpg",
         "https://images.hotukdeals.com/threads/raw/YVFEJ/5050267_1/re/300x300/qt/55/5050267_1.jpg",
@@ -18289,8 +18988,8 @@
       "item_price": 39.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/XwQcd/5052712_1/re/300x300/qt/55/5052712_1.jpg",
         "https://images.hotukdeals.com/threads/raw/8PChE/5046766_1/re/300x300/qt/55/5046766_1.jpg",
@@ -18421,8 +19120,8 @@
       "item_price": 43.52,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
         "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/150x150/qt/55/5052854_1.jpg",
@@ -18551,8 +19250,8 @@
       "item_price": 44.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/150x150/qt/55/5052485_1.jpg",
@@ -18632,19 +19331,19 @@
       "offer_ambiguity": null,
       "merchant": "Lego",
       "item_price": 45.0,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_status": "pending_photo",
+      "image_verified_url": "",
+      "image_verified_until": null,
+      "image_checked_at": null,
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/150x150/qt/55/5052325_1.jpg",
         "https://i.ebayimg.com/images/g/IW8AAeSweeRqOnX0/s-l225.jpg",
         "https://i.ebayimg.com/images/g/53AAAeSw1KVpgCDB/s-l225.jpg"
       ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/Y3V5d/5052325_1/re/300x300/qt/55/5052325_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-cyber-monday-gwps-from-ps45-spend-5052325",
+      "thumb": "",
+      "image_basis": "",
+      "image_source_url": "",
       "landed_cost": null,
       "breakeven_sell": 60.8,
       "sell_for_minimum_profit": 82.36,
@@ -18678,8 +19377,8 @@
       "item_price": 45.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/PASiV/5053124_1/re/300x300/qt/55/5053124_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/PASiV/5053124_1/re/300x300/qt/55/5053124_1.jpg",
         "https://images.hotukdeals.com/threads/raw/PASiV/5053124_1/re/150x150/qt/55/5053124_1.jpg"
@@ -18706,6 +19405,50 @@
       }
     },
     {
+      "title": "LEGO City Downtown Tram and Station 60423 - With Code - Free C&C",
+      "url": "https://www.hotukdeals.com/deals/lego-city-downtown-tram-and-station-60423-with-code-free-cc-5049057",
+      "policy_key": "9c66c9f02b4e7aaf67ed4164",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Very",
+      "item_price": 49.5,
+      "image_status": "pending_photo",
+      "image_verified_url": "",
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/6PDjM/5049057_1/re/300x300/qt/55/5049057_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/6PDjM/5049057_1/re/150x150/qt/55/5049057_1.jpg",
+        "https://i.ebayimg.com/images/g/N0wAAeSwhYFrBKM0/s-l225.jpg",
+        "https://i.ebayimg.com/images/g/exAAAeSwKgprDp5e/s-l225.jpg"
+      ],
+      "thumb": "",
+      "image_basis": "",
+      "image_source_url": "",
+      "landed_cost": null,
+      "breakeven_sell": 66.2,
+      "sell_for_minimum_profit": 89.91,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-11-27T06:32:00+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+City+Downtown+Tram+and+Station+60423&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "LEGO Star Wars K-2SO Security Droid 75434 - With Code - Free C&C",
       "url": "https://www.hotukdeals.com/deals/lego-star-wars-k-2so-security-droid-75434-with-code-free-cc-5049023",
       "policy_key": "a24f8f5b7a2b979dbe74ebd1",
@@ -18720,8 +19463,8 @@
       "item_price": 49.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KPd21/5049023_1/re/300x300/qt/55/5049023_1.jpg",
@@ -18755,7 +19498,7 @@
       "policy_key": "26cec2e6af35c99853e49257",
       "category": "lego",
       "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
+      "price_basis": null,
       "identity_evidence": [],
       "primary_offer_status": null,
       "secondary_offer_note": null,
@@ -18764,11 +19507,13 @@
       "item_price": 49.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/300x300/qt/55/5053096_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/300x300/qt/55/5053096_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/150x150/qt/55/5053096_1.jpg"
+        "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/150x150/qt/55/5053096_1.jpg",
+        "https://i.ebayimg.com/images/g/5jgAAeSwwnlqbbhe/s-l225.jpg",
+        "https://i.ebayimg.com/images/g/o40AAeSwJVdrCFvk/s-l225.jpg"
       ],
       "thumb": "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/300x300/qt/55/5053096_1.jpg",
       "image_basis": "Own offer/feed product image",
@@ -18806,8 +19551,8 @@
       "item_price": 52.19,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/150x150/qt/55/5052628_1.jpg",
@@ -18850,8 +19595,8 @@
       "item_price": 53.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
-      "image_verified_until": "2026-12-01T21:02:27.900880+00:00",
-      "image_checked_at": "2026-12-01T20:42:27.900880+00:00",
+      "image_verified_until": "2026-12-01T21:37:17.821866+00:00",
+      "image_checked_at": "2026-12-01T21:17:17.821866+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
         "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/150x150/qt/55/5051796_1.jpg",
@@ -18894,8 +19639,8 @@
       "item_price": 54.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/300x300/qt/55/5053237_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/300x300/qt/55/5053237_1.jpg",
         "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/150x150/qt/55/5053237_1.jpg"
@@ -18916,6 +19661,45 @@
       "first_seen": "2026-12-01T08:24:15+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Editions+Ayrton+Senna+Helmet+Building+Set+43024+%2B+Free+Click+and+Collect&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "New Balance Ellipse v1 Women's Shoes, Black with Black Metallic and White - W/Code",
+      "url": "https://www.hotukdeals.com/deals/new-balance-ellipse-v1-trainers-5054014",
+      "policy_key": "15499d9d98fe7a4eb0434367",
+      "category": "trainers",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "New Balance",
+      "item_price": 54.6,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/FgVqs/5054014_1/re/150x150/qt/55/5054014_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/new-balance-ellipse-v1-trainers-5054014",
+      "landed_cost": null,
+      "breakeven_sell": 71.8,
+      "sell_for_minimum_profit": 98.36,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-12-01T21:17:13+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=New+Balance+Ellipse+v1+Women%27s+Shoes%2C+Black+with+Black+Metallic+and+White&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -19052,6 +19836,45 @@
       }
     },
     {
+      "title": "HORI Racing Wheel Apex for Playstation 5, PlayStation 4 and PC - Officially Licensed by Sony (PS5/)",
+      "url": "https://www.hotukdeals.com/deals/hori-racing-wheel-apex-for-playstation-5-playstation-4-and-pc-officially-licensed-by-sony-ps5-5054030",
+      "policy_key": "f3ebb442a10ec9b6556c2b79",
+      "category": "gaming",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 89.99,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/hxA5I/5054030_1/re/150x150/qt/55/5054030_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/hori-racing-wheel-apex-for-playstation-5-playstation-4-and-pc-officially-licensed-by-sony-ps5-5054030",
+      "landed_cost": null,
+      "breakeven_sell": 110.59,
+      "sell_for_minimum_profit": 153.09,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-12-01T21:17:13+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=HORI+Racing+Wheel+Apex+for+Playstation+5%2C+PlayStation+4+and+PC&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "DEWALT TOUGHSYSTEM 2.0 Three-Drawer Unit Size 553 x 320 x 312mm DWS183301 - w/Code, Sold By Top Rated Tools",
       "url": "https://www.hotukdeals.com/deals/dewalt-toughsystem-3-drawer-5053602",
       "policy_key": "7f2003fae57776b101fcb96f",
@@ -19105,8 +19928,8 @@
       "item_price": 105.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/j9DsQ/5053366_1/re/300x300/qt/55/5053366_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/j9DsQ/5053366_1/re/300x300/qt/55/5053366_1.jpg",
         "https://images.hotukdeals.com/threads/raw/j9DsQ/5053366_1/re/150x150/qt/55/5053366_1.jpg"
@@ -19165,6 +19988,45 @@
       "priority": 10,
       "first_seen": "2026-12-01T10:08:00+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Adidas+Mens+Adizero+Evo+SL+2+Running+Shoes&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Skullcandy Crusher 1080 ANC wireless headphones with Sound by Bose (Black) Free C&C",
+      "url": "https://www.hotukdeals.com/deals/skullcandy-crusher-1080-anc-wireless-headphones-with-sound-by-bose-black-ps13999-at-argos-5054019",
+      "policy_key": "3cb4f02f304f5cb4b53eb878",
+      "category": "tech",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Argos",
+      "item_price": 139.99,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/Omlto/5054019_1/re/150x150/qt/55/5054019_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/skullcandy-crusher-1080-anc-wireless-headphones-with-sound-by-bose-black-ps13999-at-argos-5054019",
+      "landed_cost": null,
+      "breakeven_sell": 177.57,
+      "sell_for_minimum_profit": 246.62,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-12-01T21:17:13+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Skullcandy+Crusher+1080+ANC+wireless+headphones+with+Sound+by+Bose+%28Black%29+Free+C%26C&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -19599,8 +20461,8 @@
       "item_price": 5.27,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/9xsCZ/5053528_1/re/300x300/qt/55/5053528_1.jpg",
-      "image_verified_until": "2026-12-01T20:59:28.535918+00:00",
-      "image_checked_at": "2026-12-01T20:39:28.535918+00:00",
+      "image_verified_until": "2026-12-01T21:35:36.168585+00:00",
+      "image_checked_at": "2026-12-01T21:15:36.168585+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/9xsCZ/5053528_1/re/300x300/qt/55/5053528_1.jpg",
         "https://images.hotukdeals.com/threads/raw/9xsCZ/5053528_1/re/150x150/qt/55/5053528_1.jpg"
@@ -19918,6 +20780,45 @@
       "priority": 0,
       "first_seen": "2026-11-26T10:01:18+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Zombie+Army+4+%28Xbox+One+%2F+PS4%29+Used+with+5+year+warranty&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Women's Running Trainers, Lightweight Breathable Air Cushion Sneakers - Black Pink UK 5.5",
+      "url": "https://www.hotukdeals.com/deals/running-trainers-5053987",
+      "policy_key": "20b88a74e79ca14c25c311a4",
+      "category": "trainers",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "BargainFox",
+      "item_price": 9.09,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/HRvMp/5053987_1/re/150x150/qt/55/5053987_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/running-trainers-5053987",
+      "landed_cost": null,
+      "breakeven_sell": 16.52,
+      "sell_for_minimum_profit": 26.24,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-12-01T20:42:22+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Women%27s+Running+Trainers%2C+Lightweight+Breathable+Air+Cushion+Sneakers&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -21015,6 +21916,73 @@
       "priority": 0,
       "first_seen": "2026-11-30T20:06:02+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Adidas+Terrex+Multi+Essentials+Full-Zip+Men%27s+Fleece+Jacket+%28Size+XS%2CS%2CM+%26+XL%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Zenith Deep by French Avenue Eau De Parfum 100ml (Dupe of Bleu de chanel EDP)",
+      "url": "https://www.hotukdeals.com/deals/zenith-deep-by-french-avenue-100ml-eau-de-parfum-bleu-de-chanel-edp-dupe-5054005",
+      "policy_key": "ba937065e09f5cdffe59b153",
+      "category": "fragrance",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Notino",
+      "item_price": 16.3,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/EanvE/5054005_1/re/150x150/qt/55/5054005_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/zenith-deep-by-french-avenue-100ml-eau-de-parfum-bleu-de-chanel-edp-dupe-5054005",
+      "landed_cost": null,
+      "breakeven_sell": 25.19,
+      "sell_for_minimum_profit": 34.76,
+      "transport_scenario": {
+        "profile": {
+          "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
+          "checked_at": "2026-11-07",
+          "rate_source": "https://www.royalmail.com/sending/uk/tracked-48",
+          "rules_source": "https://www.postoffice.co.uk/mail/what-can-i-send",
+          "royal_mail_rules_source": "https://personal.help.royalmail.com/app/answers/detail/a_id/96",
+          "ml": 100,
+          "postage": 3.75,
+          "status": "conditional_tariff_scenario",
+          "actual_parcel_verified": false,
+          "scope": "UK domestic only; no international service",
+          "requirements": "One bottle in original retail packaging, cushioned strong outer with leak containment; ID8000 label and sender return address; present at Post Office counter \u2014 NOT collection or postbox. Confirm packed weight <=2kg and dimensions <=45 x 35 x 16cm. Published rule allows at most 4 items <=150ml each; this scenario assumes ONE.",
+          "liability": "Published cover up to \u00a375 or item value, whichever lower; exclusions/claim conditions apply. Not proof perfume breakage, leakage or full resale value is insured.",
+          "packaging_assumption": 0.5,
+          "packaging_basis": "Configured allowance only, not a verified protective-packaging quote",
+          "reason": "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval."
+        },
+        "status": "conditional_tariff_scenario",
+        "breakeven": 25.19,
+        "required_resale": 34.76,
+        "net": null,
+        "roi": null,
+        "net_before_unknown_delivery": null,
+        "inbound_known": false,
+        "cost": 16.3,
+        "basis": "CONDITIONAL scenario; published online tariff + configured packaging allowance, not actual verified parcel costs; inbound delivery UNKNOWN: required prices are minimums and profit is an upper bound"
+      },
+      "outbound_transport_status": "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
+      "cost_basis": "Conditional published Royal Mail tariff scenario, not actual verified parcel costs",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-12-01T20:42:22+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Zenith+Deep+by+French+Avenue+Eau+De+Parfum+100ml+%28Dupe+of+Bleu+de+chanel+EDP%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -24182,34 +25150,7 @@
       "priority": 0,
       "first_seen": "2026-12-01T14:15:49+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Hela%3A+Harmony+Edition+PS5+%28Free+C%26C%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "hela harmony edition ps5",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-01T14:50:56+00:00",
-        "date": "2026-12-01",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {},
-        "query_aliases": [
-          "Hela: Harmony Edition PS5 (Free C&C)"
-        ]
-      },
+      "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -24221,7 +25162,7 @@
       "policy_key": "55a591b1642c37843eb664c6",
       "category": "gaming",
       "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
+      "price_basis": null,
       "identity_evidence": [],
       "primary_offer_status": null,
       "secondary_offer_note": null,
@@ -25857,45 +26798,6 @@
       }
     },
     {
-      "title": "Sony DualSense PS5 Wireless Controller - Midnight Black",
-      "url": "https://www.hotukdeals.com/deals/sony-dualsense-ps5-wireless-controller-midnight-black-5046097",
-      "policy_key": "fcddbd20dc4d9e71cb7cee86",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Joybuy",
-      "item_price": 39.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/AuPps/5046097_1/re/150x150/qt/55/5046097_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/sony-dualsense-ps5-wireless-controller-midnight-black-5046097",
-      "landed_cost": null,
-      "breakeven_sell": 51.56,
-      "sell_for_minimum_profit": 70.44,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-11-25T02:07:17+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony+DualSense+PS5+Wireless+Controller&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "Nike Mercurial Vapor 17 Academy FG Football Boots, Sizes 9 - 11 (Free C&C)",
       "url": "https://www.hotukdeals.com/deals/nike-mercurial-vapor-17-academy-fg-5053595",
       "policy_key": "857ffcc2adb4361fc405d0b7",
@@ -26018,7 +26920,7 @@
       "policy_key": "6614598d1be0276653e076fe",
       "category": "gaming",
       "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
+      "price_basis": null,
       "identity_evidence": [],
       "primary_offer_status": null,
       "secondary_offer_note": null,
