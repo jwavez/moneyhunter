@@ -2,6 +2,1148 @@
   "schema_version": 1,
   "candidates": [
     {
+      "title": "Lego Speed Champions Lightning Mcqueen 77255",
+      "url": "https://www.hotukdeals.com/deals/lego-speed-champions-lightning-mcqueen-77255-5049604",
+      "policy_key": "6fe127376b0602cdb90a4df3",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "",
+      "item_price": 12.5,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/3Glqb/5049604_1/re/300x300/qt/55/5049604_1.jpg",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/3Glqb/5049604_1/re/300x300/qt/55/5049604_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/3Glqb/5049604_1/re/150x150/qt/55/5049604_1.jpg",
+        "https://i.ebayimg.com/images/g/SCAAAeSw42JrAxQ2/s-l225.jpg",
+        "https://i.ebayimg.com/images/g/drQAAeSwvTxqbh32/s-l225.jpg"
+      ],
+      "thumb": "https://images.hotukdeals.com/threads/raw/3Glqb/5049604_1/re/300x300/qt/55/5049604_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-speed-champions-lightning-mcqueen-77255-5049604",
+      "landed_cost": null,
+      "breakeven_sell": 21.88,
+      "sell_for_minimum_profit": 31.46,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-11-27T12:11:32+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Lego+Speed+Champions+Lightning+Mcqueen+77255&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "indicative_only",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "LEGO 77255",
+        "category": "lego",
+        "name_terms": [
+          "lightning",
+          "mcqueen"
+        ],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-12-02T08:32:20+00:00",
+        "date": "2026-12-02",
+        "sample_count": 29,
+        "listed_total_low": 16.8,
+        "listed_total_p25": 18.4,
+        "listed_total_median": 19.36,
+        "listed_total_p75": 19.99,
+        "listed_total_high": 20.86,
+        "status": "indicative_only",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+        ],
+        "offers": [
+          {
+            "item_id": "v1|147633999723|0",
+            "seller": "d4vep",
+            "image": "https://i.ebayimg.com/images/g/drQAAeSwvTxqbh32/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147633999723",
+            "title": "LEGO Speed Champions 77255 Lightning McQueen Set, Brand New, Sealed Set",
+            "declared_condition": "new",
+            "item_price": 14.54,
+            "shipping": 2.26,
+            "listed_total": 16.8
+          },
+          {
+            "item_id": "v1|227344325964|0",
+            "seller": "yonli_79",
+            "image": "https://i.ebayimg.com/images/g/Sn8AAeSwFVVrCeMc/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/227344325964",
+            "title": "LEGO 77255 Speed Champions Lightning McQueen 77255,New",
+            "declared_condition": "new",
+            "item_price": 13.98,
+            "shipping": 2.94,
+            "listed_total": 16.92
+          },
+          {
+            "item_id": "v1|960184951856|0",
+            "seller": "nat_2869",
+            "image": "https://i.ebayimg.com/images/g/x-AAAeSwbQhq9Rfz/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/960184951856",
+            "title": "LEGO Speed Champions 77255 Lightning McQueen Disney Pixar Cars Brand New Sealed",
+            "declared_condition": "new",
+            "item_price": 15.08,
+            "shipping": 2.26,
+            "listed_total": 17.34
+          },
+          {
+            "item_id": "v1|206579355876|0",
+            "seller": "frexexpress",
+            "image": "https://i.ebayimg.com/images/g/tVAAAeSwIGNqexIs/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/206579355876",
+            "title": "LEGO Speed Champions 77255 Disney Pixar Cars: Lightning McQueen Age 9+ 270pcs",
+            "declared_condition": "new",
+            "item_price": 17.99,
+            "shipping": 0.0,
+            "listed_total": 17.99
+          },
+          {
+            "item_id": "v1|358166513483|0",
+            "seller": "hikari2025",
+            "image": "https://i.ebayimg.com/images/g/MmsAAeSwku5pepb-/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/358166513483",
+            "title": "LEGO Speed Champions Lightning McQueen 77255 BRAND NEW IN BOX \u2705",
+            "declared_condition": "new",
+            "item_price": 17.99,
+            "shipping": 0.0,
+            "listed_total": 17.99
+          },
+          {
+            "item_id": "v1|307214106868|0",
+            "seller": "cheungk2",
+            "image": "https://i.ebayimg.com/images/g/WRwAAeSwiM1pWsi2/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/307214106868",
+            "title": "LEGO Speed Champions Lightning Mcqueen (77255) Brand New",
+            "declared_condition": "new",
+            "item_price": 15.99,
+            "shipping": 2.26,
+            "listed_total": 18.25
+          },
+          {
+            "item_id": "v1|128137065941|0",
+            "seller": "aileenmcmillanxoxo",
+            "image": "https://i.ebayimg.com/images/g/qZgAAeSwPKhq0O3j/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/128137065941",
+            "title": "LEGO Speed Champions Lightning McQueen Car Toy 77255",
+            "declared_condition": "new",
+            "item_price": 18.28,
+            "shipping": 0.0,
+            "listed_total": 18.28
+          },
+          {
+            "item_id": "v1|820007457082|0",
+            "seller": "gius_8522",
+            "image": "https://i.ebayimg.com/images/g/SF4AAeSwUiNqgPzi/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/820007457082",
+            "title": "LEGO Speed Champions | Lightning McQueen (77255)",
+            "declared_condition": "new",
+            "item_price": 16.14,
+            "shipping": 2.26,
+            "listed_total": 18.4
+          },
+          {
+            "item_id": "v1|198755489574|0",
+            "seller": "alereaso0",
+            "image": "https://i.ebayimg.com/images/g/epkAAeSw1Nlq47O6/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/198755489574",
+            "title": "LEGO Speed Champions 77255 Lightning McQueen Disney Pixar Cars Set 270pcs 9+",
+            "declared_condition": "new",
+            "item_price": 16.14,
+            "shipping": 2.26,
+            "listed_total": 18.4
+          },
+          {
+            "item_id": "v1|406556026612|0",
+            "seller": "steadily.sourced",
+            "image": "https://i.ebayimg.com/images/g/DEwAAeSwJMBpWkt6/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/406556026612",
+            "title": "LEGO Speed Champions 77255 \u2013 Lightning McQueen Brand New Factory Sealed",
+            "declared_condition": "new",
+            "item_price": 16.15,
+            "shipping": 2.26,
+            "listed_total": 18.41
+          },
+          {
+            "item_id": "v1|227242327075|0",
+            "seller": "nisa1282",
+            "image": "https://i.ebayimg.com/images/g/OLYAAeSw4hlpV9mq/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/227242327075",
+            "title": "LEGO 77255 - Speed Champions Lightning McQueen **New & Sealed**",
+            "declared_condition": "new",
+            "item_price": 16.15,
+            "shipping": 2.26,
+            "listed_total": 18.41
+          },
+          {
+            "item_id": "v1|136938024948|0",
+            "seller": "esky2022",
+            "image": "https://i.ebayimg.com/images/g/sqsAAeSwZappYs-N/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/136938024948",
+            "title": "LEGO Speed Champions 77255 Disney Pixar Cars: Lightning McQueen Age 9+ 270pcs",
+            "declared_condition": "new",
+            "item_price": 16.15,
+            "shipping": 2.26,
+            "listed_total": 18.41
+          },
+          {
+            "item_id": "v1|137959335508|0",
+            "seller": "aa844840",
+            "image": "https://i.ebayimg.com/images/g/qNEAAeSwETNrBcth/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/137959335508",
+            "title": "LEGO Speed Champions Cars Lightning McQueen 77255 270pcs 9+",
+            "declared_condition": "new",
+            "item_price": 16.15,
+            "shipping": 2.26,
+            "listed_total": 18.41
+          },
+          {
+            "item_id": "v1|267677888017|0",
+            "seller": "girls-club-bargains",
+            "image": "https://i.ebayimg.com/images/g/A8sAAeSwXSNqELTT/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/267677888017",
+            "title": "LEGO Speed Champions Disney Lightning McQueen Car Toy (77255) BNIB",
+            "declared_condition": "new",
+            "item_price": 16.79,
+            "shipping": 2.26,
+            "listed_total": 19.05
+          },
+          {
+            "item_id": "v1|198693323544|0",
+            "seller": "walltowallventure",
+            "image": "https://i.ebayimg.com/images/g/e8oAAeSwWvFqxRTz/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/198693323544",
+            "title": "LEGO Speed Champions Lightning McQueen Race Car Toy 77255",
+            "declared_condition": "new",
+            "item_price": 19.36,
+            "shipping": 0.0,
+            "listed_total": 19.36
+          },
+          {
+            "item_id": "v1|377347006763|0",
+            "seller": "footie_oliv",
+            "image": "https://i.ebayimg.com/images/g/aMAAAeSwAbdqWNZD/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/377347006763",
+            "title": "LEGO Speed Champions Cars Lightning McQueen 77255 270pcs 9+ Brick Separator",
+            "declared_condition": "new",
+            "item_price": 17.21,
+            "shipping": 2.26,
+            "listed_total": 19.47
+          },
+          {
+            "item_id": "v1|236877253226|0",
+            "seller": "xmouse",
+            "image": "https://i.ebayimg.com/images/g/bZgAAeSwJHtpyWyW/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/236877253226",
+            "title": "LEGO Speed Champions 77255 Disney Pixar Cars: Lightning McQueen Age 9+ 270pcs",
+            "declared_condition": "new",
+            "item_price": 19.5,
+            "shipping": 0.0,
+            "listed_total": 19.5
+          },
+          {
+            "item_id": "v1|188529414014|0",
+            "seller": "stockera",
+            "image": "https://i.ebayimg.com/images/g/IjcAAeSw8D1qNBNT/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/188529414014",
+            "title": "LEGO Speed Champions | Lightning McQueen (77255)",
+            "declared_condition": "new",
+            "item_price": 16.0,
+            "shipping": 3.65,
+            "listed_total": 19.65
+          },
+          {
+            "item_id": "v1|198785956669|0",
+            "seller": "r.d.salesonline",
+            "image": "https://i.ebayimg.com/images/g/KKcAAeSwejxq80no/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/198785956669",
+            "title": "LEGO Speed Champions Lightning McQueen Car Toy 77255",
+            "declared_condition": "new",
+            "item_price": 19.95,
+            "shipping": 0.0,
+            "listed_total": 19.95
+          },
+          {
+            "item_id": "v1|287121156738|0",
+            "seller": "lucky-you0",
+            "image": "https://i.ebayimg.com/images/g/dLEAAeSwi-ZpiO1e/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/287121156738",
+            "title": "LEGO Speed Champions | Lightning McQueen (77255)",
+            "declared_condition": "new",
+            "item_price": 19.99,
+            "shipping": 0.0,
+            "listed_total": 19.99
+          },
+          {
+            "item_id": "v1|840006576649|0",
+            "seller": "b2cservices",
+            "image": "https://i.ebayimg.com/images/g/2XEAAeSwaGRqyiWR/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/840006576649",
+            "title": "LEGO Speed Champions Lightning McQueen Car Building Set 77255 Racing Toy Gift",
+            "declared_condition": "new",
+            "item_price": 19.99,
+            "shipping": 0.0,
+            "listed_total": 19.99
+          },
+          {
+            "item_id": "v1|920026880259|0",
+            "seller": "ag_cash_gen",
+            "image": "https://i.ebayimg.com/images/g/6swAAeSwsNpqykOY/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/920026880259",
+            "title": "LEGO Speed Champions 77255 Disney Pixar Cars: Lightning McQueen Age 9+ 270pcs",
+            "declared_condition": "new",
+            "item_price": 19.99,
+            "shipping": 0.0,
+            "listed_total": 19.99
+          },
+          {
+            "item_id": "v1|407280936433|0",
+            "seller": "ali2010",
+            "image": "https://i.ebayimg.com/images/g/Ky0AAeSwfppqy6GD/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/407280936433",
+            "title": "LEGO Speed Champions Lightning McQueen 77255 | Toys for 9",
+            "declared_condition": "new",
+            "item_price": 20.42,
+            "shipping": 0.0,
+            "listed_total": 20.42
+          },
+          {
+            "item_id": "v1|860148978332|0",
+            "seller": "matm_2865",
+            "image": "https://i.ebayimg.com/images/g/uDkAAeSwYeRq-vsC/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/860148978332",
+            "title": "LEGO Speed Champions 77255 Lightning McQueen Cars Set 270pcs Age 9+ Box",
+            "declared_condition": "new",
+            "item_price": 18.29,
+            "shipping": 2.26,
+            "listed_total": 20.55
+          },
+          {
+            "item_id": "v1|137762489809|0",
+            "seller": "klickityklick1720",
+            "image": "https://i.ebayimg.com/images/g/thMAAeSwf8FqsRXX/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/137762489809",
+            "title": "LEGO Speed Champions Lightning McQueen 77255 - NEW & SEALED",
+            "declared_condition": "new",
+            "item_price": 18.29,
+            "shipping": 2.26,
+            "listed_total": 20.55
+          },
+          {
+            "item_id": "v1|227537317994|0",
+            "seller": "deblun-84",
+            "image": "https://i.ebayimg.com/images/g/MkgAAeSwjXxqtTiB/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/227537317994",
+            "title": "LEGO SPEED CHAMPIONS- DISNEY PIXAR CARS- LIGHTNING MCQUEEN-77255",
+            "declared_condition": "new",
+            "item_price": 18.29,
+            "shipping": 2.26,
+            "listed_total": 20.55
+          },
+          {
+            "item_id": "v1|227592917443|0",
+            "seller": "cb8618",
+            "image": "https://i.ebayimg.com/images/g/SbMAAeSwdy1q52ZC/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/227592917443",
+            "title": "LEGO Speed Champions 77255 Disney Pixar Cars: Lightning McQueen \u2b50\ufe0f BNSIB \u2b50\ufe0f",
+            "declared_condition": "new",
+            "item_price": 18.29,
+            "shipping": 2.26,
+            "listed_total": 20.55
+          },
+          {
+            "item_id": "v1|267639844937|0",
+            "seller": "isolated15",
+            "image": "https://i.ebayimg.com/images/g/2GwAAeSwRUZpxFj2/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/267639844937",
+            "title": "LEGO Speed Champions 77255 Lightning McQueen BNIB Sealed New",
+            "declared_condition": "new",
+            "item_price": 18.0,
+            "shipping": 2.62,
+            "listed_total": 20.62
+          },
+          {
+            "item_id": "v1|840085734635|0",
+            "seller": "matthew_ivey",
+            "image": "https://i.ebayimg.com/images/g/brEAAeSw14Fq6OEu/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/840085734635",
+            "title": "LEGO Speed Champions 77255 Disney Pixar Cars Lightning McQueen - New - Sealed",
+            "declared_condition": "new",
+            "item_price": 18.24,
+            "shipping": 2.62,
+            "listed_total": 20.86
+          }
+        ],
+        "rejected": {
+          "identity_or_condition": 21
+        },
+        "query_aliases": [
+          "Lego Speed Champions Lightning Mcqueen 77255"
+        ]
+      },
+      "ask_estimate": {
+        "model": "competitor-asks-v1",
+        "category": "lego",
+        "detail_status": "not_required",
+        "competitor_coupon_unknown": false,
+        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
+        "query": "LEGO 77255",
+        "observed_at": "2026-12-02T08:32:20+00:00",
+        "condition": "new (seller declared)",
+        "region": "GB",
+        "sample_count": 29,
+        "seller_count": 29,
+        "unknown_seller_samples": 0,
+        "low_price_supporting_sellers": 13,
+        "confidence": "moderate",
+        "wide_spread": false,
+        "competition_low": 16.8,
+        "competition_high": 20.86,
+        "estimated_resale": 16.29,
+        "estimated_range": [
+          15.12,
+          16.8
+        ],
+        "suggested_listing": 16.79,
+        "quick_sale_model": 15.12,
+        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
+        "regular_price_reference": null,
+        "regular_price_status": "Not established; unmarked offers may also be discounted",
+        "advertised_original_range": null,
+        "discount_overlap": false,
+        "discount_note": "No exclusive discount advantage verified",
+        "advertised_discount_competitors": 0,
+        "same_promotion_references_excluded": 0,
+        "acquisition_excluded": 0,
+        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
+        "item_price": 12.5,
+        "delivery_known": false,
+        "landed_cost": null,
+        "net": null,
+        "roi": null,
+        "net_before_unknown_delivery": -4.67,
+        "max_landed_buy": 0,
+        "max_item_buy": null,
+        "delivery_headroom": -12.5,
+        "fees": 2.68,
+        "outbound_postage": 4.79,
+        "packaging": 0.5,
+        "returns_allowance": 0.49,
+        "estimated_opportunity": false,
+        "worth_reviewing": false,
+        "above_budget": false,
+        "policy": {
+          "community_index": 0,
+          "cap": 60.0,
+          "strong_net": 8,
+          "strong_roi": 0.4,
+          "review_net": 10.0,
+          "review_roi": 0.2,
+          "review_stress_drop": 0.1,
+          "review_stress_net": 5.0,
+          "review_stress_roi": 0.1,
+          "watch_ceiling": 150.0
+        },
+        "review_stress_sale": 14.66,
+        "review_stress_net": null,
+        "review_stress_roi": null,
+        "review_stress_passed": false,
+        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
+        "review_max_landed_buy": 0,
+        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "checks": [
+          "Inbound delivery unknown; profit is only an upper bound",
+          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
+          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
+          "Check current retailer stock, checkout price and exact variant before buying"
+        ],
+        "sources": [
+          {
+            "item_id": "v1|147633999723|0",
+            "seller": "d4vep",
+            "image": "https://i.ebayimg.com/images/g/drQAAeSwvTxqbh32/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/147633999723",
+            "title": "LEGO Speed Champions 77255 Lightning McQueen Set, Brand New, Sealed Set",
+            "declared_condition": "new",
+            "item_price": 14.54,
+            "shipping": 2.26,
+            "listed_total": 16.8,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|227344325964|0",
+            "seller": "yonli_79",
+            "image": "https://i.ebayimg.com/images/g/Sn8AAeSwFVVrCeMc/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/227344325964",
+            "title": "LEGO 77255 Speed Champions Lightning McQueen 77255,New",
+            "declared_condition": "new",
+            "item_price": 13.98,
+            "shipping": 2.94,
+            "listed_total": 16.92,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|960184951856|0",
+            "seller": "nat_2869",
+            "image": "https://i.ebayimg.com/images/g/x-AAAeSwbQhq9Rfz/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/960184951856",
+            "title": "LEGO Speed Champions 77255 Lightning McQueen Disney Pixar Cars Brand New Sealed",
+            "declared_condition": "new",
+            "item_price": 15.08,
+            "shipping": 2.26,
+            "listed_total": 17.34,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|206579355876|0",
+            "seller": "frexexpress",
+            "image": "https://i.ebayimg.com/images/g/tVAAAeSwIGNqexIs/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/206579355876",
+            "title": "LEGO Speed Champions 77255 Disney Pixar Cars: Lightning McQueen Age 9+ 270pcs",
+            "declared_condition": "new",
+            "item_price": 17.99,
+            "shipping": 0.0,
+            "listed_total": 17.99,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|358166513483|0",
+            "seller": "hikari2025",
+            "image": "https://i.ebayimg.com/images/g/MmsAAeSwku5pepb-/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/358166513483",
+            "title": "LEGO Speed Champions Lightning McQueen 77255 BRAND NEW IN BOX \u2705",
+            "declared_condition": "new",
+            "item_price": 17.99,
+            "shipping": 0.0,
+            "listed_total": 17.99,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|307214106868|0",
+            "seller": "cheungk2",
+            "image": "https://i.ebayimg.com/images/g/WRwAAeSwiM1pWsi2/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/307214106868",
+            "title": "LEGO Speed Champions Lightning Mcqueen (77255) Brand New",
+            "declared_condition": "new",
+            "item_price": 15.99,
+            "shipping": 2.26,
+            "listed_total": 18.25,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|128137065941|0",
+            "seller": "aileenmcmillanxoxo",
+            "image": "https://i.ebayimg.com/images/g/qZgAAeSwPKhq0O3j/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/128137065941",
+            "title": "LEGO Speed Champions Lightning McQueen Car Toy 77255",
+            "declared_condition": "new",
+            "item_price": 18.28,
+            "shipping": 0.0,
+            "listed_total": 18.28,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|820007457082|0",
+            "seller": "gius_8522",
+            "image": "https://i.ebayimg.com/images/g/SF4AAeSwUiNqgPzi/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/820007457082",
+            "title": "LEGO Speed Champions | Lightning McQueen (77255)",
+            "declared_condition": "new",
+            "item_price": 16.14,
+            "shipping": 2.26,
+            "listed_total": 18.4,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|198755489574|0",
+            "seller": "alereaso0",
+            "image": "https://i.ebayimg.com/images/g/epkAAeSw1Nlq47O6/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/198755489574",
+            "title": "LEGO Speed Champions 77255 Lightning McQueen Disney Pixar Cars Set 270pcs 9+",
+            "declared_condition": "new",
+            "item_price": 16.14,
+            "shipping": 2.26,
+            "listed_total": 18.4,
+            "same_acquisition_promotion": false
+          },
+          {
+            "item_id": "v1|406556026612|0",
+            "seller": "steadily.sourced",
+            "image": "https://i.ebayimg.com/images/g/DEwAAeSwJMBpWkt6/s-l225.jpg",
+            "country": "GB",
+            "currency": "GBP",
+            "condition_id": "1000",
+            "discount_status": "unknown",
+            "advertised_original_total": null,
+            "available_coupons": false,
+            "buying_options": [
+              "FIXED_PRICE",
+              "BEST_OFFER"
+            ],
+            "end_at": null,
+            "promotion_id": null,
+            "url": "https://www.ebay.co.uk/itm/406556026612",
+            "title": "LEGO Speed Champions 77255 \u2013 Lightning McQueen Brand New Factory Sealed",
+            "declared_condition": "new",
+            "item_price": 16.15,
+            "shipping": 2.26,
+            "listed_total": 18.41,
+            "same_acquisition_promotion": false
+          }
+        ]
+      },
+      "publication_proof": {
+        "ok": true,
+        "title": "Lego Speed Champions Lightning Mcqueen 77255",
+        "query": "LEGO 77255",
+        "kind": "active_ask",
+        "listing": 16.79,
+        "observed_at": "2026-12-02T08:32:20+00:00",
+        "valid_until": "2026-12-02T14:32:20+00:00",
+        "sources": [
+          "https://www.ebay.co.uk/itm/147633999723",
+          "https://www.ebay.co.uk/itm/227344325964",
+          "https://www.ebay.co.uk/itm/960184951856",
+          "https://www.ebay.co.uk/itm/206579355876",
+          "https://www.ebay.co.uk/itm/358166513483",
+          "https://www.ebay.co.uk/itm/307214106868",
+          "https://www.ebay.co.uk/itm/128137065941",
+          "https://www.ebay.co.uk/itm/820007457082",
+          "https://www.ebay.co.uk/itm/198755489574",
+          "https://www.ebay.co.uk/itm/406556026612"
+        ],
+        "comparators": [
+          [
+            "https://www.ebay.co.uk/itm/147633999723",
+            "LEGO Speed Champions 77255 Lightning McQueen Set, Brand New, Sealed Set",
+            16.8,
+            2.26,
+            14.54,
+            "d4vep"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/227344325964",
+            "LEGO 77255 Speed Champions Lightning McQueen 77255,New",
+            16.92,
+            2.94,
+            13.98,
+            "yonli_79"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/960184951856",
+            "LEGO Speed Champions 77255 Lightning McQueen Disney Pixar Cars Brand New Sealed",
+            17.34,
+            2.26,
+            15.08,
+            "nat_2869"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/206579355876",
+            "LEGO Speed Champions 77255 Disney Pixar Cars: Lightning McQueen Age 9+ 270pcs",
+            17.99,
+            0.0,
+            17.99,
+            "frexexpress"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/358166513483",
+            "LEGO Speed Champions Lightning McQueen 77255 BRAND NEW IN BOX \u2705",
+            17.99,
+            0.0,
+            17.99,
+            "hikari2025"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/307214106868",
+            "LEGO Speed Champions Lightning Mcqueen (77255) Brand New",
+            18.25,
+            2.26,
+            15.99,
+            "cheungk2"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/128137065941",
+            "LEGO Speed Champions Lightning McQueen Car Toy 77255",
+            18.28,
+            0.0,
+            18.28,
+            "aileenmcmillanxoxo"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/820007457082",
+            "LEGO Speed Champions | Lightning McQueen (77255)",
+            18.4,
+            2.26,
+            16.14,
+            "gius_8522"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/198755489574",
+            "LEGO Speed Champions 77255 Lightning McQueen Disney Pixar Cars Set 270pcs 9+",
+            18.4,
+            2.26,
+            16.14,
+            "alereaso0"
+          ],
+          [
+            "https://www.ebay.co.uk/itm/406556026612",
+            "LEGO Speed Champions 77255 \u2013 Lightning McQueen Brand New Factory Sealed",
+            18.41,
+            2.26,
+            16.15,
+            "steadily.sourced"
+          ]
+        ],
+        "category": "lego"
+      }
+    },
+    {
       "title": "LEGO Speed Champions Audi Revolut F1 Team R26 Race Car 77259",
       "url": "https://www.hotukdeals.com/deals/lego-speed-champions-audi-revolut-f1-team-r26-race-car-77259-5050160",
       "policy_key": "f3cb0b695c3053c4027db505",
@@ -1350,8 +2492,8 @@
       "item_price": 14.23,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/tef6h/5050420_1/re/300x300/qt/55/5050420_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/tef6h/5050420_1/re/300x300/qt/55/5050420_1.jpg",
         "https://images.hotukdeals.com/threads/raw/tef6h/5050420_1/re/150x150/qt/55/5050420_1.jpg",
@@ -2607,8 +3749,8 @@
       "item_price": 14.97,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/x0ImH/5050673_1/re/300x300/qt/55/5050673_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/x0ImH/5050673_1/re/300x300/qt/55/5050673_1.jpg",
         "https://images.hotukdeals.com/threads/raw/x0ImH/5050673_1/re/150x150/qt/55/5050673_1.jpg",
@@ -3907,8 +5049,8 @@
       "item_price": 14.97,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Tb2EV/5050309_1/re/300x300/qt/55/5050309_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Tb2EV/5050309_1/re/300x300/qt/55/5050309_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Tb2EV/5050309_1/re/150x150/qt/55/5050309_1.jpg",
@@ -6478,13 +7620,13 @@
       "item_price": 24.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gqmJX/5050349_1/re/300x300/qt/55/5050349_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gqmJX/5050349_1/re/300x300/qt/55/5050349_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gqmJX/5050349_1/re/150x150/qt/55/5050349_1.jpg",
-        "https://i.ebayimg.com/images/g/KL4AAeSw13NrCqoa/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/BR4AAeSwj3ZrCDFT/s-l225.jpg"
+        "https://i.ebayimg.com/images/g/1d0AAeSwZ-NrDxkT/s-l225.jpg",
+        "https://i.ebayimg.com/images/g/5HoAAeSwjiBrDzHE/s-l225.jpg"
       ],
       "thumb": "https://images.hotukdeals.com/threads/raw/gqmJX/5050349_1/re/300x300/qt/55/5050349_1.jpg",
       "image_basis": "Own offer/feed product image",
@@ -7578,8 +8720,8 @@
       "item_price": 30.23,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/300x300/qt/55/5051873_1.jpg",
         "https://images.hotukdeals.com/threads/raw/6XBMq/5051873_1/re/150x150/qt/55/5051873_1.jpg",
@@ -8293,8 +9435,8 @@
       "item_price": 30.37,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/150x150/qt/55/5047783_1.jpg",
@@ -10226,8 +11368,8 @@
       "item_price": 37.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/300x300/qt/55/5053229_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/300x300/qt/55/5053229_1.jpg",
         "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/150x150/qt/55/5053229_1.jpg",
@@ -11093,8 +12235,8 @@
       "item_price": 37.35,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/300x300/qt/55/5053229_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/xXUH0/5053229_1/re/300x300/qt/55/5053229_1.jpg",
         "https://images.hotukdeals.com/threads/raw/8OO84/5050163_1/re/300x300/qt/55/5050163_1.jpg",
@@ -11960,8 +13102,8 @@
       "item_price": 39.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/YVFEJ/5050267_1/re/300x300/qt/55/5050267_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/YVFEJ/5050267_1/re/300x300/qt/55/5050267_1.jpg",
         "https://images.hotukdeals.com/threads/raw/YVFEJ/5050267_1/re/150x150/qt/55/5050267_1.jpg",
@@ -12610,853 +13752,6 @@
       }
     },
     {
-      "title": "Lego City Coast Guard Rescue Boat & Helicopter 60504 - Delayed Dispatch",
-      "url": "https://www.hotukdeals.com/deals/lego-city-coast-guard-rescue-boat-helicopter-60504-5051796",
-      "policy_key": "315a95c3cd35a20c4dd3f1ff",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 53.99,
-      "image_status": "pending_photo",
-      "image_verified_url": "",
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/150x150/qt/55/5051796_1.jpg",
-        "https://i.ebayimg.com/images/g/z~gAAeSw2kRrAhQr/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/XUUAAeSwVmtq51yx/s-l225.jpg"
-      ],
-      "thumb": "",
-      "image_basis": "",
-      "image_source_url": "",
-      "landed_cost": null,
-      "breakeven_sell": 71.57,
-      "sell_for_minimum_profit": 97.43,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-29T18:04:41+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Lego+City+Coast+Guard+Rescue+Boat+%26+Helicopter+60504&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "LEGO 60504",
-        "category": "lego",
-        "name_terms": [
-          "boat",
-          "city",
-          "coast",
-          "delayed",
-          "dispatch",
-          "guard",
-          "helicopter",
-          "rescue"
-        ],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-02T02:10:23+00:00",
-        "date": "2026-12-02",
-        "sample_count": 20,
-        "listed_total_low": 64.73,
-        "listed_total_p25": 84.69,
-        "listed_total_median": 92.76,
-        "listed_total_p75": 110.17,
-        "listed_total_high": 248.89,
-        "status": "wide_spread",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred.",
-          "Wide spread: variants/outliers may remain; no values silently discarded."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|198830893273|0",
-            "seller": "davescarolinas2018",
-            "image": "https://i.ebayimg.com/images/g/XNcAAeSwHS1rCrk9/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/198830893273",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat Set 742 Pieces Boats Float with Box",
-            "declared_condition": "new",
-            "item_price": 61.02,
-            "shipping": 3.71,
-            "listed_total": 64.73
-          },
-          {
-            "item_id": "v1|880155657919|0",
-            "seller": "brick-head",
-            "image": "https://i.ebayimg.com/images/g/9LIAAeSwkANpnaSt/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/880155657919",
-            "title": "LEGO 60504 City Coast Guard Rescue Boat & Helicopter Floating BRAND NEW & SEALED",
-            "declared_condition": "new",
-            "item_price": 74.95,
-            "shipping": 0.0,
-            "listed_total": 74.95
-          },
-          {
-            "item_id": "v1|900131407895|0",
-            "seller": "vwfaye",
-            "image": "https://i.ebayimg.com/images/g/XUUAAeSwVmtq51yx/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "AUCTION"
-            ],
-            "end_at": "2026-12-06T09:11:21.000Z",
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/900131407895",
-            "title": "LEGO City Coast Guard 60504 Rescue Boat Set 742pcs (7+) Boats Float",
-            "declared_condition": "new",
-            "item_price": 73.5,
-            "shipping": 3.71,
-            "listed_total": 77.21
-          },
-          {
-            "item_id": "v1|840161914660|0",
-            "seller": "matthew_ivey",
-            "image": "https://i.ebayimg.com/images/g/bc8AAeSwf09rBZU5/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/840161914660",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat & Helicopter - Retails at \u00a399.99",
-            "declared_condition": "new",
-            "item_price": 75.58,
-            "shipping": 5.15,
-            "listed_total": 80.73
-          },
-          {
-            "item_id": "v1|267851149087|0",
-            "seller": "resna95",
-            "image": "https://i.ebayimg.com/images/g/Z4MAAeSwxzNrA0B~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267851149087",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat & Helicopter - BLACK FRIDAY OFFER",
-            "declared_condition": "new",
-            "item_price": 78.69,
-            "shipping": 5.21,
-            "listed_total": 83.9
-          },
-          {
-            "item_id": "v1|267812937630|0",
-            "seller": "juejue_1972",
-            "image": "https://i.ebayimg.com/images/g/TIwAAeSwcXdqzpvQ/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267812937630",
-            "title": "LEGO City Coast Guard Rescue Boat & Helicopter 60504 new sealed floats freepost ",
-            "declared_condition": "new",
-            "item_price": 84.95,
-            "shipping": 0.0,
-            "listed_total": 84.95
-          },
-          {
-            "item_id": "v1|198724836168|0",
-            "seller": "davigreenlan_5",
-            "image": "https://i.ebayimg.com/images/g/NqgAAeSw4vpq1JyA/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/198724836168",
-            "title": "LEGO CITY Coast Guard Rescue Boat (60504) 742pcs Age 7+ Boats Float",
-            "declared_condition": "new",
-            "item_price": 81.82,
-            "shipping": 3.89,
-            "listed_total": 85.71
-          },
-          {
-            "item_id": "v1|287303638415|0",
-            "seller": "zenithfinds92",
-            "image": "https://i.ebayimg.com/images/g/k-UAAeSwm5Bp85Bc/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287303638415",
-            "title": "\ud83d\udd25Lego City 60504\ud83d\udd25 Coast Guard Rescue Boat & Helicopter \ud83d\udd25Brand New Sealed",
-            "declared_condition": "new",
-            "item_price": 84.99,
-            "shipping": 3.89,
-            "listed_total": 88.88
-          },
-          {
-            "item_id": "v1|206417562524|0",
-            "seller": "angequint_40",
-            "image": "https://i.ebayimg.com/images/g/iHEAAeSwS~JqWAof/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/206417562524",
-            "title": "LEGO City Coast Guard 60504 Rescue Boat 742pc Set Boxed 7+ Boats Float",
-            "declared_condition": "new",
-            "item_price": 83.9,
-            "shipping": 5.99,
-            "listed_total": 89.89
-          },
-          {
-            "item_id": "v1|397876552586|0",
-            "seller": "bge2583",
-            "image": "https://i.ebayimg.com/images/g/RpcAAeSw3w1p66iO/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/397876552586",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat & Helicopter Age 7+ 742pcs",
-            "declared_condition": "new",
-            "item_price": 82.86,
-            "shipping": 7.64,
-            "listed_total": 90.5
-          },
-          {
-            "item_id": "v1|147655237332|0",
-            "seller": "charsgoodtogotreasures",
-            "image": "https://i.ebayimg.com/images/g/fsQAAeSwno1q4esf/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/147655237332",
-            "title": "LEGO City Coast Guard 60504 Rescue Boat Boats Float 742pcs 7+ Set",
-            "declared_condition": "new",
-            "item_price": 89.1,
-            "shipping": 5.92,
-            "listed_total": 95.02
-          },
-          {
-            "item_id": "v1|267585182766|0",
-            "seller": "zatugames",
-            "image": "https://i.ebayimg.com/images/g/9LIAAeSwkANpnaSt/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267585182766",
-            "title": "Lego City Exploration 60504 Coast Guard Rescue Boat & ...  - Brand New",
-            "declared_condition": "new",
-            "item_price": 96.94,
-            "shipping": 0.0,
-            "listed_total": 96.94
-          },
-          {
-            "item_id": "v1|168867095134|0",
-            "seller": "samedaydespatch",
-            "image": "https://i.ebayimg.com/images/g/KYsAAeSwGtJq83~H/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/168867095134",
-            "title": "Lego City 60504 Coast Guard Rescue Boat New and Sealed, MINT CONDITION (586)",
-            "declared_condition": "new",
-            "item_price": 94.25,
-            "shipping": 4.27,
-            "listed_total": 98.52
-          },
-          {
-            "item_id": "v1|278125546237|0",
-            "seller": "bhavsbricks",
-            "image": "https://i.ebayimg.com/images/g/w3sAAeSwf55qPZZV/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/278125546237",
-            "title": "Lego City Coast Guard Rescue Boat & Helicopter (60504) \ud83d\ude9aSame Day Ship Free P&P\u2705",
-            "declared_condition": "new",
-            "item_price": 100.0,
-            "shipping": 0.0,
-            "listed_total": 100.0
-          },
-          {
-            "item_id": "v1|406830042935|0",
-            "seller": "online-seller-2019",
-            "image": "https://i.ebayimg.com/images/g/GRIAAeSwtRBp0WGV/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/406830042935",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat & Helicopter Age 7+ 742pc 2026 Uk Seller",
-            "declared_condition": "new",
-            "item_price": 110.0,
-            "shipping": 0.0,
-            "listed_total": 110.0
-          },
-          {
-            "item_id": "v1|860131519134|0",
-            "seller": "ukdaily-26",
-            "image": "https://i.ebayimg.com/images/g/84QAAeSwisVq805E/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/860131519134",
-            "title": "LEGO City Coast Guard 742 Pieces, Rescue Boat & Helicopter 60504",
-            "declared_condition": "new",
-            "item_price": 110.69,
-            "shipping": 0.0,
-            "listed_total": 110.69
-          },
-          {
-            "item_id": "v1|406548683306|0",
-            "seller": "dalvitumbe0",
-            "image": "https://i.ebayimg.com/images/g/jtwAAeSwZH9pV8kb/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/406548683306",
-            "title": "LEGO City Coast Guard Rescue Boat & Helicopter Model 60504 (7+ Years)",
-            "declared_condition": "new",
-            "item_price": 112.99,
-            "shipping": 0.0,
-            "listed_total": 112.99
-          },
-          {
-            "item_id": "v1|267845492604|0",
-            "seller": "j7806",
-            "image": "https://i.ebayimg.com/images/g/wN8AAeSwfOZq-3Y2/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267845492604",
-            "title": "LEGO City Coast Guard Rescue Boat & Helicopter 60504 new sealed floats freepost ",
-            "declared_condition": "new",
-            "item_price": 125.5,
-            "shipping": 4.9,
-            "listed_total": 130.4
-          },
-          {
-            "item_id": "v1|267840500081|0",
-            "seller": "j7806",
-            "image": "https://i.ebayimg.com/images/g/wQYAAeSwdPNq9A7r/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267840500081",
-            "title": "LEGO City Coast Guard Rescue Boat & Helicopter 60504 new sealed floats freepost ",
-            "declared_condition": "new",
-            "item_price": 135.9,
-            "shipping": 4.9,
-            "listed_total": 140.8
-          },
-          {
-            "item_id": "v1|900105750057|0",
-            "seller": "carousel-store",
-            "image": "https://i.ebayimg.com/images/g/XZEAAeSwt8lq~6hv/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/900105750057",
-            "title": "LEGO City Coast Guard Rescue Boat & Helicopter (60504) \u2013 742 Pieces, 5 Minifigur",
-            "declared_condition": "new",
-            "item_price": 240.94,
-            "shipping": 7.95,
-            "listed_total": 248.89
-          }
-        ],
-        "rejected": {},
-        "query_aliases": [
-          "Lego City Coast Guard Rescue Boat & Helicopter 60504 - Delayed Dispatch"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "lego",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "LEGO 60504",
-        "observed_at": "2026-12-02T02:10:23+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 19,
-        "seller_count": 19,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 1,
-        "confidence": "low",
-        "wide_spread": true,
-        "competition_low": 64.73,
-        "competition_high": 248.89,
-        "estimated_resale": 62.78,
-        "estimated_range": [
-          58.25,
-          64.73
-        ],
-        "suggested_listing": 64.72,
-        "quick_sale_model": 58.25,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": false,
-        "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 53.99,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": -7.34,
-        "max_landed_buy": 33.32,
-        "max_item_buy": null,
-        "delivery_headroom": -20.67,
-        "fees": 8.96,
-        "outbound_postage": 4.79,
-        "packaging": 0.5,
-        "returns_allowance": 1.88,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 56.5,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 36.4,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|198830893273|0",
-            "seller": "davescarolinas2018",
-            "image": "https://i.ebayimg.com/images/g/XNcAAeSwHS1rCrk9/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/198830893273",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat Set 742 Pieces Boats Float with Box",
-            "declared_condition": "new",
-            "item_price": 61.02,
-            "shipping": 3.71,
-            "listed_total": 64.73,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|880155657919|0",
-            "seller": "brick-head",
-            "image": "https://i.ebayimg.com/images/g/9LIAAeSwkANpnaSt/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": true,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/880155657919",
-            "title": "LEGO 60504 City Coast Guard Rescue Boat & Helicopter Floating BRAND NEW & SEALED",
-            "declared_condition": "new",
-            "item_price": 74.95,
-            "shipping": 0.0,
-            "listed_total": 74.95,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|900131407895|0",
-            "seller": "vwfaye",
-            "image": "https://i.ebayimg.com/images/g/XUUAAeSwVmtq51yx/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "AUCTION"
-            ],
-            "end_at": "2026-12-06T09:11:21.000Z",
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/900131407895",
-            "title": "LEGO City Coast Guard 60504 Rescue Boat Set 742pcs (7+) Boats Float",
-            "declared_condition": "new",
-            "item_price": 73.5,
-            "shipping": 3.71,
-            "listed_total": 77.21,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|840161914660|0",
-            "seller": "matthew_ivey",
-            "image": "https://i.ebayimg.com/images/g/bc8AAeSwf09rBZU5/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/840161914660",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat & Helicopter - Retails at \u00a399.99",
-            "declared_condition": "new",
-            "item_price": 75.58,
-            "shipping": 5.15,
-            "listed_total": 80.73,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|267851149087|0",
-            "seller": "resna95",
-            "image": "https://i.ebayimg.com/images/g/Z4MAAeSwxzNrA0B~/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267851149087",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat & Helicopter - BLACK FRIDAY OFFER",
-            "declared_condition": "new",
-            "item_price": 78.69,
-            "shipping": 5.21,
-            "listed_total": 83.9,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|267812937630|0",
-            "seller": "juejue_1972",
-            "image": "https://i.ebayimg.com/images/g/TIwAAeSwcXdqzpvQ/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/267812937630",
-            "title": "LEGO City Coast Guard Rescue Boat & Helicopter 60504 new sealed floats freepost ",
-            "declared_condition": "new",
-            "item_price": 84.95,
-            "shipping": 0.0,
-            "listed_total": 84.95,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|198724836168|0",
-            "seller": "davigreenlan_5",
-            "image": "https://i.ebayimg.com/images/g/NqgAAeSw4vpq1JyA/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/198724836168",
-            "title": "LEGO CITY Coast Guard Rescue Boat (60504) 742pcs Age 7+ Boats Float",
-            "declared_condition": "new",
-            "item_price": 81.82,
-            "shipping": 3.89,
-            "listed_total": 85.71,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|287303638415|0",
-            "seller": "zenithfinds92",
-            "image": "https://i.ebayimg.com/images/g/k-UAAeSwm5Bp85Bc/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/287303638415",
-            "title": "\ud83d\udd25Lego City 60504\ud83d\udd25 Coast Guard Rescue Boat & Helicopter \ud83d\udd25Brand New Sealed",
-            "declared_condition": "new",
-            "item_price": 84.99,
-            "shipping": 3.89,
-            "listed_total": 88.88,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|206417562524|0",
-            "seller": "angequint_40",
-            "image": "https://i.ebayimg.com/images/g/iHEAAeSwS~JqWAof/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/206417562524",
-            "title": "LEGO City Coast Guard 60504 Rescue Boat 742pc Set Boxed 7+ Boats Float",
-            "declared_condition": "new",
-            "item_price": 83.9,
-            "shipping": 5.99,
-            "listed_total": 89.89,
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|397876552586|0",
-            "seller": "bge2583",
-            "image": "https://i.ebayimg.com/images/g/RpcAAeSw3w1p66iO/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/397876552586",
-            "title": "LEGO City 60504 Coast Guard Rescue Boat & Helicopter Age 7+ 742pcs",
-            "declared_condition": "new",
-            "item_price": 82.86,
-            "shipping": 7.64,
-            "listed_total": 90.5,
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "low_price_not_supported"
-      }
-    },
-    {
       "title": "LEGO Architecture New York City \u2013 The Big Apple 21066",
       "url": "https://www.hotukdeals.com/deals/lego-architecture-new-york-city-the-big-apple-21066-5050758",
       "policy_key": "7ad046676c484743373274af",
@@ -13471,8 +13766,8 @@
       "item_price": 87.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/300x300/qt/55/5050758_1.jpg",
         "https://images.hotukdeals.com/threads/raw/hCXjA/5050758_1/re/150x150/qt/55/5050758_1.jpg"
@@ -14428,8 +14723,8 @@
       "item_price": 93.58,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/300x300/qt/55/5047773_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KrJE3/5047773_1/re/150x150/qt/55/5047773_1.jpg",
@@ -15715,8 +16010,8 @@
       "item_price": 102.15,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/R0vI7/5053283_1/re/300x300/qt/55/5053283_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/R0vI7/5053283_1/re/300x300/qt/55/5053283_1.jpg",
         "https://images.hotukdeals.com/threads/raw/R0vI7/5053283_1/re/150x150/qt/55/5053283_1.jpg"
@@ -16155,8 +16450,8 @@
       "item_price": 129.39,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/r5hnU/5053913_1/re/300x300/qt/55/5053913_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/r5hnU/5053913_1/re/300x300/qt/55/5053913_1.jpg",
         "https://images.hotukdeals.com/threads/raw/r5hnU/5053913_1/re/150x150/qt/55/5053913_1.jpg"
@@ -16948,8 +17243,8 @@
       "item_price": 143.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/tnicg/5053976_1/re/300x300/qt/55/5053976_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/tnicg/5053976_1/re/300x300/qt/55/5053976_1.jpg",
         "https://images.hotukdeals.com/threads/raw/tnicg/5053976_1/re/150x150/qt/55/5053976_1.jpg"
@@ -16985,7 +17280,7 @@
         "identity": {
           "condition": "new"
         },
-        "observed_at": "2026-12-02T02:10:26+00:00",
+        "observed_at": "2026-12-02T08:32:23+00:00",
         "date": "2026-12-02",
         "sample_count": 43,
         "listed_total_low": 6.98,
@@ -17069,9 +17364,9 @@
             "listed_total": 154.66
           },
           {
-            "item_id": "v1|820388663719|0",
-            "seller": "d2dstore",
-            "image": "https://i.ebayimg.com/images/g/EjcAAeSwx8xrBFVt/s-l225.jpg",
+            "item_id": "v1|880170176908|0",
+            "seller": "jafwh1544-hgkhryc7",
+            "image": "https://i.ebayimg.com/images/g/jBYAAeSw4kxq8Jd1/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -17083,8 +17378,8 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820388663719",
-            "title": "LEGO Harry Potter Hogwarts Castle: The Main Tower 76454 New & Sealed",
+            "url": "https://www.ebay.co.uk/itm/880170176908",
+            "title": "LEGO Harry Potter: Hogwarts Castle: The Main Tower 76454",
             "declared_condition": "new",
             "item_price": 159.99,
             "shipping": 0.0,
@@ -17977,7 +18272,7 @@
         "competitor_coupon_unknown": false,
         "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
         "query": "LEGO 76454",
-        "observed_at": "2026-12-02T02:10:26+00:00",
+        "observed_at": "2026-12-02T08:32:23+00:00",
         "condition": "new (seller declared)",
         "region": "GB",
         "sample_count": 41,
@@ -18100,9 +18395,9 @@
             "same_acquisition_promotion": false
           },
           {
-            "item_id": "v1|820388663719|0",
-            "seller": "d2dstore",
-            "image": "https://i.ebayimg.com/images/g/EjcAAeSwx8xrBFVt/s-l225.jpg",
+            "item_id": "v1|880170176908|0",
+            "seller": "jafwh1544-hgkhryc7",
+            "image": "https://i.ebayimg.com/images/g/jBYAAeSw4kxq8Jd1/s-l225.jpg",
             "country": "GB",
             "currency": "GBP",
             "condition_id": "1000",
@@ -18114,8 +18409,8 @@
             ],
             "end_at": null,
             "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/820388663719",
-            "title": "LEGO Harry Potter Hogwarts Castle: The Main Tower 76454 New & Sealed",
+            "url": "https://www.ebay.co.uk/itm/880170176908",
+            "title": "LEGO Harry Potter: Hogwarts Castle: The Main Tower 76454",
             "declared_condition": "new",
             "item_price": 159.99,
             "shipping": 0.0,
@@ -18377,7 +18672,7 @@
         "rejected": {
           "identity_or_condition": 4
         },
-        "canonicalized_at": "2026-12-02T07:54:58+00:00",
+        "canonicalized_at": "2026-12-02T08:29:27+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Atlus Metaphor: ReFantazio - PS5"
@@ -18493,251 +18788,6 @@
       }
     },
     {
-      "title": "Sniper Elite: Resistance - PS5",
-      "url": "https://www.hotukdeals.com/deals/sniper-elite-resistance-playstation-5-5048678",
-      "policy_key": "da7246e14e8f6d88a5b298be",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 23.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/6QAHd/5048678_1/re/150x150/qt/55/5048678_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/sniper-elite-resistance-playstation-5-5048678",
-      "landed_cost": null,
-      "breakeven_sell": 32.67,
-      "sell_for_minimum_profit": 44.0,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-11-26T21:43:04+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Sniper+Elite%3A+Resistance&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "small_sample",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "sniper elite resistance ps5",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-02T02:10:23+00:00",
-        "date": "2026-12-02",
-        "sample_count": 2,
-        "listed_total_low": 34.79,
-        "listed_total_p25": 37.3725,
-        "listed_total_median": 39.955,
-        "listed_total_p75": 42.537499999999994,
-        "listed_total_high": 45.12,
-        "status": "small_sample",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|158302286255|0",
-            "seller": "acevideogames",
-            "image": "https://i.ebayimg.com/images/g/pf0AAeSwEu1qq9YP/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/158302286255",
-            "title": "Sniper Elite Resistance- PS5",
-            "declared_condition": "new",
-            "item_price": 34.79,
-            "shipping": 0.0,
-            "listed_total": 34.79,
-            "observed_at": "2026-12-02T02:10:23+00:00"
-          },
-          {
-            "item_id": "v1|920157841537|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/1WcAAeSwxTNq~g4U/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/920157841537",
-            "title": "Sniper Elite: Resistance (PS5) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 45.12,
-            "shipping": 0.0,
-            "listed_total": 45.12,
-            "observed_at": "2026-12-02T02:10:23+00:00"
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 10
-        },
-        "canonicalized_at": "2026-12-02T07:54:58+00:00",
-        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
-        "query_aliases": [
-          "Sniper Elite: Resistance - PS5"
-        ]
-      },
-      "ask_estimate": {
-        "model": "competitor-asks-v1",
-        "category": "gaming",
-        "detail_status": "not_required",
-        "competitor_coupon_unknown": false,
-        "basis": "Current competitor asking totals incl fixed shipping; estimated, NOT sold or guaranteed",
-        "query": "sniper elite resistance ps5",
-        "observed_at": "2026-12-02T02:10:23+00:00",
-        "condition": "new (seller declared)",
-        "region": "GB",
-        "sample_count": 2,
-        "seller_count": 2,
-        "unknown_seller_samples": 0,
-        "low_price_supporting_sellers": 1,
-        "confidence": "low",
-        "wide_spread": false,
-        "competition_low": 34.79,
-        "competition_high": 45.12,
-        "estimated_resale": 33.74,
-        "estimated_range": [
-          31.31,
-          34.79
-        ],
-        "suggested_listing": 34.78,
-        "quick_sale_model": 31.31,
-        "quick_sale_basis": "90% of lowest competing ask; no sales speed measured",
-        "regular_price_reference": null,
-        "regular_price_status": "Not established; unmarked offers may also be discounted",
-        "advertised_original_range": null,
-        "discount_overlap": false,
-        "discount_note": "No exclusive discount advantage verified",
-        "advertised_discount_competitors": 0,
-        "same_promotion_references_excluded": 0,
-        "acquisition_excluded": 0,
-        "acquisition_identity_status": "Exact known listing/seller IDs excluded; missing acquisition links/seller cannot be resolved from RSS",
-        "item_price": 23.99,
-        "delivery_known": false,
-        "landed_cost": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": 0.91,
-        "max_landed_buy": 16.89,
-        "max_item_buy": null,
-        "delivery_headroom": -7.1,
-        "fees": 4.63,
-        "outbound_postage": 2.7,
-        "packaging": 0.5,
-        "returns_allowance": 1.01,
-        "estimated_opportunity": false,
-        "worth_reviewing": false,
-        "above_budget": false,
-        "policy": {
-          "community_index": 0,
-          "cap": 60.0,
-          "strong_net": 8,
-          "strong_roi": 0.4,
-          "review_net": 10.0,
-          "review_roi": 0.2,
-          "review_stress_drop": 0.1,
-          "review_stress_net": 5.0,
-          "review_stress_roi": 0.1,
-          "watch_ceiling": 150.0
-        },
-        "review_stress_sale": 30.36,
-        "review_stress_net": null,
-        "review_stress_roi": null,
-        "review_stress_passed": false,
-        "review_stress_basis": "Illustrative 10% resale drop, not a forecast or measured turnover; \u00a35 net AND 10% ROI required",
-        "review_max_landed_buy": 14.89,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
-        "checks": [
-          "Fewer than five independent sellers or fewer than two supporting the low price",
-          "Inbound delivery unknown; profit is only an upper bound",
-          "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
-          "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
-          "Check current retailer stock, checkout price and exact variant before buying"
-        ],
-        "sources": [
-          {
-            "item_id": "v1|158302286255|0",
-            "seller": "acevideogames",
-            "image": "https://i.ebayimg.com/images/g/pf0AAeSwEu1qq9YP/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/158302286255",
-            "title": "Sniper Elite Resistance- PS5",
-            "declared_condition": "new",
-            "item_price": 34.79,
-            "shipping": 0.0,
-            "listed_total": 34.79,
-            "observed_at": "2026-12-02T02:10:23+00:00",
-            "same_acquisition_promotion": false
-          },
-          {
-            "item_id": "v1|920157841537|0",
-            "seller": "hitcouk",
-            "image": "https://i.ebayimg.com/images/g/1WcAAeSwxTNq~g4U/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/920157841537",
-            "title": "Sniper Elite: Resistance (PS5) - Brand New and Sealed",
-            "declared_condition": "new",
-            "item_price": 45.12,
-            "shipping": 0.0,
-            "listed_total": 45.12,
-            "observed_at": "2026-12-02T02:10:23+00:00",
-            "same_acquisition_promotion": false
-          }
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "fewer_than_three_exact_independent_comparators"
-      }
-    },
-    {
       "title": "Metal Gear Solid: Master Collection Volume 2 \u2013 Day One Edition - PS5",
       "url": "https://www.hotukdeals.com/deals/metal-gear-solid-master-collection-volume-2-day-one-edition-ps5-5052185",
       "policy_key": "521b2d91006dcc865dbc6ab5",
@@ -18783,9 +18833,9 @@
         "date": "2026-12-02",
         "sample_count": 4,
         "listed_total_low": 46.28,
-        "listed_total_p25": 49.06,
-        "listed_total_median": 50.28,
-        "listed_total_p75": 50.91,
+        "listed_total_p25": 49.0625,
+        "listed_total_median": 50.275000000000006,
+        "listed_total_p75": 50.9075,
         "listed_total_high": 51.95,
         "status": "indicative_only",
         "warnings": [
@@ -18813,7 +18863,8 @@
             "declared_condition": "new",
             "item_price": 46.28,
             "shipping": 0.0,
-            "listed_total": 46.28
+            "listed_total": 46.28,
+            "observed_at": "2026-12-02T07:57:13+00:00"
           },
           {
             "item_id": "v1|377469796801|0",
@@ -18835,7 +18886,8 @@
             "declared_condition": "new",
             "item_price": 49.99,
             "shipping": 0.0,
-            "listed_total": 49.99
+            "listed_total": 49.99,
+            "observed_at": "2026-12-02T07:57:13+00:00"
           },
           {
             "item_id": "v1|227522672826|0",
@@ -18857,7 +18909,8 @@
             "declared_condition": "new",
             "item_price": 50.56,
             "shipping": 0.0,
-            "listed_total": 50.56
+            "listed_total": 50.56,
+            "observed_at": "2026-12-02T07:57:13+00:00"
           },
           {
             "item_id": "v1|800339514473|0",
@@ -18879,12 +18932,15 @@
             "declared_condition": "new",
             "item_price": 51.95,
             "shipping": 0.0,
-            "listed_total": 51.95
+            "listed_total": 51.95,
+            "observed_at": "2026-12-02T07:57:13+00:00"
           }
         ],
         "rejected": {
           "identity_or_condition": 3
         },
+        "canonicalized_at": "2026-12-02T08:29:27+00:00",
+        "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Metal Gear Solid: Master Collection Volume 2 \u2013 Day One Edition - PS5"
         ]
@@ -18988,6 +19044,7 @@
             "item_price": 46.28,
             "shipping": 0.0,
             "listed_total": 46.28,
+            "observed_at": "2026-12-02T07:57:13+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -19011,6 +19068,7 @@
             "item_price": 49.99,
             "shipping": 0.0,
             "listed_total": 49.99,
+            "observed_at": "2026-12-02T07:57:13+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -19034,6 +19092,7 @@
             "item_price": 50.56,
             "shipping": 0.0,
             "listed_total": 50.56,
+            "observed_at": "2026-12-02T07:57:13+00:00",
             "same_acquisition_promotion": false
           },
           {
@@ -19057,6 +19116,7 @@
             "item_price": 51.95,
             "shipping": 0.0,
             "listed_total": 51.95,
+            "observed_at": "2026-12-02T07:57:13+00:00",
             "same_acquisition_promotion": false
           }
         ]
@@ -19385,6 +19445,120 @@
       }
     },
     {
+      "title": "Captain Tsubasa 2 (PS5)",
+      "url": "https://www.ebay.co.uk/itm/227499060063",
+      "policy_key": "5f5b2edfdfb26df86e028e75",
+      "category": "gaming",
+      "source": "ebay_browse",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "eBay",
+      "item_price": 33.53,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://i.ebayimg.com/images/g/kzUAAeSwFTlrDqWr/s-l225.jpg",
+      "image_basis": "Own Browse listing image",
+      "image_source_url": "https://www.ebay.co.uk/itm/227499060063",
+      "landed_cost": 33.53,
+      "breakeven_sell": 43.93,
+      "sell_for_minimum_profit": 59.77,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "landed",
+      "blockers": [
+        "No exact reviewed sold observations"
+      ],
+      "priority": 15,
+      "first_seen": "2026-12-02T08:32:18+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Captain+Tsubasa+2+%28PS5%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Captain Tsubasa 2 (PS5) - Brand New and Sealed",
+      "url": "https://www.ebay.co.uk/itm/407383603012",
+      "policy_key": "1adc725aaaaeda3a61b8d3a2",
+      "category": "gaming",
+      "source": "ebay_browse",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "eBay",
+      "item_price": 35.48,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://i.ebayimg.com/images/g/1kkAAeSwIRZrBFQw/s-l225.jpg",
+      "image_basis": "Own Browse listing image",
+      "image_source_url": "https://www.ebay.co.uk/itm/407383603012",
+      "landed_cost": 35.48,
+      "breakeven_sell": 46.24,
+      "sell_for_minimum_profit": 63.0,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "landed",
+      "blockers": [
+        "No exact reviewed sold observations"
+      ],
+      "priority": 15,
+      "first_seen": "2026-12-02T08:32:18+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Captain+Tsubasa+2+%28PS5%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Captain Tsubasa 2 (PS5) - Brand New and Sealed",
+      "url": "https://www.ebay.co.uk/itm/137662911230",
+      "policy_key": "c816d5770db7e484ef35ff6e",
+      "category": "gaming",
+      "source": "ebay_browse",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "eBay",
+      "item_price": 55.0,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://i.ebayimg.com/images/g/XFgAAeSwhVlqjrGx/s-l225.jpg",
+      "image_basis": "Own Browse listing image",
+      "image_source_url": "https://www.ebay.co.uk/itm/137662911230",
+      "landed_cost": 58.8,
+      "breakeven_sell": 73.76,
+      "sell_for_minimum_profit": 101.54,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "landed",
+      "blockers": [
+        "No exact reviewed sold observations"
+      ],
+      "priority": 15,
+      "first_seen": "2026-12-02T08:32:18+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Captain+Tsubasa+2+%28PS5%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "Lego Creator 31134 3-in-1 Space Shuttle | Free C&C",
       "url": "https://www.hotukdeals.com/deals/lego-creator-31134-3-in-1-space-shuttle-free-cc-5048365",
       "policy_key": "d07b23600c376eb2c7c85f60",
@@ -19617,8 +19791,8 @@
       "item_price": 8.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/300x300/qt/55/5053484_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/300x300/qt/55/5053484_1.jpg",
         "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/150x150/qt/55/5053484_1.jpg"
@@ -19659,8 +19833,8 @@
       "item_price": 8.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/300x300/qt/55/5053484_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/300x300/qt/55/5053484_1.jpg",
         "https://images.hotukdeals.com/threads/raw/2dWHS/5053484_1/re/150x150/qt/55/5053484_1.jpg",
@@ -19791,8 +19965,8 @@
       "item_price": 10.39,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/300x300/qt/55/5053491_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/300x300/qt/55/5053491_1.jpg",
         "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/150x150/qt/55/5053491_1.jpg"
@@ -19833,8 +20007,8 @@
       "item_price": 10.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/aOHfD/5053371_1/re/300x300/qt/55/5053371_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/aOHfD/5053371_1/re/300x300/qt/55/5053371_1.jpg",
         "https://images.hotukdeals.com/threads/raw/aOHfD/5053371_1/re/150x150/qt/55/5053371_1.jpg"
@@ -20005,8 +20179,8 @@
       "item_price": 11.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/300x300/qt/55/5052759_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Obgd7/5052759_1/re/150x150/qt/55/5052759_1.jpg",
@@ -20035,50 +20209,6 @@
       }
     },
     {
-      "title": "Lego Speed Champions Lightning Mcqueen 77255",
-      "url": "https://www.hotukdeals.com/deals/lego-speed-champions-lightning-mcqueen-77255-5049604",
-      "policy_key": "6fe127376b0602cdb90a4df3",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "",
-      "item_price": 12.5,
-      "image_status": "pending_photo",
-      "image_verified_url": "",
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/3Glqb/5049604_1/re/300x300/qt/55/5049604_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/3Glqb/5049604_1/re/150x150/qt/55/5049604_1.jpg",
-        "https://i.ebayimg.com/images/g/SCAAAeSw42JrAxQ2/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/drQAAeSwvTxqbh32/s-l225.jpg"
-      ],
-      "thumb": "",
-      "image_basis": "",
-      "image_source_url": "",
-      "landed_cost": null,
-      "breakeven_sell": 21.88,
-      "sell_for_minimum_profit": 31.46,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-11-27T12:11:32+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Lego+Speed+Champions+Lightning+Mcqueen+77255&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "LEGO Birthday Numbers 40807",
       "url": "https://www.hotukdeals.com/deals/lego-birthday-numbers-40807-5052147",
       "policy_key": "0eee80c6c6e9d6fcd9d45b72",
@@ -20093,8 +20223,8 @@
       "item_price": 12.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/150x150/qt/55/5052147_1.jpg",
@@ -20137,8 +20267,8 @@
       "item_price": 12.96,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/150x150/qt/55/5052625_1.jpg",
@@ -20357,8 +20487,8 @@
       "item_price": 13.67,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/150x150/qt/55/5051588_1.jpg"
@@ -20484,8 +20614,8 @@
       "item_price": 14.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/X971Y/5053275_1/re/300x300/qt/55/5053275_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/X971Y/5053275_1/re/300x300/qt/55/5053275_1.jpg",
         "https://images.hotukdeals.com/threads/raw/X971Y/5053275_1/re/150x150/qt/55/5053275_1.jpg"
@@ -20568,8 +20698,8 @@
       "item_price": 14.98,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/tef6h/5050420_1/re/300x300/qt/55/5050420_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/tef6h/5050420_1/re/300x300/qt/55/5050420_1.jpg",
         "https://images.hotukdeals.com/threads/raw/0klDi/5047230_1/re/300x300/qt/55/5047230_1.jpg",
@@ -20612,8 +20742,8 @@
       "item_price": 14.98,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/I75Jw/5053473_1/re/300x300/qt/55/5053473_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/I75Jw/5053473_1/re/300x300/qt/55/5053473_1.jpg",
         "https://images.hotukdeals.com/threads/raw/I75Jw/5053473_1/re/150x150/qt/55/5053473_1.jpg"
@@ -20740,19 +20870,19 @@
       "offer_ambiguity": null,
       "merchant": "Amazon",
       "item_price": 14.99,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_status": "pending_photo",
+      "image_verified_url": "",
+      "image_verified_until": null,
+      "image_checked_at": null,
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
         "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/150x150/qt/55/5051993_1.jpg",
         "https://i.ebayimg.com/images/g/BL8AAeSw9vdq7c7j/s-l225.jpg",
         "https://i.ebayimg.com/images/g/9XsAAeSwnbBrBsYS/s-l225.jpg"
       ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/RAXTc/5051993_1/re/300x300/qt/55/5051993_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-botanicals-lucky-bamboo-10344-5051993",
+      "thumb": "",
+      "image_basis": "",
+      "image_source_url": "",
       "landed_cost": null,
       "breakeven_sell": 24.87,
       "sell_for_minimum_profit": 34.44,
@@ -20786,8 +20916,8 @@
       "item_price": 15.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/MGDi0/5053299_1/re/300x300/qt/55/5053299_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/MGDi0/5053299_1/re/300x300/qt/55/5053299_1.jpg",
         "https://images.hotukdeals.com/threads/raw/MGDi0/5053299_1/re/150x150/qt/55/5053299_1.jpg"
@@ -20828,8 +20958,8 @@
       "item_price": 15.3,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/iJzOm/5054148_1/re/300x300/qt/55/5054148_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/iJzOm/5054148_1/re/300x300/qt/55/5054148_1.jpg",
         "https://images.hotukdeals.com/threads/raw/iJzOm/5054148_1/re/150x150/qt/55/5054148_1.jpg"
@@ -20870,8 +21000,8 @@
       "item_price": 15.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/150x150/qt/55/5051994_1.jpg",
@@ -20914,8 +21044,8 @@
       "item_price": 15.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/300x300/qt/55/5053834_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/300x300/qt/55/5053834_1.jpg",
         "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/150x150/qt/55/5053834_1.jpg"
@@ -21128,8 +21258,8 @@
       "item_price": 20.3,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/300x300/qt/55/5047792_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DZesG/5047792_1/re/150x150/qt/55/5047792_1.jpg"
@@ -21170,8 +21300,8 @@
       "item_price": 21.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/300x300/qt/55/5052119_1.jpg",
         "https://images.hotukdeals.com/threads/raw/H8r8M/5052119_1/re/150x150/qt/55/5052119_1.jpg"
@@ -21513,8 +21643,8 @@
       "item_price": 27.42,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/300x300/qt/55/5049252_1.jpg",
         "https://images.hotukdeals.com/threads/raw/CWnoV/5049252_1/re/150x150/qt/55/5049252_1.jpg"
@@ -21773,8 +21903,8 @@
       "item_price": 29.4,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/300x300/qt/55/5047783_1.jpg",
         "https://images.hotukdeals.com/threads/raw/51ujz/5047783_1/re/150x150/qt/55/5047783_1.jpg"
@@ -21815,8 +21945,8 @@
       "item_price": 30.6,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/IUjR5/5053282_1/re/300x300/qt/55/5053282_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/IUjR5/5053282_1/re/300x300/qt/55/5053282_1.jpg",
         "https://images.hotukdeals.com/threads/raw/IUjR5/5053282_1/re/150x150/qt/55/5053282_1.jpg"
@@ -21896,8 +22026,8 @@
       "item_price": 32.89,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/lmhD6/5054032_1/re/300x300/qt/55/5054032_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/lmhD6/5054032_1/re/300x300/qt/55/5054032_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lmhD6/5054032_1/re/150x150/qt/55/5054032_1.jpg"
@@ -21977,8 +22107,8 @@
       "item_price": 33.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/BFwAX/5053490_1/re/300x300/qt/55/5053490_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/BFwAX/5053490_1/re/300x300/qt/55/5053490_1.jpg",
         "https://images.hotukdeals.com/threads/raw/BFwAX/5053490_1/re/150x150/qt/55/5053490_1.jpg"
@@ -22019,8 +22149,8 @@
       "item_price": 34.83,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/YVFEJ/5050267_1/re/300x300/qt/55/5050267_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/YVFEJ/5050267_1/re/300x300/qt/55/5050267_1.jpg",
         "https://images.hotukdeals.com/threads/raw/woeNV/5050505_1/re/300x300/qt/55/5050505_1.jpg",
@@ -22316,8 +22446,8 @@
       "item_price": 36.26,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/300x300/qt/55/5052636_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ayxj3/5052636_1/re/150x150/qt/55/5052636_1.jpg",
@@ -22360,8 +22490,8 @@
       "item_price": 36.76,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/300x300/qt/55/5052745_1.jpg",
         "https://images.hotukdeals.com/threads/raw/7iepT/5052745_1/re/150x150/qt/55/5052745_1.jpg",
@@ -22575,8 +22705,8 @@
       "item_price": 38.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/EOPCl/5053479_1/re/300x300/qt/55/5053479_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/EOPCl/5053479_1/re/300x300/qt/55/5053479_1.jpg",
         "https://images.hotukdeals.com/threads/raw/EOPCl/5053479_1/re/150x150/qt/55/5053479_1.jpg"
@@ -22837,8 +22967,8 @@
       "item_price": 43.52,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/300x300/qt/55/5052854_1.jpg",
         "https://images.hotukdeals.com/threads/raw/UAZxX/5052854_1/re/150x150/qt/55/5052854_1.jpg",
@@ -22967,8 +23097,8 @@
       "item_price": 44.74,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/300x300/qt/55/5052485_1.jpg",
         "https://images.hotukdeals.com/threads/raw/LkPv7/5052485_1/re/150x150/qt/55/5052485_1.jpg",
@@ -22991,73 +23121,6 @@
       "first_seen": "2026-11-30T12:44:55+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Technic+1966+Ford+GT40+MKII+Race+Car+42223&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "awaiting_query_budget",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "Hugo Boss Bottled Bold Citrus Eau De Parfum 100ml",
-      "url": "https://www.hotukdeals.com/deals/hugo-boss-bottled-bold-citrus-eau-de-parfum-100ml-5054241",
-      "policy_key": "0ea49baac974109461352d51",
-      "category": "fragrance",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Justmylook",
-      "item_price": 44.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/YtLZ9/5054241_1/re/150x150/qt/55/5054241_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/hugo-boss-bottled-bold-citrus-eau-de-parfum-100ml-5054241",
-      "landed_cost": null,
-      "breakeven_sell": 59.55,
-      "sell_for_minimum_profit": 81.1,
-      "transport_scenario": {
-        "profile": {
-          "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
-          "checked_at": "2026-11-07",
-          "rate_source": "https://www.royalmail.com/sending/uk/tracked-48",
-          "rules_source": "https://www.postoffice.co.uk/mail/what-can-i-send",
-          "royal_mail_rules_source": "https://personal.help.royalmail.com/app/answers/detail/a_id/96",
-          "ml": 100,
-          "postage": 3.75,
-          "status": "conditional_tariff_scenario",
-          "actual_parcel_verified": false,
-          "scope": "UK domestic only; no international service",
-          "requirements": "One bottle in original retail packaging, cushioned strong outer with leak containment; ID8000 label and sender return address; present at Post Office counter \u2014 NOT collection or postbox. Confirm packed weight <=2kg and dimensions <=45 x 35 x 16cm. Published rule allows at most 4 items <=150ml each; this scenario assumes ONE.",
-          "liability": "Published cover up to \u00a375 or item value, whichever lower; exclusions/claim conditions apply. Not proof perfume breakage, leakage or full resale value is insured.",
-          "packaging_assumption": 0.5,
-          "packaging_basis": "Configured allowance only, not a verified protective-packaging quote",
-          "reason": "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval."
-        },
-        "status": "conditional_tariff_scenario",
-        "breakeven": 59.55,
-        "required_resale": 81.1,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": null,
-        "inbound_known": false,
-        "cost": 44.99,
-        "basis": "CONDITIONAL scenario; published online tariff + configured packaging allowance, not actual verified parcel costs; inbound delivery UNKNOWN: required prices are minimums and profit is an upper bound"
-      },
-      "outbound_transport_status": "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
-      "cost_basis": "Conditional published Royal Mail tariff scenario, not actual verified parcel costs",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-12-02T07:57:12+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Hugo+Boss+Bottled+Bold+Citrus+Eau+De+Parfum+100ml&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -23161,8 +23224,8 @@
       "item_price": 45.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/PASiV/5053124_1/re/300x300/qt/55/5053124_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/PASiV/5053124_1/re/300x300/qt/55/5053124_1.jpg",
         "https://images.hotukdeals.com/threads/raw/PASiV/5053124_1/re/150x150/qt/55/5053124_1.jpg"
@@ -23247,8 +23310,8 @@
       "item_price": 49.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v2aRO/5052730_1/re/300x300/qt/55/5052730_1.jpg",
         "https://images.hotukdeals.com/threads/raw/KPd21/5049023_1/re/300x300/qt/55/5049023_1.jpg",
@@ -23291,8 +23354,8 @@
       "item_price": 49.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/300x300/qt/55/5053096_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/300x300/qt/55/5053096_1.jpg",
         "https://images.hotukdeals.com/threads/raw/a6dm6/5053096_1/re/150x150/qt/55/5053096_1.jpg",
@@ -23335,8 +23398,8 @@
       "item_price": 52.19,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/300x300/qt/55/5052628_1.jpg",
         "https://images.hotukdeals.com/threads/raw/f4gxj/5052628_1/re/150x150/qt/55/5052628_1.jpg",
@@ -23365,6 +23428,50 @@
       }
     },
     {
+      "title": "Lego City Coast Guard Rescue Boat & Helicopter 60504 - Delayed Dispatch",
+      "url": "https://www.hotukdeals.com/deals/lego-city-coast-guard-rescue-boat-helicopter-60504-5051796",
+      "policy_key": "315a95c3cd35a20c4dd3f1ff",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 53.99,
+      "image_status": "pending_photo",
+      "image_verified_url": "",
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/300x300/qt/55/5051796_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/pTsSO/5051796_1/re/150x150/qt/55/5051796_1.jpg",
+        "https://i.ebayimg.com/images/g/z~gAAeSw2kRrAhQr/s-l225.jpg",
+        "https://i.ebayimg.com/images/g/XUUAAeSwVmtq51yx/s-l225.jpg"
+      ],
+      "thumb": "",
+      "image_basis": "",
+      "image_source_url": "",
+      "landed_cost": null,
+      "breakeven_sell": 71.57,
+      "sell_for_minimum_profit": 97.43,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-11-29T18:04:41+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Lego+City+Coast+Guard+Rescue+Boat+%26+Helicopter+60504&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "LEGO Editions Ayrton Senna Helmet Building Set 43024 + Free Click and Collect",
       "url": "https://www.hotukdeals.com/deals/lego-editions-ayrton-senna-helmet-building-set-43024-free-click-and-collect-5053237",
       "policy_key": "7a026636ae31a8ece017fbb3",
@@ -23379,8 +23486,8 @@
       "item_price": 54.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/300x300/qt/55/5053237_1.jpg",
-      "image_verified_until": "2026-12-02T08:17:17.450490+00:00",
-      "image_checked_at": "2026-12-02T07:57:17.450490+00:00",
+      "image_verified_until": "2026-12-02T08:52:24.312800+00:00",
+      "image_checked_at": "2026-12-02T08:32:24.312800+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/300x300/qt/55/5053237_1.jpg",
         "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/150x150/qt/55/5053237_1.jpg",
@@ -23539,6 +23646,45 @@
       }
     },
     {
+      "title": "Nike Air Zoom Pegasus 42 GORE-TEX Men's Running Shoes, Sizes 8, 9, 10 & 12",
+      "url": "https://www.hotukdeals.com/deals/nike-air-zoom-pegasus-42-gore-tex-mens-running-shoes-sizes-8-9-10-12-5054270",
+      "policy_key": "b2b6171da7fb772ef3383cb5",
+      "category": "trainers",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "John Lewis &amp; Partners",
+      "item_price": 72.49,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/VK8Wg/5054270_1/re/150x150/qt/55/5054270_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/nike-air-zoom-pegasus-42-gore-tex-mens-running-shoes-sizes-8-9-10-12-5054270",
+      "landed_cost": null,
+      "breakeven_sell": 93.55,
+      "sell_for_minimum_profit": 120.2,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-12-02T08:32:18+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Nike+Air+Zoom+Pegasus+42+GORE-TEX+Men%27s+Running+Shoes%2C+Sizes+8%2C+9%2C+10+%26+12&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "DEWALT TOUGHSYSTEM 2.0 Three-Drawer Unit Size 553 x 320 x 312mm DWS183301 - w/Code, Sold By Top Rated Tools",
       "url": "https://www.hotukdeals.com/deals/dewalt-toughsystem-3-drawer-5053602",
       "policy_key": "7f2003fae57776b101fcb96f",
@@ -23592,8 +23738,8 @@
       "item_price": 105.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/j9DsQ/5053366_1/re/300x300/qt/55/5053366_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/j9DsQ/5053366_1/re/300x300/qt/55/5053366_1.jpg",
         "https://images.hotukdeals.com/threads/raw/j9DsQ/5053366_1/re/150x150/qt/55/5053366_1.jpg"
@@ -23953,143 +24099,6 @@
       }
     },
     {
-      "title": "Hugo Boss Bottled Infinite EDP 200ml  (brand new sealed)",
-      "url": "https://www.ebay.co.uk/itm/227641562057",
-      "policy_key": "df7625e6773b3e49050765b4",
-      "category": "fragrance",
-      "source": "ebay_browse",
-      "price_basis": null,
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 99.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://i.ebayimg.com/images/g/sZMAAeSw~5ZrDvMo/s-l225.jpg",
-      "image_basis": "Own Browse listing image",
-      "image_source_url": "https://www.ebay.co.uk/itm/227641562057",
-      "landed_cost": 106.97999999999999,
-      "breakeven_sell": null,
-      "sell_for_minimum_profit": null,
-      "transport_scenario": {
-        "profile": {
-          "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
-          "checked_at": "2026-11-07",
-          "rate_source": "https://www.royalmail.com/sending/uk/tracked-48",
-          "rules_source": "https://www.postoffice.co.uk/mail/what-can-i-send",
-          "royal_mail_rules_source": "https://personal.help.royalmail.com/app/answers/detail/a_id/96",
-          "ml": 200,
-          "postage": null,
-          "status": "unvalidated",
-          "actual_parcel_verified": false,
-          "scope": "UK domestic only; no international service",
-          "requirements": "One bottle in original retail packaging, cushioned strong outer with leak containment; ID8000 label and sender return address; present at Post Office counter \u2014 NOT collection or postbox. Confirm packed weight <=2kg and dimensions <=45 x 35 x 16cm. Published rule allows at most 4 items <=150ml each; this scenario assumes ONE.",
-          "liability": "Published cover up to \u00a375 or item value, whichever lower; exclusions/claim conditions apply. Not proof perfume breakage, leakage or full resale value is insured.",
-          "packaging_assumption": 0.5,
-          "packaging_basis": "Configured allowance only, not a verified protective-packaging quote",
-          "reason": "200ml bottle exceeds Royal Mail perfume/aftershave 150ml per-item limit; no standard perfume postage scenario. If lotion is non-flammable, classification and an alternative liquids profile require verification."
-        },
-        "status": "unvalidated",
-        "breakeven": null,
-        "required_resale": null,
-        "net": null,
-        "roi": null,
-        "net_before_unknown_delivery": null
-      },
-      "outbound_transport_status": "200ml bottle exceeds Royal Mail perfume/aftershave 150ml per-item limit; no standard perfume postage scenario. If lotion is non-flammable, classification and an alternative liquids profile require verification.",
-      "cost_basis": "Conditional published Royal Mail tariff scenario, not actual verified parcel costs",
-      "blockers": [
-        "No exact reviewed sold observations"
-      ],
-      "priority": 5,
-      "first_seen": "2026-12-01T23:01:28+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Hugo+Boss+Bottled+Infinite+EDP+200ml+%28brand+new+sealed%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "small_sample",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "boss bottled infinite EDP 200ml",
-        "category": "fragrance",
-        "name_terms": [],
-        "identity": {
-          "condition": "new",
-          "family": "boss bottled infinite",
-          "concentration": "edp",
-          "ml": 200,
-          "bottle_format": "not stated"
-        },
-        "observed_at": "2026-12-02T07:22:23+00:00",
-        "date": "2026-12-02",
-        "sample_count": 1,
-        "listed_total_low": 106.98,
-        "listed_total_p25": 106.98,
-        "listed_total_median": 106.98,
-        "listed_total_p75": 106.98,
-        "listed_total_high": 106.98,
-        "status": "small_sample",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [
-          {
-            "item_id": "v1|227641562057|0",
-            "seller": "safariinternationale",
-            "image": "https://i.ebayimg.com/images/g/sZMAAeSw~5ZrDvMo/s-l225.jpg",
-            "country": "GB",
-            "currency": "GBP",
-            "condition_id": "1000",
-            "discount_status": "unknown",
-            "advertised_original_total": null,
-            "available_coupons": false,
-            "buying_options": [
-              "FIXED_PRICE",
-              "BEST_OFFER"
-            ],
-            "end_at": null,
-            "promotion_id": null,
-            "url": "https://www.ebay.co.uk/itm/227641562057",
-            "title": "Hugo Boss Bottled Infinite EDP 200ml  (brand new sealed)",
-            "declared_condition": "new",
-            "item_price": 99.99,
-            "shipping": 6.99,
-            "listed_total": 106.98
-          }
-        ],
-        "rejected": {
-          "identity_or_condition": 2
-        },
-        "detail_required": true,
-        "lowest_detail": {
-          "status": "awaiting_detail_budget",
-          "reasons": [
-            "Bounded getItem verification pending; cheap ask retained, not replaced by higher prices"
-          ],
-          "sub_checks": [
-            {
-              "sub_check_failed": "other",
-              "expected": "verified_fields within detail budget",
-              "observed": "awaiting_detail_budget",
-              "reason": "Bounded getItem verification pending; cheap ask retained, not replaced by higher prices",
-              "note": "detail allocation window closed this scan"
-            }
-          ]
-        },
-        "detail_status": "awaiting_detail_budget",
-        "query_aliases": [
-          "Hugo Boss Bottled Infinite EDP 200ml  (brand new sealed)"
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "Sunset Overdrive (Xbox One Game) Used / Very Good - w/code auto applied at checkout - Sold by musicMagpie Shop",
       "url": "https://www.hotukdeals.com/deals/sunset-overdrive-xbox-one-game-used-very-good-wcode-auto-applied-at-checkout-sold-by-musicmagpie-shop-ps406-5050776",
       "policy_key": "826576574621e6aa78f512d5",
@@ -24260,8 +24269,8 @@
       "item_price": 5.27,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/9xsCZ/5053528_1/re/300x300/qt/55/5053528_1.jpg",
-      "image_verified_until": "2026-12-02T08:15:10.694137+00:00",
-      "image_checked_at": "2026-12-02T07:55:10.694137+00:00",
+      "image_verified_until": "2026-12-02T08:49:40.370544+00:00",
+      "image_checked_at": "2026-12-02T08:29:40.370544+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/9xsCZ/5053528_1/re/300x300/qt/55/5053528_1.jpg",
         "https://images.hotukdeals.com/threads/raw/9xsCZ/5053528_1/re/150x150/qt/55/5053528_1.jpg"
@@ -27373,6 +27382,45 @@
       }
     },
     {
+      "title": "Sniper Elite: Resistance - PS5",
+      "url": "https://www.hotukdeals.com/deals/sniper-elite-resistance-playstation-5-5048678",
+      "policy_key": "da7246e14e8f6d88a5b298be",
+      "category": "gaming",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 23.99,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/6QAHd/5048678_1/re/150x150/qt/55/5048678_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/sniper-elite-resistance-playstation-5-5048678",
+      "landed_cost": null,
+      "breakeven_sell": 32.67,
+      "sell_for_minimum_profit": 44.0,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-11-26T21:43:04+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Sniper+Elite%3A+Resistance&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "Valor Mortis (PS5 / Xbox Series X)",
       "url": "https://www.hotukdeals.com/deals/valor-mortis-ps5-xbox-series-x-5050653",
       "policy_key": "ada4c53b21ed87292fd2378b",
@@ -28200,45 +28248,6 @@
       "priority": 0,
       "first_seen": "2026-11-30T20:06:02+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Nike+Elemental+Backpack&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "Nike Men\u2019s Running Revolution 8 Utility Trainers (Sizes 5.5-13) - With Code",
-      "url": "https://www.hotukdeals.com/deals/nike-mens-running-revolution-8-utility-trainers-sizes-6-13-with-code-5051943",
-      "policy_key": "558393b5015f092d97dc9d47",
-      "category": "trainers",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "ASOS",
-      "item_price": 27.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/R1ybM/5051943_1/re/150x150/qt/55/5051943_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/nike-mens-running-revolution-8-utility-trainers-sizes-6-13-with-code-5051943",
-      "landed_cost": null,
-      "breakeven_sell": 39.47,
-      "sell_for_minimum_profit": 53.08,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-11-29T22:43:06+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Nike+Men%E2%80%99s+Running+Revolution+8+Utility+Trainers+%28Sizes+5.5-13%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -30029,45 +30038,6 @@
       }
     },
     {
-      "title": "Nintendo Switch game The Legend of Zelda: Breath of the Wild - Used Very Good - w/code sold by musicMagpie Shop",
-      "url": "https://www.hotukdeals.com/deals/nintendo-switch-game-the-legend-of-zelda-breath-of-the-wild-used-wcode-sold-by-musicmagpie-shop-5054035",
-      "policy_key": "76320db7c75118c8023bc198",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "eBay",
-      "item_price": 35.2,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/dYhaO/5054035_1/re/150x150/qt/55/5054035_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/nintendo-switch-game-the-legend-of-zelda-breath-of-the-wild-used-wcode-sold-by-musicmagpie-shop-5054035",
-      "landed_cost": null,
-      "breakeven_sell": 45.91,
-      "sell_for_minimum_profit": 62.54,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "breath of the wild: used/grey/refurbished (used)",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-12-01T21:52:19+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Nintendo+Switch+game+The+Legend+of+Zelda%3A+Breath+of+the+Wild&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "XBOX Nano Controller - White - Free C&C",
       "url": "https://www.hotukdeals.com/deals/xbox-nano-controller-white-5049211",
       "policy_key": "74baae0dcf9011db22d99ea2",
@@ -31502,6 +31472,73 @@
       }
     },
     {
+      "title": "Hugo Boss Bottled Bold Citrus Eau De Parfum 100ml",
+      "url": "https://www.hotukdeals.com/deals/hugo-boss-bottled-bold-citrus-eau-de-parfum-100ml-5054241",
+      "policy_key": "0ea49baac974109461352d51",
+      "category": "fragrance",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Justmylook",
+      "item_price": 44.99,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/YtLZ9/5054241_1/re/150x150/qt/55/5054241_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/hugo-boss-bottled-bold-citrus-eau-de-parfum-100ml-5054241",
+      "landed_cost": null,
+      "breakeven_sell": 59.55,
+      "sell_for_minimum_profit": 81.1,
+      "transport_scenario": {
+        "profile": {
+          "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
+          "checked_at": "2026-11-07",
+          "rate_source": "https://www.royalmail.com/sending/uk/tracked-48",
+          "rules_source": "https://www.postoffice.co.uk/mail/what-can-i-send",
+          "royal_mail_rules_source": "https://personal.help.royalmail.com/app/answers/detail/a_id/96",
+          "ml": 100,
+          "postage": 3.75,
+          "status": "conditional_tariff_scenario",
+          "actual_parcel_verified": false,
+          "scope": "UK domestic only; no international service",
+          "requirements": "One bottle in original retail packaging, cushioned strong outer with leak containment; ID8000 label and sender return address; present at Post Office counter \u2014 NOT collection or postbox. Confirm packed weight <=2kg and dimensions <=45 x 35 x 16cm. Published rule allows at most 4 items <=150ml each; this scenario assumes ONE.",
+          "liability": "Published cover up to \u00a375 or item value, whichever lower; exclusions/claim conditions apply. Not proof perfume breakage, leakage or full resale value is insured.",
+          "packaging_assumption": 0.5,
+          "packaging_basis": "Configured allowance only, not a verified protective-packaging quote",
+          "reason": "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval."
+        },
+        "status": "conditional_tariff_scenario",
+        "breakeven": 59.55,
+        "required_resale": 81.1,
+        "net": null,
+        "roi": null,
+        "net_before_unknown_delivery": null,
+        "inbound_known": false,
+        "cost": 44.99,
+        "basis": "CONDITIONAL scenario; published online tariff + configured packaging allowance, not actual verified parcel costs; inbound delivery UNKNOWN: required prices are minimums and profit is an upper bound"
+      },
+      "outbound_transport_status": "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
+      "cost_basis": "Conditional published Royal Mail tariff scenario, not actual verified parcel costs",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-12-02T07:57:12+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Hugo+Boss+Bottled+Bold+Citrus+Eau+De+Parfum+100ml&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "Adidas Vl Court Bold Low-Top Trainers Girls",
       "url": "https://www.hotukdeals.com/deals/vl-court-bold-low-top-trainers-girls-5052883",
       "policy_key": "db799a29d128755cba02a3bb",
@@ -31651,7 +31688,36 @@
       "priority": 0,
       "first_seen": "2026-11-27T01:04:29+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Sony+Access+Controller+%28PS5%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "awaiting_query_budget",
+      "ask_status": "no_exact_shipped_samples",
+      "ask_context": {
+        "kind": "active_ask",
+        "query": "sony access controller ps5",
+        "category": "gaming",
+        "name_terms": [],
+        "identity": {
+          "condition": "new"
+        },
+        "observed_at": "2026-12-02T08:32:20+00:00",
+        "date": "2026-12-02",
+        "sample_count": 0,
+        "listed_total_low": null,
+        "listed_total_p25": null,
+        "listed_total_median": null,
+        "listed_total_p75": null,
+        "listed_total_high": null,
+        "status": "no_exact_shipped_samples",
+        "warnings": [
+          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
+          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
+        ],
+        "offers": [],
+        "rejected": {
+          "identity_or_condition": 9
+        },
+        "query_aliases": [
+          "Sony Access Controller (PS5) W/Code"
+        ]
+      },
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
