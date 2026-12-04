@@ -271,11 +271,22 @@ TECH_MODELS = [
     ('apple', ['apple'], r'\bairpods 5\b(?! pro)', 'airpods 5'),
     ('honor', ['honor'], r'\bearbuds 4\b', 'earbuds 4'),
     ('huawei', ['huawei'], r'\bfreebuds se 4\b', 'freebuds se 4'),
-    ('jlab', ['jlab'], r'\bjbuds mini anc\b', 'jbuds mini anc'),
+    # Retailer titles often omit the JLab brand ("JBuds Mini ANC ..."); JBuds is JLab's own line.
+    ('jlab', ['jlab', 'jbuds'], r'\bjbuds mini anc\b', 'jbuds mini anc'),
 ]
 TECH_BAD = ('used', 'refurbished', 'refurb', 'renewed', 'open box', 'as new', 'opened', 'never used', 'ex display', 'damaged',
             'case only', 'charging case', 'replacement', 'compatible', 'grade', 'spares', 'parts', 'for parts', 'ear pads', 'earpads',
             'skin', 'skins', 'silicone case', 'protective case', 'holder', 'stand')
+# Variant / quantity conflicts per tech model. Soundcore R50i (A3949, no ANC) and R50i NC
+# (A3959, = P30i, adaptive ANC) are different products; some NC listings drop the "NC" suffix
+# but keep the A3959 code or say "Noise Cancelling". "Non Noise Cancelling" is the plain R50i.
+TECH_VARIANT_CONFLICT = {
+    'r50i': re.compile(r'\ba3959\w*\b|(?<!non )(?<!non-)\bnoise[- ]?cancell?(?:ing|ation)\b|\banc\b', re.I),
+}
+# Multi-unit / trade listings are not one retail unit.
+TECH_MULTI_UNIT = re.compile(r'\((?:double|twin|pair of 2)\)|\b(?:double|twin) pack\b|\b2\s*x\b|\bx\s*2\b|\bb2b\b|\bwholesale\b|\bbulk\b|\blot of\b', re.I)
+
+
 TECH_ACCESSORY = re.compile(
     r'\b(?:case|cover|skin|stand|holder|strap|charger|cable|tips|ear ?caps?|ear ?tips?|ear ?hooks?|battery|batteries|'
     r'carrying case|storage bag|pouch|head[- ]?band|ear ?pads?|ear ?cushions?|charging lead|adapter)\s+(?:\w+\s+){0,3}?for\b'
@@ -302,8 +313,14 @@ def tech(title):
     pack = re.search(r'\b(\d)\s*(?:pack|pk)\b', t)
     if pack and int(pack.group(1)) > 1:
         return None
+    if TECH_MULTI_UNIT.search(title or ''):
+        return None
+    conflict = TECH_VARIANT_CONFLICT.get(model)
+    if conflict and conflict.search(title or ''):
+        return None
     # Size variants that price differently: Shokz OpenRun Pro 2 vs OpenRun Pro 2 Mini.
-    size_variant = 'mini' if M.has(t, 'mini') else 'standard'
+    # A model whose own name contains Mini (JLab JBuds Mini ANC) is not a Mini size variant.
+    size_variant = 'mini' if M.has(t, 'mini') and 'mini' not in model.split() else 'standard'
     query = f'{brand} {model}' + (' mini' if size_variant == 'mini' else '')
     return _make('tech', query, {'brand': brand, 'model': model, 'size_variant': size_variant,
                                  'scope': 'exact model; colour agnostic; size variant pinned'})

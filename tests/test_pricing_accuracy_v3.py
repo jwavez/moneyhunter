@@ -161,3 +161,38 @@ class SnapshotRebuiltCoverageIdentity(unittest.TestCase):
         a = details.assess(data, {"item_id": "v1|1|0", "item_price": 19.95, "shipping": 0.0, "url": ""}, w,
                            dt.datetime(2026, 12, 4, tzinfo=dt.timezone.utc))
         self.assertEqual(a["status"], "verified_fields", a["reasons"])
+
+
+class TechBrandlessAndVariantConflicts(unittest.TestCase):
+    def test_brandless_jbuds_mini_anc_identified(self):
+        i = coverage.tech("JBuds Mini ANC Jélle Noise Cancelling True Wireless Bluetooth In-Ear Headphones with Mic/Remote, Iridescent")
+        self.assertIsNotNone(i)
+        self.assertEqual(i.match, "jlab jbuds mini anc")
+        self.assertEqual(i.variant.get("size_variant"), "standard")
+        j = coverage.tech("JLab JBuds Mini ANC True Wireless Earbuds")
+        self.assertEqual(j.match, i.match)
+        self.assertTrue(coverage.matches("JLab JBuds Mini ANC True Wireless Earbuds", i))
+
+    def test_shokz_mini_still_separate(self):
+        mini = coverage.tech("SHOKZ OpenRun Pro 2 Mini Bone Conduction Headphones")
+        std = coverage.tech("SHOKZ OpenRun Pro 2 Bone Conduction Headphones")
+        self.assertEqual(mini.variant.get("size_variant"), "mini")
+        self.assertEqual(std.variant.get("size_variant"), "standard")
+        self.assertFalse(coverage.matches("SHOKZ OpenRun Pro 2 Mini Bone Conduction Headphones", std))
+
+    def test_r50i_nc_and_multi_unit_comps_rejected(self):
+        i = coverage.tech("SOUNDCORE R50i Wireless Bluetooth Earbuds - Black")
+        for t in ("Soundcore R50i Wireless Bluetooth True Noise-Cancelling Earbuds Black - A3959",
+                  "SOUNDCORE R50i Wireless Bluetooth Earbuds Black Noise Cancelling Deep Bass...",
+                  "soundcore R50i True Wireless In-Ear Earbuds, Bluetooth, Black (Double)",
+                  "ANKER SOUNDCORE SOUNDCORE R50I B2B BLUE",
+                  "soundcore R50i NC Earbuds"):
+            self.assertIsNone(coverage.tech(t), t)
+            self.assertFalse(coverage.matches(t, i), t)
+        for t in ("SOUNDCORE R50i Wireless Bluetooth Earbuds Black Non Noise Cancelling In-Ear",
+                  "Anker Soundcore R50i Wireless Bluetooth Earbuds Black - A3949H12"):
+            self.assertTrue(coverage.matches(t, i), t)
+
+    def test_anc_models_not_rejected_by_noise_cancelling_wording(self):
+        self.assertIsNotNone(coverage.tech("JLab JBuds ANC 3 Smart Noise Cancelling Earbuds - Bluetooth In Ear"))
+        self.assertIsNotNone(coverage.tech("Sennheiser ACCENTUM Plus Wireless Bluetooth Headphones Noise Cancelling"))
