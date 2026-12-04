@@ -49,7 +49,10 @@ class Estimate(unittest.TestCase):
         stale=asking.estimate(RAW,snap(),NOW+dt.timedelta(hours=7))
         self.assertIsNotNone(stale);self.assertTrue(stale["stale_research_only"])
         self.assertFalse(stale["estimated_opportunity"]);self.assertFalse(stale["worth_reviewing"])
-        self.assertIsNone(asking.estimate(RAW,snap(),NOW+dt.timedelta(hours=25)))
+        aged=asking.estimate(RAW,snap(),NOW+dt.timedelta(hours=25))
+        self.assertIsNotNone(aged);self.assertTrue(aged["stale_research_only"])
+        self.assertFalse(aged["estimated_opportunity"]);self.assertFalse(aged["worth_reviewing"])
+        self.assertIsNone(asking.estimate(RAW,snap(),NOW+dt.timedelta(hours=49)))
     def test_wide_spread_lowers_confidence_without_dropping_cheap_competition(self):
         m=model(offers=[offer(0,50),offer(1,51)]+[offer(i,100+i*10) for i in range(2,7)])
         self.assertEqual(m["confidence"],"limited");self.assertEqual(m["competition_low"],50)

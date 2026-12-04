@@ -83,6 +83,8 @@ def canonical_game(title):
     t=re.sub(r'\bplaystation ([45])\b',r'ps\1',t)
     # Descriptor adjacent to a platform, never an arbitrary word in the game name.
     t=re.sub(r'\b(ps[45]|xbox series x s|xbox series x|nintendo switch 2|nintendo switch) game\b',r'\1',t)
+    # "Marvel's Wolverine" and "Wolverine" are the same PS5 game (publisher prefix only).
+    t=re.sub(r"^\s*marvels\s+wolverine\b", "wolverine", t)
     platforms=re.findall(r'\bps[45]\b|\bxbox series x s\b|\bxbox series x\b|\bxbox one\b|\bnintendo switch 2\b|\bnintendo switch\b',t)
     if len(set(platforms))==1:
         platform=platforms[0];t=re.sub(r'\b'+re.escape(platform)+r'\b','',t)
@@ -162,6 +164,10 @@ def identity(raw):
     if cat=='tech' and re.search(r'\b(?:wh[ -]?(?:ch[ -]?520|1000xm[45])|wf[ -]?c[ -]?(?:510|710n))\b',title,re.I):return None
     name_terms = []
     if cat == "lego":
+        # Gift-with-purchase promotions ("Free LEGO ... When Spending £45") are not a buyable set:
+        # the listed price is a spend threshold, not the set's price.
+        if re.search(r"\bfree\b.*\b(?:lego|sets?)\b.*\bspend", title, re.I) or re.search(r"\bwhen (?:you )?spend(?:ing)?\b", title, re.I):
+            return None
         name_terms = lego_terms(title)
         if not name_terms: return None   # bare set number without a product-name anchor stays unsupported
         ids = set(re.findall(r"(?<!\d)\d{5,6}(?!\d)", title))
@@ -390,12 +396,12 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
                    min((r.get('item_price') for r in kv[1][1] if isinstance(r.get('item_price'),(int,float))),default=1e9),kv[0]),rotation.get(lane,0))
     for k, (ident, rows) in ordered:
         snapshot = cache.get(k, {})
-        if ident.category in ('lego', 'gaming') and not _fresh_snapshot(snapshot, when):
+        if not _fresh_snapshot(snapshot, when):
             sibling = freshest_same_query(cache, k, ident, when)
             if sibling is not None:
                 snapshot = sibling
                 health['sibling_cache_reuse'] = health.get('sibling_cache_reuse', 0) + 1
-        if ident.category in ('lego', 'gaming') and not _fresh_snapshot(snapshot, when):
+        if not _fresh_snapshot(snapshot, when):
             # No fresh snapshot anywhere: reuse the newest real same-query sibling within the
             # stale research window (research-only; publication still requires <6h).
             sibling = freshest_same_query(cache, k, ident, when, max_hours=asking_stale_hours())

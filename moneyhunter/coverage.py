@@ -146,7 +146,7 @@ def fragrance_audience(t):
 TRAINER_BRANDS = [
     ('nike', ['nike']), ('jordan', ['jordan', 'air jordan']), ('adidas', ['adidas']), ('puma', ['puma']),
     ('new balance', ['new balance']), ('asics', ['asics']), ('reebok', ['reebok']), ('converse', ['converse']),
-    ('on', ['on running', 'on cloud', 'on cloudflow', 'on cloudmonster', 'on cloudsurfer', 'on']), ('hoka', ['hoka']), ('skechers', ['skechers']), ('saucony', ['saucony']),
+    ('on', ['on running', 'on']), ('hoka', ['hoka']), ('skechers', ['skechers']), ('saucony', ['saucony']),
     ('brooks', ['brooks']), ('under armour', ['under armour']), ('vans', ['vans']), ('salomon', ['salomon']), ('mizuno', ['mizuno']),
 ]
 SHOE_WORDS = ('trainers', 'trainer', 'shoes', 'shoe', 'sneaker', 'sneakers', 'running')
