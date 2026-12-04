@@ -45,7 +45,11 @@ class Estimate(unittest.TestCase):
     def test_condition_currency_shipping_and_staleness_rejected(self):
         for change in ({"declared_condition":"used"},{"currency":"USD"},{"country":"US"},{"shipping":None}):
             self.assertIsNone(model(offers=[offer(0,**change)]))
-        self.assertIsNone(asking.estimate(RAW,snap(),NOW+dt.timedelta(hours=7)))
+        # 6-24h old real observations are a STALE research model only (never a supported price).
+        stale=asking.estimate(RAW,snap(),NOW+dt.timedelta(hours=7))
+        self.assertIsNotNone(stale);self.assertTrue(stale["stale_research_only"])
+        self.assertFalse(stale["estimated_opportunity"]);self.assertFalse(stale["worth_reviewing"])
+        self.assertIsNone(asking.estimate(RAW,snap(),NOW+dt.timedelta(hours=25)))
     def test_wide_spread_lowers_confidence_without_dropping_cheap_competition(self):
         m=model(offers=[offer(0,50),offer(1,51)]+[offer(i,100+i*10) for i in range(2,7)])
         self.assertEqual(m["confidence"],"limited");self.assertEqual(m["competition_low"],50)

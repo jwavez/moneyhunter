@@ -63,7 +63,8 @@ FRAGRANCE_BRANDS = [
 FRAGRANCE_BAD = ('gift set', 'giftset', 'coffret', 'set', 'sets', 'refill', 'refills', 'body spray', 'body mist', 'hair',
                  'tester', 'testers', 'decant', 'sample', 'samples', 'miniature', 'mini', 'travel', 'bundle', 'multipack',
                  'replica', 'dupe', 'inspired', 'aftershave balm', 'after shave balm', 'shower', 'deodorant', 'lotion',
-                 'used', 'unboxed', 'no box', 'damaged', 'empty', 'oil', 'attar')
+                 'used', 'unboxed', 'no box', 'damaged', 'empty', 'oil', 'attar',
+                 'free gift', 'fragrance gift', 'with gift', 'gift included', 'plus gift', 'free pouch', 'free bag')
 
 
 def fragrance_concentration(t):
@@ -105,17 +106,40 @@ def fragrance(title):
     positions = [(m.start(), m.end()) for a in aliases for m in re.finditer(r'\b' + re.escape(a) + r'\b', t)]
     start = min(positions)[0]
     rest = t[min(positions)[1]:]
+    prefix = t[:start]
     # Drop a repeated brand word ("Hugo Boss BOSS Bottled").
     for a in sorted(aliases, key=len, reverse=True):
         rest = re.sub(r'^\s*' + re.escape(a) + r'\b', ' ', rest)
     rest = re.split(r'\b(?:eau|edp|edt|edc|parfum|extrait|\d+(?:\.\d)?\s*ml|w ?code|spray|perfume|fragrance|aftershave|after shave)\b', rest, maxsplit=1)[0]
     rest = re.sub(r'\b(?:for him|for her|for men|for women|pour homme|pour femme|mens|men|womens|women)\b', ' ', rest)
     name = ' '.join(rest.split())
-    if not name or len(name.split()) > 6 or re.search(r'\b\d+\b', name):
+    if not name:
+        # "CKIN2U Calvin Klein 100ml EDT": the product name precedes the brand.
+        pre = re.split(r'\b(?:eau|edp|edt|edc|parfum|extrait|\d+(?:\.\d)?\s*ml|spray|perfume|fragrance)\b', prefix, maxsplit=1)[0]
+        pre = re.sub(r'\b(?:for him|for her|for men|for women|pour homme|pour femme|mens|men|womens|women)\b', ' ', pre)
+        name = ' '.join(w for w in pre.split() if w not in FRAGRANCE_PREFIX_NOISE)
+    # Numbers that are part of a product name ("1 Million") are fine; a bare size-like number is not.
+    if not name or len(name.split()) > 6 or not re.search(r'[a-z]', name):
         return None
     ml_txt = f'{ml:g}'
     query = f'{brand} {name} {conc.upper()} {ml_txt}ml'
-    return _make('fragrance', query, {'brand': brand, 'name': name, 'concentration': conc, 'ml': ml_txt, 'scope': 'single bottle'})
+    return _make('fragrance', query, {'brand': brand, 'name': name, 'concentration': conc, 'ml': ml_txt,
+                                      'audience': fragrance_audience(t), 'scope': 'single bottle'})
+
+
+FRAGRANCE_PREFIX_NOISE = set('''new brand sealed genuine original authentic sale deal cheap free delivery postage p
+    rrp uk bnib nib boxed uk seller fast dispatch stock clearance reduced offer best price'''.split())
+
+
+def fragrance_audience(t):
+    """him / her / not stated, from explicit wording anywhere in the title."""
+    him = bool(re.search(r'\b(?:for him|for men|pour homme|mens|men|homme)\b', t))
+    her = bool(re.search(r'\b(?:for her|for women|pour femme|womens|women|femme)\b', t))
+    if him and not her:
+        return 'him'
+    if her and not him:
+        return 'her'
+    return 'not stated'
 
 
 # ---------------------------------------------------------------- trainers
@@ -149,6 +173,11 @@ def _trainer_norm(title):
     return norm(title).replace('dot', '.')
 
 
+def _join_letter_digit(model):
+    """'sl 72' and 'sl72' are the same model; 'pegasus 41' -> 'pegasus41' consistently."""
+    return re.sub(r'\b([a-z]+)\s+(\d)', r'\1\2', model)
+
+
 def trainer(title):
     t = _trainer_norm(title)
     brands = _brand(t, TRAINER_BRANDS)
@@ -168,11 +197,12 @@ def trainer(title):
         return None
     brand = brands[0]
     aliases = [norm(a).strip() for b, al in TRAINER_BRANDS if b == brand for a in al]
-    positions = [m.end() for a in aliases for m in re.finditer(r'\b' + re.escape(a) + r'\b', t)]
-    starts = [m.start() for a in aliases for m in re.finditer(r'\b' + re.escape(a) + r'\b', t)]
-    if not positions:
+    # Longest brand alias first: "On Running Womens Cloudcore" must not start the model at "running".
+    spans = [(m.start(), m.end()) for a in sorted(aliases, key=len, reverse=True) for m in re.finditer(r'\b' + re.escape(a) + r'\b', t)]
+    if not spans:
         return None
-    rest = t[min(positions):]
+    first_start = min(a for a, _ in spans)
+    rest = t[max(b for a, b in spans if a == first_start):]
     rest = re.split(r'\(|\bw code\b|\bfree\b|\bsold by\b|\bsizes?\b|\buk\b|\bin \d|\bin [a-z]+ colours?\b', rest, maxsplit=1)[0]
     rest = re.split(r'\s[-–]\s', rest, maxsplit=1)[0]
     rest = re.split(r'\b(?:trainers?|shoes?|sneakers?|running)\b', rest, maxsplit=1)[0]
@@ -188,7 +218,7 @@ def trainer(title):
         return None
     if len(toks) == 1 and toks[0] in ('hi', 'low', 'mid', 'classic', 'court'):
         return None
-    model = ' '.join(toks)
+    model = _join_letter_digit(' '.join(toks))
     genders = [g for g, terms in (('women', ('women', 'womens', 'woman', 'ladies')), ('men', ('men', 'mens')),
                                   ('unisex', ('unisex',))) if M.has(t, *terms)]
     gender = genders[0] if len(genders) == 1 else None
@@ -235,6 +265,10 @@ TECH_MODELS = [
     ('apple', ['apple'], r'\bairpods pro 3\b', 'airpods pro 3'),
     ('apple', ['apple'], r'\bairpods pro 2\b', 'airpods pro 2'),
     ('apple', ['apple'], r'\bairpods 4\b', 'airpods 4'),
+    ('apple', ['apple'], r'\bairpods 5\b(?! pro)', 'airpods 5'),
+    ('honor', ['honor'], r'\bearbuds 4\b', 'earbuds 4'),
+    ('huawei', ['huawei'], r'\bfreebuds se 4\b', 'freebuds se 4'),
+    ('jlab', ['jlab'], r'\bjbuds mini anc\b', 'jbuds mini anc'),
 ]
 TECH_BAD = ('used', 'refurbished', 'refurb', 'renewed', 'open box', 'as new', 'opened', 'never used', 'ex display', 'damaged',
             'case only', 'charging case', 'replacement', 'compatible', 'grade', 'spares', 'parts', 'for parts', 'ear pads', 'earpads',
@@ -244,7 +278,9 @@ TECH_ACCESSORY = re.compile(r'\b(?:case|cover|skin|stand|holder|strap|charger|ca
 
 def tech(title):
     t = norm(title)
-    if M.has(t, *TECH_BAD) or TECH_ACCESSORY.search(t):
+    # "AirPods 5 with Wireless Charging Case" describes the included case, not a case-only listing.
+    bad_text = re.sub(r'\bwith (?:a |the )?(?:wireless |magsafe )?charging case\b', ' ', t)
+    if M.has(bad_text, *TECH_BAD) or TECH_ACCESSORY.search(t):
         return None
     found = []
     for brand, aliases, rx, model in TECH_MODELS:
@@ -265,7 +301,8 @@ def tech(title):
 TOOL_BRANDS = [('dewalt', ['dewalt']), ('makita', ['makita']), ('milwaukee', ['milwaukee']), ('bosch', ['bosch']),
                ('ryobi', ['ryobi']), ('hikoki', ['hikoki'])]
 TOOL_CODE = {
-    'dewalt': r'\b(?:dc[a-z]\d{3,4}[a-z]{0,2}|dw[a-z]?\d{3,4}[a-z]{0,2}|dws\d{6})\b',
+    # Kit suffixes such as P2/D2/T2 (DCD796P2) are part of the code; split later into base + kit.
+    'dewalt': r'\b(?:dc[a-z]\d{3,4}(?:[a-z]\d|[a-z]{1,2})?|dw[a-z]?\d{3,4}[a-z]{0,2}|dws\d{6})\b',
     'makita': r'\b(?:[a-z]{2,4}\d{3,4}[a-z]{0,2}|bl\d{4}[a-z]?)\b',
     'milwaukee': r'\bm\d{2}[a-z]{2,4}-?\d{0,4}[a-z]{0,2}\b',
     'bosch': r'\b(?:g[a-z]{2}\s?\d{1,2}-?\d{0,3}[a-z]{0,2})\b',
@@ -300,6 +337,10 @@ def tools(title):
     if len(codes) != 1:
         return None
     code = codes[0]
+    kit_suffix = False
+    m_kit = re.fullmatch(r'(d[a-z]{2}\d{3,4})([pdt]\d)', code)
+    if brand == 'dewalt' and m_kit:
+        code, kit_suffix = m_kit.group(1), True
     qty_m = re.match(r'\s*(\d+)\s*x\b', t)
     qty = int(qty_m.group(1)) if qty_m else 1
     if qty > 4:
@@ -310,11 +351,13 @@ def tools(title):
         battery_text = re.sub(r'\b(?:no|without) batter(?:y|ies)\b|\bbatter(?:y|ies) (?:not included|sold separately)\b', ' ', t)
         if M.has(t, 'body only', 'bare', 'bare unit', 'tool only', 'naked', 'no battery', 'without battery'):
             contents = 'bare tool'
-        elif M.has(battery_text, 'battery', 'batteries', 'kit') or re.search(r'\d+(?:\.\d+)?\s*ah\b', battery_text):
+        elif kit_suffix or M.has(battery_text, 'battery', 'batteries', 'kit') or re.search(r'\d+(?:\.\d+)?\s*ah\b', battery_text):
             contents = 'kit with battery'
         else:
             contents = 'contents not stated'
-    ah = set(re.findall(r'\b(\d+(?:\.\d+)?)\s*ah\b', t))
+    # M.norm strips decimal points ("4.0Ah" -> "40ah"); read Ah from the raw title instead.
+    raw_ah = unicodedata.normalize('NFKD', title or '').encode('ascii', 'ignore').decode().lower()
+    ah = {f'{float(v):g}' for v in re.findall(r'(?<![\d.])(\d+(?:\.\d+)?)\s*ah\b', raw_ah)}
     variant = {'brand': brand, 'code': code, 'contents': contents, 'quantity': qty}
     if len(ah) == 1:
         variant['ah'] = next(iter(ah))
@@ -356,4 +399,10 @@ def matches(title, ident):
         if want.get('style_code') and have.get('style_code') and want['style_code'] != have['style_code']:
             return False
         return want.get('brand') == have.get('brand') and want.get('model') == have.get('model')
+    if ident.category == 'fragrance':
+        scope = want.pop('scope', None); have.pop('scope', None)
+        wa, ha = want.pop('audience', 'not stated'), have.pop('audience', 'not stated')
+        if wa != 'not stated' and ha != 'not stated' and wa != ha:
+            return False  # CKIN2U for Him vs for Her are different fragrances
+        return want == have
     return want == have

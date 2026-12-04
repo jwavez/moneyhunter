@@ -11,6 +11,7 @@ from . import config as C
 from .fees import net_profit
 
 MODEL = "competitor-asks-v1"
+STALE_RESEARCH_HOURS = 24
 
 
 def item_id(value):
@@ -38,7 +39,11 @@ def estimate(raw, snapshot, when=None):
     when = when or dt.datetime.now(dt.timezone.utc)
     try: age = (when-dt.datetime.fromisoformat(snapshot["observed_at"])).total_seconds()/3600
     except (KeyError, ValueError, TypeError): return None
-    if snapshot.get("kind") != "active_ask" or not 0 <= age < 6: return None
+    # Fresh (<6h) observations can be supported prices. Older real observations (6-24h) are
+    # attached only as a STALE research model: publication denies them (stale_or_future_estimate),
+    # they are never exact_priced, never posted as a supported price and never a buy signal.
+    if snapshot.get("kind") != "active_ask" or not 0 <= age < STALE_RESEARCH_HOURS: return None
+    stale_research = age >= 6
     acquisition_urls = [raw.get(k) for k in ("url", "retailer_url", "acquisition_url")] + list(raw.get("acquisition_urls") or [])
     urls = {canon(v) for v in acquisition_urls if v}
     ids = {item_id(v) for v in acquisition_urls + [raw.get("ebay_item_id")] if item_id(v)}
@@ -137,6 +142,13 @@ def estimate(raw, snapshot, when=None):
     rb=robust.assess([o["listed_total"] for o in offers])
     model["robust"]=rb
     model["est_sell_robust"]=rb["est_sell"]
+    if stale_research:
+        model["stale_research_only"]=True
+        model["observation_age_hours"]=round(age,1)
+        model["estimated_opportunity"]=False
+        model["worth_reviewing"]=False
+        model["signal"]="STALE RESEARCH MODEL — comps older than 6h, NOT a supported price"
+        model["checks"].insert(0,f"Comparator snapshot is {age:.1f}h old (supported prices need <6h); research only")
     if category=='fragrance':
         from .transport import scenario
         sc=scenario(raw,target,when)

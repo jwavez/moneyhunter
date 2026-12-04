@@ -209,6 +209,15 @@ def run_scan():
     watch_health = market.enrich(above, raws, operational, budget=2, lane="asking-watch")
     ask_health['above_budget_research'] = watch_health
     ask_health['errors'] += watch_health['errors']
+    # Adaptive coverage lane: spends only the unused share of the shared 800/day Browse cap
+    # (see coverage_budget). Refreshes stale/absent comps for current review-queue identities,
+    # fair across categories, oldest/never-queried first, lower buy price first.
+    from . import coverage_budget
+    coverage_extra = coverage_budget.adaptive_asking_budget(operational, when)
+    coverage_health = market.enrich(review, raws, operational, budget=coverage_extra, lane='asking-coverage')
+    coverage_health['adaptive_budget'] = coverage_extra
+    ask_health['coverage_research'] = coverage_health
+    ask_health['queries'] += coverage_health['queries']; ask_health['errors'] += coverage_health['errors']
     errors.extend(ask_health["errors"])
     # Option B: grant deferred getItem slots after all enrich lanes collected demand.
     from . import details as _details

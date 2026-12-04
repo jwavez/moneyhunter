@@ -14,8 +14,8 @@ SLOT_EVENTS=[]
 ENRICH_GROUPS=[]
 
 # Primary rotation order for Option B refined. Fragrance is Phase-3 leftover only.
-PRIMARY_ROTATION=('tools','trainers','tech')
-LEFTOVER_ROTATION=('fragrance','lego','gaming','other')
+PRIMARY_ROTATION=('tools','trainers','tech','fragrance')
+LEFTOVER_ROTATION=('lego','gaming','other')
 TOOL_SLOTS_RESERVED_DEFAULT=2
 
 def reset_slot_log():
@@ -131,7 +131,7 @@ def plan_slot_grants(demands, limit=None, tool_floor=None, non_tool_floor=None):
     non_tool_granted = 0
     while remaining > 0 and non_tool_granted < non_tool_floor:
         progressed = False
-        for cat in ('trainers', 'tech'):
+        for cat in ('trainers', 'tech', 'fragrance'):
             if non_tool_granted >= non_tool_floor or remaining <= 0:
                 break
             if take(cat):
