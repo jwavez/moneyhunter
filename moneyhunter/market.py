@@ -90,6 +90,47 @@ def canonical_game(title):
     return ' '.join(t.split())
 
 
+CONTROLLER_COLOURS = ('midnight black', 'starlight blue', 'galactic purple', 'cosmic red', 'nova pink', 'grey camouflage',
+                      'gray camouflage', 'volcanic red', 'chroma indigo', 'chroma pearl', 'chroma teal', 'sterling silver',
+                      'white', 'black', 'pink', 'purple', 'red', 'blue', 'green', 'grey', 'gray', 'silver', 'camo', 'camouflage')
+CONTROLLER_THIRD_PARTY = ('powera', 'hori', 'gamrombo', 'turtle beach', 'pdp', 'nacon', '8bitdo', 'thrustmaster', 'victrix',
+                          'charging', 'charger', 'dock', 'station', 'case', 'skin', 'cover', 'holder', 'stand', 'grip',
+                          'thumbstick', 'thumb stick', 'shell', 'replacement', 'edge', 'limited edition', 'special edition',
+                          'bundle', 'with game')
+
+
+def _is_controller_identity(ident):
+    m = (getattr(ident, 'match', '') or '').lower()
+    return m.startswith('playstation dualsense wireless controller') or m.startswith('xbox wireless controller')
+
+
+def _controller_identity(title):
+    """Official first-party DualSense (PS5) / Xbox Wireless Controller with ONE stated colour.
+
+    Controllers were excluded from gaming identities entirely; official controllers with a
+    pinned colour are exact products. Third-party pads, accessories, Edge and special editions
+    stay unsupported. Research identity only; robust comp rules still apply.
+    """
+    t = M.norm(title)
+    if M.has(t, *CONTROLLER_THIRD_PARTY) or M.has(t, *M.CONDITION, *M.BUNDLE) or re.search(r'\bgrade\b', t):
+        return None
+    if M.has(t, 'dualsense'):
+        family, platform = 'playstation dualsense wireless controller', 'ps5'
+    elif M.has(t, 'xbox wireless controller') or (M.has(t, 'xbox') and M.has(t, 'controller')):
+        family, platform = 'xbox wireless controller', ''
+    else:
+        return None
+    colours = [c for c in CONTROLLER_COLOURS if M.has(t, c)]
+    # Drop colours contained in a longer colour phrase ("black" inside "midnight black").
+    colours = [c for c in colours if not any(c != o and c in o for o in colours)]
+    if len(colours) != 1:
+        return None
+    colour = colours[0].replace('gray', 'grey')
+    query = ' '.join(x for x in (family, colour, platform) if x)
+    c = SimpleNamespace(match=query, category='gaming', identity={'condition': 'new'}, name_terms=[])
+    return c
+
+
 def identity(raw):
     """Bounded, title-derived research identities, not human-reviewed product facts."""
     from . import product_format as PF
@@ -138,9 +179,10 @@ def identity(raw):
         # one non-platform title word plus exactly one console platform is enough.
         name_words = [w for w in query.split() if w not in PLATFORM_WORDS and not (w == "2" and "switch" in query.split())]
         if len(platforms) != 1 or platforms[0] == "pc" or len(name_words) < 1 or len(query) > 100:
-            return None
+            return _controller_identity(title)
         if M.has(t, *GAMING_NOT_GAME) or len(re.findall(r"\b(?:ps[45]|xbox|switch)\b", M.norm(title))) > 1 and "/" in title:
-            return None
+            # Official first-party controllers with one stated colour are exact products.
+            return _controller_identity(title)
         if M.has(M.norm(query), "german", "french", "spanish", "italian", "japanese", "sold", "jumper", "jumpers", "disc very good", "very good disc", "grade"):
             return None
     elif cat == 'tech':
@@ -164,6 +206,9 @@ def matches(title, ident):
         return coverage.matches(title, ident)
     if hasattr(ident,"variant"): return variants.matches(title,ident)
     t = M.norm(title)
+    if ident.category=='gaming' and _is_controller_identity(ident):
+        comp = _controller_identity(title)
+        return comp is not None and comp.match == ident.match
     if ident.category=='gaming':
         wanted=canonical_game(ident.match)
         if canonical_game(title)!=wanted:return False
@@ -295,7 +340,7 @@ def _fresh_snapshot(snapshot, when):
     return snapshot.get("kind") == "active_ask" and 0 <= hours < TTL_HOURS
 
 
-def freshest_same_query(cache, key, ident, when):
+def freshest_same_query(cache, key, ident, when, max_hours=None):
     """Reuse a fresh snapshot of the same LEGO set stored under another name-term fingerprint.
 
     The Browse query is "LEGO <set number>" for every fingerprint, so the observations are the
@@ -306,8 +351,16 @@ def freshest_same_query(cache, key, ident, when):
     for other, snap in cache.items():
         if other == key or not other.startswith(prefix) or not isinstance(snap, dict):
             continue
-        if not _fresh_snapshot(snap, when) or not snap.get("offers"):
-            continue
+        if max_hours is None:
+            if not _fresh_snapshot(snap, when) or not snap.get("offers"):
+                continue
+        else:
+            try:
+                hours = (when - dt.datetime.fromisoformat(snap["observed_at"])).total_seconds() / 3600
+            except (KeyError, TypeError, ValueError):
+                continue
+            if snap.get("kind") != "active_ask" or not 0 <= hours < max_hours or not snap.get("offers"):
+                continue
         if best is None or snap["observed_at"] > best["observed_at"]:
             best = snap
     return best
@@ -333,14 +386,22 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
         except (KeyError, TypeError, ValueError): return float("inf")
     rotation=state.setdefault('research_rotation',{})
     ordered=research_budget.fair_order(pending.items(),lambda kv:kv[1][0].category,
-        lambda kv:(-int(any(by_url.get(r['url'],{}).get('source')!='ebay_browse' for r in kv[1][1])),-age(cache.get(kv[0],{})),-max(r.get('priority',0) for r in kv[1][1]),kv[0]),rotation.get(lane,0))
+        lambda kv:(-int(any(by_url.get(r['url'],{}).get('source')!='ebay_browse' for r in kv[1][1])),-age(cache.get(kv[0],{})),-max(r.get('priority',0) for r in kv[1][1]),
+                   min((r.get('item_price') for r in kv[1][1] if isinstance(r.get('item_price'),(int,float))),default=1e9),kv[0]),rotation.get(lane,0))
     for k, (ident, rows) in ordered:
         snapshot = cache.get(k, {})
-        if ident.category == 'lego' and not _fresh_snapshot(snapshot, when):
+        if ident.category in ('lego', 'gaming') and not _fresh_snapshot(snapshot, when):
             sibling = freshest_same_query(cache, k, ident, when)
             if sibling is not None:
                 snapshot = sibling
                 health['sibling_cache_reuse'] = health.get('sibling_cache_reuse', 0) + 1
+        if ident.category in ('lego', 'gaming') and not _fresh_snapshot(snapshot, when):
+            # No fresh snapshot anywhere: reuse the newest real same-query sibling within the
+            # stale research window (research-only; publication still requires <6h).
+            sibling = freshest_same_query(cache, k, ident, when, max_hours=asking_stale_hours())
+            if sibling is not None and (not snapshot.get('offers') or sibling['observed_at'] > snapshot.get('observed_at', '')):
+                snapshot = sibling
+                health['sibling_stale_reuse'] = health.get('sibling_stale_reuse', 0) + 1
         checked = revalidate(snapshot, ident, when)
         if checked is not snapshot: cache[k] = checked; snapshot = checked
         hours = age(snapshot)
@@ -385,5 +446,19 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
                 c["ask_context"] = {**details.for_acquisition(snapshot,by_url.get(c["url"],{}),ident,state,when),"query_aliases":sorted({by_url[r["url"]]["title"] for r in rows})}
                 c["ask_status"] = snapshot["status"]
                 if snapshot["sample_count"]: health["candidates_with_samples"] += 1
+        elif (snapshot.get("kind") == "active_ask" and snapshot.get("offers")
+              and TTL_HOURS <= hours < asking_stale_hours() and not newer_acquisition):
+            # Real but older observations: research-only model (publication denies stale estimates).
+            for c in rows:
+                if not c.get("ask_context"):
+                    c["ask_context"] = {**snapshot, "query_aliases": sorted({by_url[r["url"]]["title"] for r in rows if r["url"] in by_url}),
+                                        "stale_research_only": True}
+                    c["ask_status"] = "stale_research_" + str(snapshot.get("status"))
+                    health["stale_research_attached"] = health.get("stale_research_attached", 0) + 1
     if health["errors"] and health["status"] == "ready": health["status"] = "partial_failure"
     return health
+
+
+def asking_stale_hours():
+    from . import asking
+    return asking.STALE_RESEARCH_HOURS

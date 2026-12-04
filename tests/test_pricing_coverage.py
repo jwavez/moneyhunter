@@ -34,7 +34,7 @@ class TrainerCoverage(unittest.TestCase):
     def test_brand_model_without_style_code(self):
         i = coverage.identity({'title': "Nike Men’s Revolution 8 Running Shoes, Sizes 6-12 in Navy", 'category': 'trainers'})
         self.assertIsNotNone(i)
-        self.assertEqual(i.variant['model'], 'revolution 8')
+        self.assertEqual(i.variant['model'], 'revolution8')  # 'revolution 8' == 'revolution8' (spacing normalised)
         self.assertEqual(i.variant['department'], 'men')
 
     def test_clothing_kids_and_roundups_rejected(self):

@@ -53,8 +53,15 @@ class MandatoryPrice(unittest.TestCase):
   self.assertTrue(kit is None or (getattr(kit,'coverage',False) and kit.variant['contents']=='kit with battery' and market.cache_key(kit)!=market.cache_key(dub185)))
   # DUB186Z is a different blower model: only a separate coverage identity, never DUB185Z.
   self.assertTrue(other is None or (getattr(other,'coverage',False) and market.cache_key(other)!=market.cache_key(dub185)))
-  for t in ("Makita DUB185Z 12V Blower","Makita DUB185Z housing only","DeWalt DCF887D2 Kit","DeWalt DT7500-QZ Bit Holder","DeWalt DCF887N 18V Bare Tool + Case","DeWalt DCF887N 18V Bare + 12 inch Tool Bag"):
+  for t in ("Makita DUB185Z 12V Blower","Makita DUB185Z housing only","DeWalt DT7500-QZ Bit Holder","DeWalt DCF887N 18V Bare Tool + Case","DeWalt DCF887N 18V Bare + 12 inch Tool Bag"):
    self.assertIsNone(market.identity({"title":t,"category":"tools"}),t)
+  # DeWalt kit suffix codes (D2/P2/T2) are kits with batteries: a separate coverage identity,
+  # never the bare DCF887N identity.
+  d2=market.identity({"title":"DeWalt DCF887D2 Kit","category":"tools"})
+  bare=market.identity({"title":"DeWalt DCF887N 18V Impact Driver Body Only","category":"tools"})
+  self.assertTrue(d2 is not None and getattr(d2,'coverage',False) and d2.variant['contents']=='kit with battery')
+  self.assertNotEqual(market.cache_key(d2),market.cache_key(bare))
+  self.assertFalse(market.matches("DeWalt DCF887D2 Kit",bare))
 
  def test_tool_battery_aspects_preserve_not_included_but_reject_yes(self):
   from moneyhunter import details

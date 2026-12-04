@@ -146,6 +146,51 @@ def _counts(rows, cats=None):
             "unpriced": len(sel) - len(priced) - len(models)}
 
 
+def research_model_rows(rows, cats=None):
+    """research_model_only rows with a robust P30 estimate (>=5 matched sellers, tight IQR).
+
+    Shown in category digests as RESEARCH ONLY: never a supported price, never CHECK/BUY.
+    """
+    out, seen_urls = [], set()
+    for r in rows:
+        url = r.get("url")
+        if not url or url in seen_urls or (cats is not None and r.get("category") not in cats):
+            continue
+        m = r.get("ask_estimate") or {}
+        rb = m.get("robust") or {}
+        if not m or publication.allowed(r) or not rb.get("robust_ok"):
+            continue
+        if not isinstance(rb.get("est_sell"), (int, float)):
+            continue
+        seen_urls.add(url)
+        out.append(r)
+    return out
+
+
+def research_line(row):
+    m = row.get("ask_estimate") or {}
+    rb = m.get("robust") or {}
+    est = rb.get("est_sell")
+    buy = buy_price(row)
+    buy_txt = f"£{buy:.2f}" if buy is not None else "unknown"
+    why = (row.get("publication_proof") or {}).get("reason")
+    if m.get("stale_research_only"):
+        why = f"comps {m.get('observation_age_hours', '?')}h old (>6h)"
+    label_txt = "RESEARCH ONLY — fragrance cannot create a buy signal" if row.get("category") == "fragrance" else \
+        "RESEARCH ONLY — not a supported price" + (f" ({why})" if why else "")
+    net = _net_at(row, est)
+    net_txt = f" · net {('+' if net >= 0 else '−')}£{abs(net):.2f} after eBay fees/postage/packaging/returns" if net is not None else ""
+    return (f"• [{(row.get('title') or '')[:70]}]({row['url']}) · buy {buy_txt} at {row.get('merchant') or 'retailer'} · "
+            f"research est. sell £{est:.2f} (P30 of {rb.get('comp_count', '?')} matched NEW UK asks; "
+            f"range £{rb.get('low', 0):.2f}–£{rb.get('high', 0):.2f}){net_txt} · {label_txt}")
+
+
+def _research_rank(row):
+    rb = (row.get("ask_estimate") or {}).get("robust") or {}
+    net = _net_at(row, rb.get("est_sell"))
+    return -(net if isinstance(net, (int, float)) else -1e9)
+
+
 def _footer():
     return {"text": "MONEYHUNTER · daily digest · supported competitor asks are not sold prices · estimates only, not advice"}
 
@@ -159,16 +204,22 @@ def category_embed(channel, rows):
     head = f"{CHANNEL_LABEL[channel]} · daily digest · {day}"
     summary = (f"Scanned {c['offers']} {CHANNEL_LABEL[channel]} offers · {c['priced']} with a supported resale price · "
                f"{c['research_model_only']} research-model only · {c['unpriced']} unpriced (held in background research, not shown).")
+    research = sorted(research_model_rows(rows, cats), key=_research_rank)[:3]
+    research_block = ""
+    if research:
+        research_block = ("\n\nResearch-model estimates (robust P30 of matched NEW UK asks; NOT supported prices, "
+                          "NOT buy signals):\n" + "\n".join(research_line(r) for r in research))
     if top:
         desc = ("Best priced prospects today. These are supported research prices, NOT buy signals unless marked CHECK.\n\n"
-                + "\n".join(line(r) for r in top) + "\n\n" + summary)
+                + "\n".join(line(r) for r in top) + research_block + "\n\n" + summary)
     else:
-        desc = ("No qualifying priced deals today for this channel.\n\n" + summary +
-                "\nA supported resale price needs 3+ independent UK NEW eBay sellers with known delivery. "
+        desc = ("No qualifying priced deals today for this channel." + research_block + "\n\n" + summary +
+                "\nA supported resale price needs 5+ independent UK NEW eBay sellers with known delivery. "
                 "No price is invented to fill this channel.")
-    e = {"title": head, "color": 0x3B82F6 if top else 0x64748B, "description": desc[:4000], "footer": _footer()}
+    e = {"title": head, "color": 0x3B82F6 if (top or research) else 0x64748B, "description": desc[:4000], "footer": _footer()}
     if top:
         e["_mh_product_rows"] = top
+    e["_mh_research_rows"] = research
     return e, top
 
 
@@ -242,6 +293,20 @@ def _item(row):
             "pricing_label": "exact_priced"}
 
 
+def _research_item(row):
+    m = row.get("ask_estimate") or {}
+    rb = m.get("robust") or {}
+    return {"title": row.get("title"), "url": row.get("url"), "category": row.get("category"),
+            "merchant": row.get("merchant"), "buy_price": buy_price(row),
+            "research_est_sell_p30": rb.get("est_sell"), "robust_comps": rb.get("comp_count"),
+            "comp_range": [rb.get("low"), rb.get("high")], "iqr_ratio": rb.get("iqr_ratio"),
+            "stale_research_only": bool(m.get("stale_research_only")),
+            "observation_age_hours": m.get("observation_age_hours"),
+            "net_at_p30": _net_at(row, rb.get("est_sell")),
+            "not_supported_reason": (row.get("publication_proof") or {}).get("reason"),
+            "pricing_label": "research_model_only"}
+
+
 def lego_cards(items, card_fn, limit=3):
     """Individual LEGO cards so each carries its verified product image (image gate stays)."""
     cards = []
@@ -281,7 +346,8 @@ def post_daily(rows, seen, send, ok, dry=False, now=None, card_fn=None):
             embeds += lego_cards(items, card_fn)
         entry = {"items": [_item(r) for r in items], "count": len(items),
                  "title": embed.get("title"), "description": embed.get("description"),
-                 "lego_image_cards": len(embeds) - 1}
+                 "lego_image_cards": len(embeds) - 1,
+                 "research_model_items": [_research_item(r) for r in embed.get("_mh_research_rows", [])]}
         if key in seen:
             entry["status"] = "already_posted_today"
             report["channels"][ch] = entry
