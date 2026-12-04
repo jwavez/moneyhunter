@@ -31,7 +31,13 @@ NON_GENUINE = ("for dewalt", "for makita", "fit for", "fits", "compatible", "20v
 TOOL_EXTRAS = ("bit set", "bit holder", "tool bag", "bag", "set", "drills", "toughsystem", "with case", "in case", "impact driver with", "with")
 PLATFORMS = ("ps4", "ps5", "xbox", "switch", "pc", "xbox one", "series x")
 
+LOYALTY_POINTS = re.compile(r"(?<![a-z0-9])\d+\s?x\s+(?:nectar|clubcard|more|advantage|boots|costa)(?: card)? points?(?![a-z])", re.I)
+
+DIMENSIONS = re.compile(r"(?<![a-z0-9])\d+(?:\.\d+)?\s?x\s?\d+(?:\.\d+)?(?:\s?x\s?\d+(?:\.\d+)?)?\s?(?:mm|cm|m)\b", re.I)
+
 def _multipack(t):
+    t = LOYALTY_POINTS.sub(" ", t)   # "2x Nectar Points" is a loyalty reward, not a multipack
+    t = DIMENSIONS.sub(" ", t)       # "553 x 320 x 312mm" is a size, not a multipack
     t = re.sub(r"(?<![a-z0-9])\d{3,4}\s?(pcs|pc|pieces|piece)(?![a-z0-9])", " ", t)   # LEGO piece counts are not multipacks
     return re.search(r"(?<![a-z0-9])(\d+)\s?x(?![a-z0-9])|(?<![a-z0-9])x\s?(\d+)(?![a-z0-9])|(?<![a-z0-9])\d+\s?(pack|pk|pcs|pairs)(?![a-z0-9])", t)
 

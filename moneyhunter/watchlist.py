@@ -12,6 +12,9 @@ def ident(snapshot):
     i=SimpleNamespace(category=cat,match=query,identity=fields,name_terms=snapshot.get('name_terms',[]))
     variant={k:v for k,v in fields.items() if k!='condition'}
     if cat in ('tech','fragrance','trainers','tools') and variant:i.variant=variant
+    if fields.get('coverage'):
+        i.coverage=True
+        i.variant={k:v for k,v in variant.items() if k!='coverage'}
     return i
 
 def hours(ts,when):

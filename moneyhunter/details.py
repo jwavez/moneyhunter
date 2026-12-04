@@ -419,7 +419,12 @@ def assess(data,offer,ident,when):
     shipping=[market.money(a.get('shippingCost')) for a in data.get('shippingOptions',[]) if a.get('shippingCostType')=='FIXED']
     shipping=[n for n in shipping if n is not None]
     out['fixed_shipping']=min(shipping) if shipping else None
-    if not shipping:
+    if not shipping and isinstance(offer.get('shipping'),(int,float)) and not isinstance(offer.get('shipping'),bool) and offer['shipping']>=0:
+        # getItem often omits shippingOptions. The Browse search summary for this same item id
+        # already supplied a FIXED shipping cost, so delivered price is known from that observation.
+        out['fixed_shipping']=offer['shipping']
+        out['shipping_basis']='Browse search summary fixed shipping for the same item (getItem omitted shippingOptions)'
+    elif not shipping:
         missing.append(_fail(sub_checks,SUB_SHIP_UNKNOWN,'fixed detail shipping not supplied',expected='FIXED shippingCost',observed=None))
     elif abs(min(shipping)-offer['shipping'])>.01:
         bad.append(_fail(sub_checks,SUB_SHIP_MISMATCH,'delivered price changed',expected=offer['shipping'],observed=min(shipping)))
