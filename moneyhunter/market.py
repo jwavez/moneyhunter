@@ -168,6 +168,10 @@ def identity(raw):
         # the listed price is a spend threshold, not the set's price.
         if re.search(r"\bfree\b.*\b(?:lego|sets?)\b.*\bspend", title, re.I) or re.search(r"\bwhen (?:you )?spend(?:ing)?\b", title, re.I):
             return None
+        # "Assortment e.g. <one set>" offers list one of several sets at one price; which set is
+        # shipped is not verified, so it is not an exact set identity.
+        if re.search(r"\bassort(?:ment|ed)\b", title, re.I):
+            return None
         name_terms = lego_terms(title)
         if not name_terms: return None   # bare set number without a product-name anchor stays unsupported
         ids = set(re.findall(r"(?<!\d)\d{5,6}(?!\d)", title))
