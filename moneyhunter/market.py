@@ -266,6 +266,7 @@ _LEGO_COMPONENT = re.compile(
     r"\bmini ?figures?\b(?!\s*(?:building|construction)\s+(?:toy|set|playset))"   # "Mini figures Only", "Mini Figure Super Battle Droid"
     r"|\b(?:figure|figures|fig)\s+only\b|\bonly\b.*\bno figures\b|\bno figures\b"
     r"|\bno box\b|\bmini wig\b|\bwig\b|\bvisors?\b|\brangefinders?\b|\bprinted tile\b"
+    r"|\bmini clothing\b|\bminifig(?:ure)? (?:clothing|accessories|accessory|parts?)\b|\blego genuine \d{6,7}\b"
     r"|\bsw\d{3,4}[a-z]?\b"                                                     # minifigure catalogue codes (SW1321)
     r"|\b\d+x\d+\s+(?:printed\s+)?(?:tile|plate|brick)\b",
     re.I)
