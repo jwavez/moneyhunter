@@ -84,7 +84,7 @@ class FullFlow(unittest.TestCase):
             self.assertTrue(cli.LAST_REVIEW[0]["ask_estimate"]["estimated_opportunity"])
             with patch.object(hotukdeals,"live_status",return_value="live"),patch.object(hub,"send",return_value=204) as send,patch.object(hub,"read_prices",return_value={}),patch.object(hub,"price_drops",return_value=([],{})):
                 hub.route([raw],graded,stats,[],set(),dry=True,max_cards=1)
-                calls=[c.args[0] for c in send.call_args_list]
+                calls=[c.args[0] for c in send.call_args_list if not any(e.get("_mh_daily_digest") for e in c.args[1])]
                 self.assertIn("opportunities",calls)
                 self.assertNotIn("buy-now",calls);self.assertNotIn("fast-movers",calls)
                 card=next(c.args[1][0] for c in send.call_args_list if c.args[0]=="opportunities")

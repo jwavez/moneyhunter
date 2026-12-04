@@ -23,4 +23,19 @@ jobs:
           MONEYHUNTER_WEBHOOKS: ${{ secrets.MONEYHUNTER_WEBHOOKS }}
         run: |
           git fetch origin state --depth 1 && git show origin/state:deals.json > /tmp/deals.json
-          python -m moneyhunter.cli digest --deals /tmp/deals.json
+          # The scan cadence posts the once-per-UK-day channel digests and records
+          # daily:<UK date>:research-watch in seen.json. Skip this legacy digest when that
+          # already happened today, so #research-watch does not get two daily digests.
+          if git show origin/state:seen.json > /tmp/seen.json 2>/dev/null && python - <<'PY'
+          import json, sys, datetime as dt
+          from zoneinfo import ZoneInfo
+          seen = json.load(open('/tmp/seen.json'))
+          keys = seen if isinstance(seen, list) else seen.get('keys', [])
+          key = 'daily:' + dt.datetime.now(ZoneInfo('Europe/London')).date().isoformat() + ':research-watch'
+          sys.exit(0 if key in keys else 1)
+          PY
+          then
+            echo "Daily research-watch digest already posted by the scan today; skipping legacy digest."
+          else
+            python -m moneyhunter.cli digest --deals /tmp/deals.json
+          fi

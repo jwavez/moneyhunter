@@ -323,7 +323,8 @@ class ReviewedPricing(EvidenceHelpers, unittest.TestCase):
         b=raw(); b.update(heat=126,inbound_delivery=None,url=a["url"]+"-other",category="gaming")
         with patch.object(hub,"send",return_value=204) as send,patch.object(hotukdeals,"live_status",return_value="unknown"),patch.object(hub,"price_drops",return_value=([],{})),patch.object(hub,"read_prices",return_value={}):
             hub.route([a,b],[],{"A":1,"B":0,"errors":[],"scanned":1,"priced":0,"unpriced":1,"affordable":0,"R":0},[],set(),dry=True)
-            self.assertFalse(any(c.args[0]=="trending" for c in send.call_args_list))
+            per_scan=[c for c in send.call_args_list if not any(e.get("_mh_daily_digest") for e in c.args[1])]
+            self.assertFalse(any(c.args[0]=="trending" for c in per_scan))
             self.assertNotIn(a["title"],hub.market_pulse([a,b],{}))
 
 if __name__ == "__main__": unittest.main()
