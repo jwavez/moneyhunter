@@ -17,21 +17,57 @@ from .scanners import ebay
 from . import variants, research_budget
 
 TTL_HOURS = 6
+GAMING_NOT_GAME = ("controller", "controllers", "joy con", "joy-con", "psvr2", "jumper", "jumpers", "knitted", "t shirt", "hoodie", "mug", "charging dock", "charging station",
+                  "hdmi", "cable", "headset", "controller holder", "stand", "case", "skin")
+PLATFORM_WORDS = {"ps4", "ps5", "xbox", "series", "x", "s", "nintendo", "switch", "pc",
+                  "game", "games", "console", "new", "sealed", "playstation", "video"}
 CALL_BUDGET = 12
 # Set numbers also occur on instruction sheets, stickers and individual components.
 # Name anchors reduce that ambiguity; they are research filters, never sold evidence.
 LEGO_NOISE = set("lego new sealed brand boxed box genuine original official complete set sets building build toy toys free delivery click collect c code voucher discount checkout at and the of with inc incl includes including star wars technic ideas speed champions smart play super car pokemon".split())
 
 
+def _whole_set_named_minifigure(title, ident):
+    """True when a 'minifigure' listing is the boxed set: same single set number and set evidence."""
+    t = M.norm(title)
+    want = set(re.findall(r"(?<!\d)\d{5,6}(?!\d)", getattr(ident, "match", "")))
+    got = set(re.findall(r"(?<!\d)\d{5,6}(?!\d)", t))
+    if not want or got != want:
+        return False
+    if re.search(r"\b(?:from|out of)\s+(?:(?:the|a|lego)\s+)*(?:(?:set|sets)\s+)?\d{5,6}\b", t):
+        return False
+    if M.has(t, "only", "loose", "single minifigure", "individual"):
+        return False
+    included = re.search(r"(?:\+|&|\band\b|\bincl\b|\bincludes\b|\bwith\b)\s+(?:[a-z0-9]+\s+){0,3}minifig", t)
+    named_product = re.search(r"minifigures?\s+(?:vending|building|display set)|(?:up scaled|brick built|buildable)\s+(?:[a-z0-9]+\s+){0,3}minifigures?", t)
+    pieces = re.search(r"(?<![a-z0-9])\d{2,5}\s?(?:pcs|pieces|piece)\b", t)
+    return bool(included or named_product or pieces)
+
+
+def _join_hyphen_models(text):
+    """Hyphenated model names (AT-AT, X-Wing) are product anchors, not the preposition "at"."""
+    return re.sub(r"\b([A-Za-z]{1,3})-([A-Za-z]{1,4})\b", lambda m: m.group(1) + m.group(2) if m.group(1).lower() in ("at", "x") or m.group(2).lower() == "at" else m.group(0), text)
+
+
 def lego_terms(title):
     text = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()
+    text = _join_hyphen_models(text)
     return sorted({w for w in M.norm(text).split() if w not in LEGO_NOISE and
                    not re.fullmatch(r"\d{5,6}", w) and len(w) > 1})
 
 
+def coverage_mark():
+    from . import coverage
+    return coverage.COVERAGE_MARK
+
+
 def cache_key(ident):
     # A contradictory name attached to the same numeric SKU cannot inherit context.
-    fingerprint = hashlib.sha256(json.dumps(getattr(ident, "variant", getattr(ident, "name_terms", [])),sort_keys=True).encode()).hexdigest()[:12]
+    basis = getattr(ident, "variant", getattr(ident, "name_terms", []))
+    if getattr(ident, "coverage", False):
+        # Separate namespace: coverage identities never inherit reviewed-whitelist snapshots.
+        basis = {"coverage": coverage_mark(), "variant": basis}
+    fingerprint = hashlib.sha256(json.dumps(basis,sort_keys=True).encode()).hexdigest()[:12]
     return "browse-asks-v5:" + ident.category + ":" + ident.match.lower() + ":" + fingerprint
 
 
@@ -39,6 +75,10 @@ def canonical_game(title):
     t=re.split(r"\s(?:@|at)\s|\s+with code|\s+w/",title,maxsplit=1,flags=re.I)[0]
     t=re.sub(r"[£]\s?\d+(?:\.\d{1,2})?",'',t)
     t=re.sub(r"\b(?:brand new(?: and)? sealed|new and sealed|brand new|new sealed|physical copy|in stock)\b|free (?:shipping|delivery|c&c|click (?:and|&) collect|p\s*&\s*p)",'',t,flags=re.I)
+    # Seller/retailer and loyalty tails are offer metadata, not part of the game identity.
+    t=re.split(r"\s*[-–|,(]?\s*\b(?:sold\s*(?:&|and)?\s*(?:shipped\s*)?by|shipped by|dispatched by)\b",t,maxsplit=1,flags=re.I)[0]
+    t=re.sub(r"\s\+\s*(?:free\b.*)?$", "", t, flags=re.I)
+    t=re.sub(r"\b\d+\s?x\s+(?:nectar|clubcard)\s+points?\b|\bmembers? price\b|\bphysical (?:disc|media)\b|\busing code\b|\bc&c\b",' ',t,flags=re.I)
     t=M.norm(t)
     t=re.sub(r'\bplaystation ([45])\b',r'ps\1',t)
     # Descriptor adjacent to a platform, never an arbitrary word in the game name.
@@ -57,19 +97,32 @@ def identity(raw):
     raw=PF.normalize(raw)
     title, cat = raw.get("title", ""), raw.get("category")
     t = M.norm(title)
-    if M.has(t, *M.CONDITION, *M.BUNDLE, *M.PREORDER, "digital", "download", "code in a box", "dlc", "compatible", "replica", "moc") or M._multipack(t):
+    if M.has(t, *M.CONDITION, *M.BUNDLE, *M.PREORDER, "digital", "download", "code in a box", "dlc", "compatible", "replica", "moc"):
+        return None
+    if M._multipack(t):
+        # Tool battery multipacks ("2 x DeWalt DCB182") are their own quantity-specific coverage identity.
+        from . import coverage as _cov
+        if cat == 'tools':
+            covered = _cov.identity(raw)
+            if covered and covered.variant.get('quantity', 1) > 1:
+                return covered
         return None
     if cat == 'gaming' and M.has(t,'key','keycode','activation','steam','account','digital code','cd key','download code'):
         return None  # actual first live acquisition probe surfaced an Xbox digital key
     extra = variants.identity(raw)
     if extra: return extra
+    # Coverage identities widen trainers/tech/tools/fragrance research beyond the reviewed
+    # whitelists; they only apply when the reviewed parser found nothing.
+    from . import coverage
+    covered = coverage.identity(raw)
+    if covered: return covered
     # A structured model rejected for ambiguous colour/condition must not fall back
     # to the older less-specific model matcher (e.g. Pink OR Black XM5).
     if cat=='tech' and re.search(r'\b(?:wh[ -]?(?:ch[ -]?520|1000xm[45])|wf[ -]?c[ -]?(?:510|710n))\b',title,re.I):return None
     name_terms = []
     if cat == "lego":
         name_terms = lego_terms(title)
-        if not name_terms: return None
+        if not name_terms: return None   # bare set number without a product-name anchor stays unsupported
         ids = set(re.findall(r"(?<!\d)\d{5,6}(?!\d)", title))
         if len(ids) != 1 or not M.has(t, "lego"): return None
         set_number=next(iter(ids))
@@ -81,7 +134,14 @@ def identity(raw):
         # rather than over-aggressively deleting words from the actual game name.
         query = canonical_game(title)
         platforms = [p for p in ("ps4", "ps5", "xbox", "switch", "pc") if M.has(M.norm(query), p)]
-        if len(platforms) != 1 or platforms[0] == "pc" or len(query.split()) < 4 or len(query) > 100:
+        # Short game names ("Dead Space PS5", "ASTRO BOT PS5") are exact identities too:
+        # one non-platform title word plus exactly one console platform is enough.
+        name_words = [w for w in query.split() if w not in PLATFORM_WORDS and not (w == "2" and "switch" in query.split())]
+        if len(platforms) != 1 or platforms[0] == "pc" or len(name_words) < 1 or len(query) > 100:
+            return None
+        if M.has(t, *GAMING_NOT_GAME) or len(re.findall(r"\b(?:ps[45]|xbox|switch)\b", M.norm(title))) > 1 and "/" in title:
+            return None
+        if M.has(M.norm(query), "german", "french", "spanish", "italian", "japanese", "sold", "jumper", "jumpers", "disc very good", "very good disc", "grade"):
             return None
     elif cat == 'tech':
         # Deliberately narrow exact model + explicit colour, never a generic headphone search.
@@ -99,13 +159,17 @@ def identity(raw):
 def matches(title, ident):
     from . import product_format as PF
     if PF.reason({'title':title}):return False
+    if getattr(ident, "coverage", False):
+        from . import coverage
+        return coverage.matches(title, ident)
     if hasattr(ident,"variant"): return variants.matches(title,ident)
     t = M.norm(title)
     if ident.category=='gaming':
         wanted=canonical_game(ident.match)
         if canonical_game(title)!=wanted:return False
         checked=SimpleNamespace(match=wanted,category=ident.category,identity=ident.identity)
-        return M.check(title,'',checked)==''
+        # Compare guard words on the canonical form so "PlayStation 5" equals "PS5".
+        return M.check(canonical_game(title),'',checked)==''
     if ident.category == 'tech':
         wanted = re.sub(r'[^a-z0-9]', '',ident.match.lower())
         actual = re.sub(r'[^a-z0-9]', '',title.lower())
@@ -120,11 +184,22 @@ def matches(title, ident):
         # Number and franchise/name words do not make a component the whole set.
         if re.search(r"\b(?:from|out of)\s+(?:(?:the|a|lego)\s+)*(?:(?:set|sets)\s+)?\d{5,6}\b", t) or M.has(t, "taken from", "removed from"):
             return False
-        if M.has(t, "instruction", "manual", "manuals", "booklet", "booklets", "sticker", "stickers", "sheet", "sheets", "minifigure", "minifig", "minifigures", "minifigs", "parts", "spare", "replacement", "bag", "bags", "missing", "without", "incomplete", "for lego", "display stand", "display base", "display mount", "wall mount", "wall bracket", "mounting bracket", "display plinth", "acrylic", "light", "lights", "lighting", "led", "tag", "tags"):
+        # "LEGO Plate 1x4 3710 From Iron Man Mark 3 Collectors' Edition 76344": a component
+        # "from <set name> <set number>" later in the title.
+        if re.search(r"\b(?:from|out of)\b(?:\s+[a-z0-9'’]+){1,8}\s+\d{5,6}\b", t):
+            return False
+        if M.has(t, "plate", "plates", "brick", "bricks", "tile", "tiles", "piece", "slope", "wedge") and not M.has(getattr(ident, "match", "").lower() + " " + " ".join(getattr(ident, "name_terms", [])), "plate", "brick", "tile"):
+            if re.search(r"\b(?:plate|plates|brick|bricks|tile|tiles|slope|wedge)\b\s+\d+\s?x\s?\d+", t):
+                return False
+        if M.has(t, "instruction", "manual", "manuals", "booklet", "booklets", "sticker", "stickers", "sheet", "sheets", "parts", "spare", "replacement", "bag", "bags", "missing", "without", "incomplete", "for lego", "display stand", "display base", "display mount", "wall mount", "wall bracket", "mounting bracket", "display plinth", "acrylic", "light", "lights", "lighting", "led", "tag", "tags"):
+            return False
+        # Many whole sets are named "... Minifigure" (40875 Up-Scaled Mrs. Claus Minifigure) or
+        # mention an included driver minifigure. Reject only listings that sell the figure itself.
+        if M.has(t, "minifigure", "minifig", "minifigures", "minifigs") and not _whole_set_named_minifigure(title, ident):
             return False
         terms = getattr(ident, "name_terms", [])
         if terms:
-            normalized = M.norm(unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode())
+            normalized = M.norm(_join_hyphen_models(unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()))
             if sum(M.has(normalized, word) for word in terms) < min(2, len(terms)):
                 return False
     return M.check(title, "", ident) == ""
@@ -212,6 +287,32 @@ def revalidate(snapshot, ident, when):
         "status":"no_exact_shipped_samples" if not xs else "small_sample" if len(xs)<3 else "wide_spread" if spread else "indicative_only"}
 
 
+def _fresh_snapshot(snapshot, when):
+    try:
+        hours = (when - dt.datetime.fromisoformat(snapshot["observed_at"])).total_seconds() / 3600
+    except (KeyError, TypeError, ValueError):
+        return False
+    return snapshot.get("kind") == "active_ask" and 0 <= hours < TTL_HOURS
+
+
+def freshest_same_query(cache, key, ident, when):
+    """Reuse a fresh snapshot of the same LEGO set stored under another name-term fingerprint.
+
+    The Browse query is "LEGO <set number>" for every fingerprint, so the observations are the
+    same search. Offers are re-filtered with this identity's matcher by ``revalidate``.
+    """
+    prefix = "browse-asks-v5:" + ident.category + ":" + ident.match.lower() + ":"
+    best = None
+    for other, snap in cache.items():
+        if other == key or not other.startswith(prefix) or not isinstance(snap, dict):
+            continue
+        if not _fresh_snapshot(snap, when) or not snap.get("offers"):
+            continue
+        if best is None or snap["observed_at"] > best["observed_at"]:
+            best = snap
+    return best
+
+
 def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"):
     """Rotate absent/oldest research keys, reuse six-hour snapshots, never alter grades."""
     when = when or dt.datetime.now(dt.timezone.utc)
@@ -235,6 +336,11 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
         lambda kv:(-int(any(by_url.get(r['url'],{}).get('source')!='ebay_browse' for r in kv[1][1])),-age(cache.get(kv[0],{})),-max(r.get('priority',0) for r in kv[1][1]),kv[0]),rotation.get(lane,0))
     for k, (ident, rows) in ordered:
         snapshot = cache.get(k, {})
+        if ident.category == 'lego' and not _fresh_snapshot(snapshot, when):
+            sibling = freshest_same_query(cache, k, ident, when)
+            if sibling is not None:
+                snapshot = sibling
+                health['sibling_cache_reuse'] = health.get('sibling_cache_reuse', 0) + 1
         checked = revalidate(snapshot, ident, when)
         if checked is not snapshot: cache[k] = checked; snapshot = checked
         hours = age(snapshot)

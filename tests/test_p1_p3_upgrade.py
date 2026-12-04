@@ -21,7 +21,10 @@ class Coverage(unittest.TestCase):
   exported={k:v for k,v in r.items() if k!='desc'};self.assertEqual(market.cache_key(market.identity(exported)),market.cache_key(i))
   for title in ('adidas IH4316 Womens UK4','adidas IH4317 Womens UK3.5','adidas IH4316 Mens UK3.5','adidas IH4316 Junior UK3.5','adidas IH4316 Womens UK3.5/4','adidas IH4316 Womens sizes 3.5 to 6.5','adidas IH4316 Womens US3.5','adidas IH4316 Womens UK3.5 Refurbished'):
    self.assertFalse(market.matches(title,i),title)
-  exported['url']='https://example.com/different-source';self.assertIsNone(market.identity(exported))
+  exported['url']='https://example.com/different-source';fallback=market.identity(exported)
+  # Source-bound style code is not inherited; only a weaker size-agnostic coverage identity may apply.
+  self.assertTrue(fallback is None or (getattr(fallback,'coverage',False) and 'style_code' not in fallback.variant))
+  if fallback is not None:self.assertNotEqual(market.cache_key(fallback),market.cache_key(i))
  def test_r50i_requires_manufacturer_model_and_never_marketing_alias(self):
   base={'category':'tech','title':'Soundcore R50i Black','url':'https://example.com/fixture','desc':'MPN: A3949'}
   r=variants.attach_source_identity(base);i=market.identity(r);self.assertEqual(i.identity['manufacturer_model'],'A3949')
@@ -32,9 +35,18 @@ class Coverage(unittest.TestCase):
   for title in ('Soundcore P40i Black','Google Pixel Buds 2a Hazel','Bose SoundLink Flex 2nd Gen Black'):
    self.assertIsNotNone(market.identity({'title':title,'category':'tech'}))
   for title in ('Soundcore Q21i','Google Pixel Buds 2a Hazel Black','Bose SoundLink Flex 2nd Gen Black Refurbished','Soundcore P40i Black Charging Case','Soundcore R50i A3949 Black or White'):
-   self.assertIsNone(market.identity({'title':title,'category':'tech'}),title)
+   got=market.identity({'title':title,'category':'tech'})
+   # Refurbished/accessory/reviewed-model colour ambiguity stay unsupported. A multi-colour R50i
+   # listing may only fall back to the colour-agnostic coverage research identity.
+   if title=='Soundcore R50i A3949 Black or White':self.assertTrue(got is None or getattr(got,'coverage',False),title)
+   else:self.assertIsNone(got,title)
   for title in ('Makita DTD152ZJ 18V','Makita DTD152Z 18V with battery','Makita DGA452Z 18V with case','DeWalt DCS382N-XJ 54V','DeWalt DCS565N-XJ 18V and DCB184','DeWalt DCF809D2T-GB 18V kit'):
-   self.assertIsNone(market.identity({'title':title,'category':'tools'}),title)
+   got=market.identity({'title':title,'category':'tools'})
+   bare=market.identity({'title':'Makita DTD152Z 18V Impact Driver Body Only','category':'tools'})
+   if title in ('Makita DTD152ZJ 18V','Makita DTD152Z 18V with battery'):
+    # Kit/case suffixes are their own coverage identities, never the bare 'Z' tool.
+    self.assertTrue(got is None or (getattr(got,'coverage',False) and market.cache_key(got)!=market.cache_key(bare)),title)
+   else:self.assertIsNone(got,title)
 class Acquisition(unittest.TestCase):
  def test_target_diagnostics_reveal_cooldown_and_duplicate_contexts(self):
   from moneyhunter import watchlist

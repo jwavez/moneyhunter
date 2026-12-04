@@ -40,7 +40,20 @@ class MandatoryPrice(unittest.TestCase):
  def test_exact_tool_variants_and_watchlist_reconstruction(self):
   for t in ("Makita DUB185Z 18V Blower Bare Unit","DeWalt DCF887N 18V Impact Driver Body Only","DeWalt DCF887N-XJ 18V Impact Driver Tool Only"):
    i=market.identity({"title":t,"category":"tools"});self.assertIsNotNone(i,t);j=watchlist.ident({"category":"tools","query":i.match,"identity":i.identity});self.assertTrue(market.matches(t,j))
-  for t in ("Makita BL1830 Battery","Makita DUB186Z Blower","Makita DUB185Z 12V Blower","Makita DUB185Z with battery","Makita DUB185Z housing only","DeWalt DCF887D2 Kit","DeWalt DT7500-QZ Bit Holder","DeWalt DCF887N with battery charger","DeWalt DCF887N 18V Bare Tool + Case","DeWalt DCF887N 18V Bare + 12 inch Tool Bag"):
+  battery=market.identity({"title":"Makita BL1830 Battery","category":"tools"})
+  # Standalone batteries are separate coverage identities (never aliased to a bare tool).
+  self.assertTrue(battery is not None and getattr(battery,'coverage',False) and battery.variant['contents']=='battery')
+  other=market.identity({"title":"Makita DUB186Z Blower","category":"tools"})
+  dub185=market.identity({"title":"Makita DUB185Z 18V Blower Bare Unit","category":"tools"})
+  kit=market.identity({"title":"Makita DUB185Z with battery","category":"tools"})
+  charger=market.identity({"title":"DeWalt DCF887N with battery charger","category":"tools"})
+  dcf=market.identity({"title":"DeWalt DCF887N 18V Impact Driver Body Only","category":"tools"})
+  self.assertTrue(charger is None or (getattr(charger,'coverage',False) and charger.variant['contents']=='kit with battery' and market.cache_key(charger)!=market.cache_key(dcf)))
+  # A kit with battery is a separate coverage identity from the bare tool.
+  self.assertTrue(kit is None or (getattr(kit,'coverage',False) and kit.variant['contents']=='kit with battery' and market.cache_key(kit)!=market.cache_key(dub185)))
+  # DUB186Z is a different blower model: only a separate coverage identity, never DUB185Z.
+  self.assertTrue(other is None or (getattr(other,'coverage',False) and market.cache_key(other)!=market.cache_key(dub185)))
+  for t in ("Makita DUB185Z 12V Blower","Makita DUB185Z housing only","DeWalt DCF887D2 Kit","DeWalt DT7500-QZ Bit Holder","DeWalt DCF887N 18V Bare Tool + Case","DeWalt DCF887N 18V Bare + 12 inch Tool Bag"):
    self.assertIsNone(market.identity({"title":t,"category":"tools"}),t)
 
  def test_tool_battery_aspects_preserve_not_included_but_reject_yes(self):

@@ -83,8 +83,10 @@ class AssessDecisionIdentity(unittest.TestCase):
             ("conflict", ["price changed or currency unknown"]),
         ),
         "no_ship": (
+            # getItem omitted shippingOptions; the Browse search summary fixed shipping for the
+            # same item id is used instead, so the delivered price is still known.
             tool_getitem(shippingOptions=[]),
-            ("incomplete", ["fixed detail shipping not supplied"]),
+            ("verified_fields", []),
         ),
         "ship_mismatch": (
             tool_getitem(

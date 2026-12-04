@@ -202,8 +202,8 @@ def run_scan():
     # Independent research slots prevent above-budget discovery starving affordable offers.
     within = [r for r in review if (r['landed_cost'] if r['landed_cost'] is not None else r['item_price']) <= cap]
     above = [r for r in review if (r['landed_cost'] if r['landed_cost'] is not None else r['item_price']) > cap]
-    tools_health=market.enrich([r for r in within if r['category']=='tools'],raws,operational,budget=2,lane='asking-tools')
-    ask_health = market.enrich(within, raws, operational, budget=2, lane="asking-affordable")
+    tools_health=market.enrich([r for r in within if r['category'] in ('tools','fragrance','tech','trainers','sportswear')],raws,operational,budget=4,lane='asking-tools')
+    ask_health = market.enrich(within, raws, operational, budget=5, lane="asking-affordable")
     ask_health['tools_research']=tools_health
     ask_health['queries']+=tools_health['queries'];ask_health['errors']+=tools_health['errors']
     watch_health = market.enrich(above, raws, operational, budget=2, lane="asking-watch")

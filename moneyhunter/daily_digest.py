@@ -105,8 +105,37 @@ def line(row):
     buy = buy_price(row)
     buy_txt = f"£{buy:.2f}" if buy is not None else "unknown"
     merchant = row.get("merchant") or "retailer"
+    rb = p.get("robust") or {}
+    est = p.get("est_sell_robust")
+    if isinstance(est, (int, float)):
+        sell = (f"est. sell £{est:.2f} (P30 of {rb.get('comp_count', '?')} matched NEW UK asks; "
+                f"range £{rb.get('low', 0):.2f}–£{rb.get('high', 0):.2f}) · supported listing £{p['listing']:.2f}")
+        net = _net_at(row, est)
+        if net is not None:
+            sell += f" · net {('+' if net >= 0 else '−')}£{abs(net):.2f} after eBay fees/postage/packaging/returns"
+    else:
+        sell = f"sell £{p['listing']:.2f} starting listing (supported competitor asks)"
     return (f"• [{(row.get('title') or '')[:70]}]({row['url']}) · buy {buy_txt} at {merchant} · "
-            f"sell £{p['listing']:.2f} starting listing (supported competitor asks) · {label(row)}")
+            f"{sell} · {label(row)}")
+
+
+def _net_at(row, sale):
+    from . import config as C
+    from .fees import net_profit
+    buy = buy_price(row)
+    if buy is None or row.get("category") == "fragrance":
+        return None
+    delivery = row.get("inbound_delivery")
+    if not isinstance(delivery, (int, float)) or isinstance(delivery, bool):
+        delivery = row.get("landed_cost")
+        if isinstance(delivery, (int, float)) and not isinstance(delivery, bool):
+            buy = delivery
+        else:
+            return None
+    else:
+        buy = buy + delivery
+    cat = row.get("category", "default")
+    return net_profit(sale, buy, "ebay_business", cat, C.postage_for(cat), C.PACKAGING, C.RETURNS_ALLOWANCE).net
 
 
 def _counts(rows, cats=None):
@@ -208,7 +237,8 @@ def _item(row):
     p = publication.proof(row)
     return {"title": row.get("title"), "url": row.get("url"), "category": row.get("category"),
             "merchant": row.get("merchant"), "buy_price": buy_price(row),
-            "supported_sell_listing": p.get("listing"), "label": label(row),
+            "supported_sell_listing": p.get("listing"), "est_sell_robust_p30": p.get("est_sell_robust"),
+            "robust_comps": (p.get("robust") or {}).get("comp_count"), "label": label(row),
             "pricing_label": "exact_priced"}
 
 

@@ -132,7 +132,11 @@ def estimate(raw, snapshot, when=None):
         "review_stress_passed":stress_ok,"review_stress_basis":"Illustrative 10% resale drop, not a forecast or measured turnover; £5 net AND 10% ROI required",
         "review_max_landed_buy":min(policy.ceiling(buy + upper.net,p['review_net'],p['review_roi'],p['cap']),policy.ceiling(net_profit(stress_sale,0,"ebay_business",category,C.postage_for(category),C.PACKAGING,C.RETURNS_ALLOWANCE).net,p['review_stress_net'],p['review_stress_roi'],p['cap'])),
         "signal":"ABOVE BUDGET — WATCH ONLY" if watch_only else "ESTIMATED OPPORTUNITY — CHECK BEFORE BUYING" if opportunity else "WORTH REVIEWING — MANUAL CHECK" if worth_reviewing else "ASK-BASED RESALE ESTIMATE — NOT A BUY",
-        "checks":blockers,"sources":offers[:10]}
+        "checks":blockers,"sources":offers[:50]}
+    from . import robust
+    rb=robust.assess([o["listed_total"] for o in offers])
+    model["robust"]=rb
+    model["est_sell_robust"]=rb["est_sell"]
     if category=='fragrance':
         from .transport import scenario
         sc=scenario(raw,target,when)
