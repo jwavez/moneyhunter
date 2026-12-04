@@ -252,12 +252,39 @@ def matches(title, ident):
         # mention an included driver minifigure. Reject only listings that sell the figure itself.
         if M.has(t, "minifigure", "minifig", "minifigures", "minifigs") and not _whole_set_named_minifigure(title, ident):
             return False
+        if _lego_component_listing(title, ident):
+            return False
         terms = getattr(ident, "name_terms", [])
         if terms:
             normalized = M.norm(_join_hyphen_models(unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()))
             if sum(M.has(normalized, word) for word in terms) < min(2, len(terms)):
                 return False
     return M.check(title, "", ident) == ""
+
+
+_LEGO_COMPONENT = re.compile(
+    r"\bmini ?figures?\b(?!\s*(?:building|construction)\s+(?:toy|set|playset))"   # "Mini figures Only", "Mini Figure Super Battle Droid"
+    r"|\b(?:figure|figures|fig)\s+only\b|\bonly\b.*\bno figures\b|\bno figures\b"
+    r"|\bno box\b|\bmini wig\b|\bwig\b|\bvisors?\b|\brangefinders?\b|\bprinted tile\b"
+    r"|\bsw\d{3,4}[a-z]?\b"                                                     # minifigure catalogue codes (SW1321)
+    r"|\b\d+x\d+\s+(?:printed\s+)?(?:tile|plate|brick)\b",
+    re.I)
+
+
+def _lego_component_listing(title, ident):
+    """Minifigure-, part- or incomplete-set listings that carry the set number but are not the set."""
+    text = str(title or '')
+    if not _LEGO_COMPONENT.search(text):
+        return False
+    # Sets whose own name is a minifigure (BrickHeadz/Up-Scaled figures) stay accepted.
+    own = ' '.join(getattr(ident, 'name_terms', []) or []).lower()
+    if re.search(r"mini ?fig", own) and not re.search(r"\bonly\b|\bno box\b", text, re.I):
+        return False
+    # "Inc Mini Figure" / "& 3 Mini Figure" describes set contents, not a figure-only listing.
+    if re.search(r"(?:\b(?:inc|incl|includes?|with)\b|&|\+)\s*(?:\d+\s+)?mini ?figures?\b", text, re.I) and \
+            not re.search(r"\bonly\b|\bno box\b|\bno figures\b", text, re.I):
+        return False
+    return True
 
 
 def money(value):
