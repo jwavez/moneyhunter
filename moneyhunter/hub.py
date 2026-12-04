@@ -412,6 +412,17 @@ def route(raws, graded, stats, near, seen, dry=False, max_cards=5):
             e["color"] = 0xEF4444; e["title"] = "⚠️ Scan problem · " + e["title"]
             e["fields"].insert(0, {"name": "Errors", "value": "\n".join(errs)[:1000], "inline": False})
         send("diagnostics", [e], None, dry)
+    # Once-per-UK-day digest for every deal channel (category, research-watch, signal channels).
+    try:
+        from . import daily_digest
+        daily_new, daily_report = daily_digest.post_daily(
+            original_raws, seen | new, send, ok, dry=dry,
+            card_fn=lambda row: watch_card(row, prices))
+        new |= daily_new
+        stats["daily_channel_digest"] = daily_report
+    except Exception as exc:  # never break the scan because of the digest
+        stats["daily_channel_digest"] = {"error": type(exc).__name__}
+        print(f"[daily] digest skipped: {type(exc).__name__}")
     stats["notification_delivery"]={"mode":"preview" if dry else "live","product_messages_delivered":sum(DELIVERY_COUNTS.values()),"by_route":dict(DELIVERY_COUNTS)}
     stats["delivery_failures"] = len(DELIVERY_FAILURES)
     stats["errors"] = list(dict.fromkeys(stats["errors"] + DELIVERY_FAILURES))[:20]
