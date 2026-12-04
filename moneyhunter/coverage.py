@@ -34,7 +34,10 @@ COVERAGE_MARK = 'coverage-v1'
 def _make(cat, query, variant):
     # The marker lives in ``identity`` so persisted watchlist snapshots rebuild the same
     # coverage identity (and cache key) through watchlist.ident.
-    return SimpleNamespace(category=cat, match=query, identity={'condition': 'new', 'coverage': COVERAGE_MARK},
+    # Persist the structured variant next to the marker so a snapshot rebuilt through
+    # watchlist.ident keeps the same variant (detail checks and comp matching compare variants).
+    return SimpleNamespace(category=cat, match=query,
+                           identity={'condition': 'new', 'coverage': COVERAGE_MARK, 'coverage_variant': dict(variant)},
                            name_terms=[], variant=variant, coverage=True)
 
 
