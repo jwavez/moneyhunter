@@ -11,7 +11,7 @@ from . import config as C
 from .fees import net_profit
 
 MODEL = "competitor-asks-v1"
-STALE_RESEARCH_HOURS = 24
+STALE_RESEARCH_HOURS = 48
 
 
 def item_id(value):

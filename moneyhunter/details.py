@@ -81,7 +81,10 @@ def _queue_demand(state, ident, low, snapshot, when, cache_key):
         'identity': identity,
     }
 
-def plan_slot_grants(demands, limit=None, tool_floor=None, non_tool_floor=None):
+NON_TOOL_ORDER = ('trainers', 'tech', 'fragrance')
+
+
+def plan_slot_grants(demands, limit=None, tool_floor=None, non_tool_floor=None, rotation=0):
     """Pure Option B allocator. demands: iterable of dicts with category/identity/near_publish.
     Returns ordered list of demand dicts to grant (length <= limit).
 
@@ -127,11 +130,14 @@ def plan_slot_grants(demands, limit=None, tool_floor=None, non_tool_floor=None):
         if not take('tools'):
             break
 
-    # Floor: non-tool primary minimum (trainers/tech round-robin).
+    # Floor: non-tool primary minimum (trainers/tech/fragrance round-robin). The starting
+    # category rotates per scan so a category that is last in the fixed order (fragrance)
+    # is not starved whenever the first two categories both have demand.
+    non_tool_order = NON_TOOL_ORDER[rotation % len(NON_TOOL_ORDER):] + NON_TOOL_ORDER[:rotation % len(NON_TOOL_ORDER)]
     non_tool_granted = 0
     while remaining > 0 and non_tool_granted < non_tool_floor:
         progressed = False
-        for cat in ('trainers', 'tech', 'fragrance'):
+        for cat in non_tool_order:
             if non_tool_granted >= non_tool_floor or remaining <= 0:
                 break
             if take(cat):
@@ -234,7 +240,10 @@ def flush_slot_allocation(state, when):
             continue
         live.append(d)
 
-    grants = plan_slot_grants(live, limit=capacity, tool_floor=min(tool_floor, capacity), non_tool_floor=min(non_tool_floor, capacity))
+    rotation = state.get('detail_slot_rotation', 0)
+    rotation = rotation if isinstance(rotation, int) and rotation >= 0 else 0
+    grants = plan_slot_grants(live, limit=capacity, tool_floor=min(tool_floor, capacity), non_tool_floor=min(non_tool_floor, capacity), rotation=rotation)
+    state['detail_slot_rotation'] = (rotation + 1) % len(NON_TOOL_ORDER)
     granted_ids = {g['identity'] for g in grants}
 
     results = []
@@ -431,7 +440,13 @@ def assess(data,offer,ident,when):
     aspects={variants.clean(a.get('name','')).strip():str(a.get('value','')) for a in data.get('localizedAspects',[])}
     def values(*keys):return ' '.join(aspects.get(k,'') for k in keys).strip()
     v=getattr(ident,'variant',{})
-    if ident.category=='fragrance':
+    if getattr(ident,'coverage',False):
+        # Coverage identities are model-level (colour/size agnostic) by construction, so the
+        # reviewed-variant aspect checks (pinned colour, UK size, style code) do not apply.
+        # The title must still re-parse to the same coverage product (checked above), and
+        # kids/department contradictions are rejected explicitly.
+        _coverage_detail_checks(ident, data, values, bad, missing, sub_checks)
+    elif ident.category=='fragrance':
         volume=values('volume','size','unit quantity')
         ml={int(n) for n in re.findall(r'(?<!\d)(\d{1,3})\s*ml\b',volume,re.I)}
         if not ml:missing.append(_fail(sub_checks,SUB_VARIATION,'bottle volume aspect missing',expected=v.get('ml'),observed=volume or None))
@@ -512,6 +527,53 @@ def assess(data,offer,ident,when):
     out['getitem_fields_present']=present
     out['getitem_fields_missing']=absent
     return out
+
+def _coverage_detail_checks(ident, data, values, bad, missing, sub_checks):
+    """Detail checks for model-level coverage identities (trainers/tech/tools/fragrance)."""
+    v = getattr(ident, 'variant', {}) or {}
+    cat = ident.category
+    title = str(data.get('title') or '')
+    if cat in ('trainers', 'sportswear'):
+        department = variants.clean(values('department', 'gender')).strip()
+        kids = bool(re.search(r'\b(?:kids?|children|child|boys?|girls?|infants?|toddlers?|junior|youth)\b', department + ' ' + variants.clean(title)))
+        if kids:
+            bad.append(_fail(sub_checks, SUB_VARIATION, 'kids/junior listing contradicts adult trainer identity',
+                             expected='adult ' + str(v.get('department', 'not stated')), observed=department or title))
+        want = v.get('department')
+        if department and want in ('men', 'women'):
+            if (want == 'men' and re.search(r'\bwomen|\bladies', department)) or (want == 'women' and department in ('men', 'mens', 'male')):
+                bad.append(_fail(sub_checks, SUB_VARIATION, 'department mismatch', expected=want, observed=department))
+    elif cat == 'tech':
+        model = values('model', 'mpn', 'manufacturer part number') or str(data.get('mpn') or '')
+        compact = lambda s: re.sub(r'[^a-z0-9]', '', str(s).lower())
+        want = compact(v.get('model', ''))
+        if not model:
+            missing.append(_fail(sub_checks, SUB_TITLE_MODEL, 'model aspect missing', expected=v.get('model'), observed=None))
+        elif want and want not in compact(model) and want not in compact(title):
+            bad.append(_fail(sub_checks, SUB_TITLE_MODEL, 'model aspect mismatch', expected=v.get('model'), observed=model))
+    elif cat == 'tools':
+        included = variants.clean(values('battery included', 'batteries included', 'charger included')).strip()
+        if v.get('contents') == 'bare tool' and re.sub(r'\b(?:not included|not supplied|sold separately|no|false|0)\b', '', included).strip():
+            bad.append(_fail(sub_checks, SUB_VARIATION, 'battery/charger inclusion contradicts bare tool',
+                             expected='not included / no battery', observed=included))
+        model = values('model', 'mpn', 'manufacturer part number') or str(data.get('mpn') or '')
+        code = str(v.get('code', '')).lower()
+        if model and code and code not in re.sub(r'[^a-z0-9]', '', model.lower()) and code not in re.sub(r'[^a-z0-9]', '', title.lower()):
+            bad.append(_fail(sub_checks, SUB_TITLE_MODEL, 'tool model mismatch', expected=v.get('code'), observed=model))
+    elif cat == 'fragrance':
+        volume = values('volume', 'size', 'unit quantity')
+        ml = {float(n) for n in re.findall(r'(?<!\d)(\d{1,3}(?:\.\d)?)\s*ml\b', volume, re.I)}
+        try:
+            want_ml = float(v.get('ml'))
+        except (TypeError, ValueError):
+            want_ml = None
+        if ml and want_ml is not None and ml != {want_ml}:
+            bad.append(_fail(sub_checks, SUB_VARIATION, 'bottle volume mismatch', expected=v.get('ml'), observed=sorted(ml)))
+        kind = variants.clean(values('type', 'concentration', 'formulation'))
+        concentration = variants.concentration(kind)
+        if concentration and v.get('concentration') and concentration != v.get('concentration'):
+            bad.append(_fail(sub_checks, SUB_VARIATION, 'concentration mismatch', expected=v.get('concentration'), observed=concentration))
+
 
 def map_reason_to_sub_check(reason):
     """Fallback mapper for cached detail rows written before sub_checks existed."""

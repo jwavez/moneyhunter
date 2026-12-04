@@ -146,7 +146,7 @@ def fragrance_audience(t):
 TRAINER_BRANDS = [
     ('nike', ['nike']), ('jordan', ['jordan', 'air jordan']), ('adidas', ['adidas']), ('puma', ['puma']),
     ('new balance', ['new balance']), ('asics', ['asics']), ('reebok', ['reebok']), ('converse', ['converse']),
-    ('on', ['on running', 'on cloud', 'on cloudflow', 'on cloudmonster', 'on cloudsurfer', 'on']), ('hoka', ['hoka']), ('skechers', ['skechers']), ('saucony', ['saucony']),
+    ('on', ['on running', 'on']), ('hoka', ['hoka']), ('skechers', ['skechers']), ('saucony', ['saucony']),
     ('brooks', ['brooks']), ('under armour', ['under armour']), ('vans', ['vans']), ('salomon', ['salomon']), ('mizuno', ['mizuno']),
 ]
 SHOE_WORDS = ('trainers', 'trainer', 'shoes', 'shoe', 'sneaker', 'sneakers', 'running')
@@ -273,7 +273,13 @@ TECH_MODELS = [
 TECH_BAD = ('used', 'refurbished', 'refurb', 'renewed', 'open box', 'as new', 'opened', 'never used', 'ex display', 'damaged',
             'case only', 'charging case', 'replacement', 'compatible', 'grade', 'spares', 'parts', 'for parts', 'ear pads', 'earpads',
             'skin', 'skins', 'silicone case', 'protective case', 'holder', 'stand')
-TECH_ACCESSORY = re.compile(r'\b(?:case|cover|skin|stand|holder|strap|charger|cable|tips)\s+for\b|\bfor\s+(?:apple|sony|samsung|bose|beats)\b', re.I)
+TECH_ACCESSORY = re.compile(
+    r'\b(?:case|cover|skin|stand|holder|strap|charger|cable|tips|ear ?caps?|ear ?tips?|ear ?hooks?|battery|batteries|'
+    r'carrying case|storage bag|pouch|head[- ]?band|ear ?pads?|ear ?cushions?|charging lead|adapter)\s+(?:\w+\s+){0,3}?for\b'
+    r'|\bfor\s+(?:apple|sony|samsung|bose|beats|shokz|marshall|sennheiser|jlab|huawei|honor)\b'
+    r'|^\s*(?:battery|batteries|charger|charging cable|cable|case|cover|ear ?caps?|replacement)\b'
+    r'|\bbattery for\b|\b(?:usb[- ]?c )?(?:charger|charging) (?:cable|lead)\b'
+    r'|\bhead[- ]?band\b(?!\s*(?:phones?|set))|\bconnector\b|\breplacement\b', re.I)
 
 
 def tech(title):
@@ -293,8 +299,11 @@ def tech(title):
     pack = re.search(r'\b(\d)\s*(?:pack|pk)\b', t)
     if pack and int(pack.group(1)) > 1:
         return None
-    query = f'{brand} {model}'
-    return _make('tech', query, {'brand': brand, 'model': model, 'scope': 'exact model; colour agnostic'})
+    # Size variants that price differently: Shokz OpenRun Pro 2 vs OpenRun Pro 2 Mini.
+    size_variant = 'mini' if M.has(t, 'mini') else 'standard'
+    query = f'{brand} {model}' + (' mini' if size_variant == 'mini' else '')
+    return _make('tech', query, {'brand': brand, 'model': model, 'size_variant': size_variant,
+                                 'scope': 'exact model; colour agnostic; size variant pinned'})
 
 
 # ---------------------------------------------------------------- tools

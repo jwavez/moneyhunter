@@ -83,6 +83,8 @@ def canonical_game(title):
     t=re.sub(r'\bplaystation ([45])\b',r'ps\1',t)
     # Descriptor adjacent to a platform, never an arbitrary word in the game name.
     t=re.sub(r'\b(ps[45]|xbox series x s|xbox series x|nintendo switch 2|nintendo switch) game\b',r'\1',t)
+    # "Marvel's Wolverine" and "Wolverine" are the same PS5 game (publisher prefix only).
+    t=re.sub(r"^\s*marvels\s+wolverine\b", "wolverine", t)
     platforms=re.findall(r'\bps[45]\b|\bxbox series x s\b|\bxbox series x\b|\bxbox one\b|\bnintendo switch 2\b|\bnintendo switch\b',t)
     if len(set(platforms))==1:
         platform=platforms[0];t=re.sub(r'\b'+re.escape(platform)+r'\b','',t)
@@ -162,6 +164,14 @@ def identity(raw):
     if cat=='tech' and re.search(r'\b(?:wh[ -]?(?:ch[ -]?520|1000xm[45])|wf[ -]?c[ -]?(?:510|710n))\b',title,re.I):return None
     name_terms = []
     if cat == "lego":
+        # Gift-with-purchase promotions ("Free LEGO ... When Spending £45") are not a buyable set:
+        # the listed price is a spend threshold, not the set's price.
+        if re.search(r"\bfree\b.*\b(?:lego|sets?)\b.*\bspend", title, re.I) or re.search(r"\bwhen (?:you )?spend(?:ing)?\b", title, re.I):
+            return None
+        # "Assortment e.g. <one set>" offers list one of several sets at one price; which set is
+        # shipped is not verified, so it is not an exact set identity.
+        if re.search(r"\bassort(?:ment|ed)\b", title, re.I):
+            return None
         name_terms = lego_terms(title)
         if not name_terms: return None   # bare set number without a product-name anchor stays unsupported
         ids = set(re.findall(r"(?<!\d)\d{5,6}(?!\d)", title))
@@ -242,12 +252,40 @@ def matches(title, ident):
         # mention an included driver minifigure. Reject only listings that sell the figure itself.
         if M.has(t, "minifigure", "minifig", "minifigures", "minifigs") and not _whole_set_named_minifigure(title, ident):
             return False
+        if _lego_component_listing(title, ident):
+            return False
         terms = getattr(ident, "name_terms", [])
         if terms:
             normalized = M.norm(_join_hyphen_models(unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()))
             if sum(M.has(normalized, word) for word in terms) < min(2, len(terms)):
                 return False
     return M.check(title, "", ident) == ""
+
+
+_LEGO_COMPONENT = re.compile(
+    r"\bmini ?figures?\b(?!\s*(?:building|construction)\s+(?:toy|set|playset))"   # "Mini figures Only", "Mini Figure Super Battle Droid"
+    r"|\b(?:figure|figures|fig)\s+only\b|\bonly\b.*\bno figures\b|\bno figures\b"
+    r"|\bno box\b|\bmini wig\b|\bwig\b|\bvisors?\b|\brangefinders?\b|\bprinted tile\b"
+    r"|\bmini clothing\b|\bminifig(?:ure)? (?:clothing|accessories|accessory|parts?)\b|\blego genuine \d{6,7}\b"
+    r"|\bsw\d{3,4}[a-z]?\b"                                                     # minifigure catalogue codes (SW1321)
+    r"|\b\d+x\d+\s+(?:printed\s+)?(?:tile|plate|brick)\b",
+    re.I)
+
+
+def _lego_component_listing(title, ident):
+    """Minifigure-, part- or incomplete-set listings that carry the set number but are not the set."""
+    text = str(title or '')
+    if not _LEGO_COMPONENT.search(text):
+        return False
+    # Sets whose own name is a minifigure (BrickHeadz/Up-Scaled figures) stay accepted.
+    own = ' '.join(getattr(ident, 'name_terms', []) or []).lower()
+    if re.search(r"mini ?fig", own) and not re.search(r"\bonly\b|\bno box\b", text, re.I):
+        return False
+    # "Inc Mini Figure" / "& 3 Mini Figure" describes set contents, not a figure-only listing.
+    if re.search(r"(?:\b(?:inc|incl|includes?|with)\b|&|\+)\s*(?:\d+\s+)?mini ?figures?\b", text, re.I) and \
+            not re.search(r"\bonly\b|\bno box\b|\bno figures\b", text, re.I):
+        return False
+    return True
 
 
 def money(value):
@@ -390,12 +428,12 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
                    min((r.get('item_price') for r in kv[1][1] if isinstance(r.get('item_price'),(int,float))),default=1e9),kv[0]),rotation.get(lane,0))
     for k, (ident, rows) in ordered:
         snapshot = cache.get(k, {})
-        if ident.category in ('lego', 'gaming') and not _fresh_snapshot(snapshot, when):
+        if not _fresh_snapshot(snapshot, when):
             sibling = freshest_same_query(cache, k, ident, when)
             if sibling is not None:
                 snapshot = sibling
                 health['sibling_cache_reuse'] = health.get('sibling_cache_reuse', 0) + 1
-        if ident.category in ('lego', 'gaming') and not _fresh_snapshot(snapshot, when):
+        if not _fresh_snapshot(snapshot, when):
             # No fresh snapshot anywhere: reuse the newest real same-query sibling within the
             # stale research window (research-only; publication still requires <6h).
             sibling = freshest_same_query(cache, k, ident, when, max_hours=asking_stale_hours())

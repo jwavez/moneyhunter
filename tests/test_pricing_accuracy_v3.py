@@ -1,0 +1,127 @@
+"""Parsers, comp filters, detail checks and stale-research window for the all-categories pricing work."""
+import datetime as dt
+import unittest
+
+from moneyhunter import market, coverage, details, asking, robust
+
+
+class TrainerOnBrand(unittest.TestCase):
+    def test_on_model_not_swallowed_by_brand_alias(self):
+        i = coverage.trainer("On Cloudflow 5 Trainers - Sizes 7-11")
+        self.assertIsNotNone(i)
+        self.assertEqual(i.match, "on cloudflow5")
+
+    def test_on_running_prefix_still_parsed(self):
+        i = coverage.trainer("On Running Womens Cloudcore 1 Running Shoes Trainers (Iron/Lavender)")
+        self.assertEqual(i.match, "on cloudcore1 women")
+
+
+class LegoOfferIdentity(unittest.TestCase):
+    def test_gift_with_purchase_promo_has_no_identity(self):
+        self.assertIsNone(market.identity({"title": "Cyber Monday - Free Lego Sets - With £45 & £90 Spends - eg Free Go-Kart Racer 30719 When Spending £45", "category": "lego"}))
+
+    def test_assortment_has_no_identity(self):
+        self.assertIsNone(market.identity({"title": "LEGO Formula 1 Racing Car Assortment e.g. Oracle Red Bull Racing 77243", "category": "lego"}))
+
+    def test_normal_set_still_identified(self):
+        i = market.identity({"title": "LEGO Botanicals Daisies 11508", "category": "lego"})
+        self.assertEqual(i.match, "LEGO 11508")
+
+
+class LegoComponentComps(unittest.TestCase):
+    def ident(self, title):
+        return market.identity({"title": title, "category": "lego"})
+
+    def test_minifigure_and_part_comps_rejected(self):
+        i = self.ident("LEGO Star Wars Clone Trooper & Battle Droid Battle Pack 75372")
+        for t in ("Lego Star Wars Mini Figure Super Battle Droid (2024) 75372 SW1321",
+                  "LEGO STAR WARS CLONE TROOPER VISORS AND RANGEFINDERS 75372",
+                  "Lego Disney Up House  43217 Mini figures Only",
+                  "LEGO Star Wars: 75454  Imperial Remnant AT-AT™ only.No figures.No Box.New",
+                  "Lego 76460 Harry Potter Slytherin 2x2 Printed Tile",
+                  "LEGO GENUINE 6588855 MINI WIG W/ WIZZARD HAT Harry Potter 76460 black"):
+            self.assertTrue(market._lego_component_listing(t, i), t)
+
+    def test_whole_set_with_included_figures_kept(self):
+        i = self.ident("LEGO City 60454 Holiday Adventure Camper Van Set")
+        for t in ("Lego City 60454 Holiday Camper Van & 3 Mini Figure Building Construction Playset",
+                  "LEGO Marvel Avengers Doctor Doom Bust 76345 18+  Collection Inc Mini Figure 👌",
+                  "LEGO City 60454 Holiday Adventure Camper Van Set New Sealed"):
+            self.assertFalse(market._lego_component_listing(t, i), t)
+
+
+class TechAccessoryComps(unittest.TestCase):
+    def test_accessory_and_spare_comps_rejected(self):
+        for t in ("Silicone Ear Cap Fit For Shokz OpenRun Pro 2 Sport Earbuds Wind Noise Reduct NEW",
+                  "SPARKED Charger Cable USB C Charging Lead for Marshall Middleton, Major V",
+                  "EVA Hard Carrying Case Storage Bag for Marshall Major V IV III II Headphones",
+                  "Battery For MARSHALL Major V High Performing Li-Polymer 930mAh",
+                  "Sennheiser HD 560S Head-Band 3.5 MM Connector - Black"):
+            self.assertIsNone(coverage.tech(t), t)
+
+    def test_real_products_kept(self):
+        self.assertEqual(coverage.tech("Marshall Major V Wireless Bluetooth Headphones 100 Hour Battery Life Black New").match, "marshall major v")
+        self.assertEqual(coverage.tech("Apple AirPods 5 with Wireless Charging Case Wireless Earbuds").match, "apple airpods 5")
+
+    def test_shokz_mini_is_separate_variant(self):
+        std = coverage.tech("SHOKZ OpenRun Pro 2 S820 Bone Conduction Open-Ear Sports Headphones")
+        self.assertFalse(market.matches("Shokz OpenRun Pro 2 Mini Bone Conduction Wireless Sports Headphones Black", std))
+        self.assertTrue(market.matches("Shokz OpenRun Pro 2 Bone Conduction Bluetooth Wireless Sports Headphones Black", std))
+
+
+class GamingWolverineAlias(unittest.TestCase):
+    def test_marvels_prefix_same_identity(self):
+        a = market.identity({"title": "Wolverine PS5", "category": "gaming"})
+        b = market.identity({"title": "Marvel's Wolverine PS5", "category": "gaming"})
+        self.assertEqual(a.match, b.match)
+
+
+class CoverageDetailChecks(unittest.TestCase):
+    def assess(self, offer_title, cat, detail_title, aspects, price=10.0):
+        ident = market.identity({"title": offer_title, "category": cat})
+        data = {"title": detail_title, "localizedAspects": [{"name": k, "value": v} for k, v in aspects.items()],
+                "conditionId": "1000", "price": {"value": str(price), "currency": "GBP"},
+                "estimatedAvailabilities": [{"estimatedAvailabilityStatus": "IN_STOCK"}],
+                "shippingOptions": [{"shippingCostType": "FIXED", "shippingCost": {"value": "0", "currency": "GBP"}}]}
+        return details.assess(data, {"item_id": "v1|1|0", "item_price": price, "shipping": 0.0, "url": "https://www.ebay.co.uk/itm/1"},
+                              ident, dt.datetime(2026, 12, 4, tzinfo=dt.timezone.utc))
+
+    def test_colour_agnostic_tech_not_failed_for_colour(self):
+        a = self.assess("SOUNDCORE R50i Wireless Bluetooth Earbuds - Black", "tech",
+                        "Anker Soundcore R50i Wireless Bluetooth Earbuds Black Wireless Headset",
+                        {"Model": "R50i", "Colour": "Black", "MPN": "Anker R50i Black"})
+        self.assertEqual(a["status"], "verified_fields", a["reasons"])
+
+    def test_kids_trainer_detail_rejected(self):
+        a = self.assess("adidas Originals Sl72 Women's Shoes - Sol Red/Ice", "trainers",
+                        "UK 4 - Adidas SL72 Trainers - Pink/White/Green - JR1099",
+                        {"Department": "Unisex Kids", "UK Shoe Size": "4"})
+        self.assertEqual(a["status"], "conflict")
+        self.assertIn("kids/junior listing contradicts adult trainer identity", a["reasons"])
+
+
+class DetailSlotRotation(unittest.TestCase):
+    def test_fragrance_gets_a_turn(self):
+        dem = [{"category": c, "identity": c + str(n)} for c in ("trainers", "tech", "fragrance") for n in range(3)]
+        got = [[g["category"] for g in details.plan_slot_grants(dem, limit=4, rotation=r)] for r in range(3)]
+        self.assertTrue(any("fragrance" in g for g in got))
+        self.assertNotIn("fragrance", got[0])
+
+
+class StaleResearchWindow(unittest.TestCase):
+    def test_window_is_48h(self):
+        self.assertEqual(asking.STALE_RESEARCH_HOURS, 48)
+
+
+class RobustEstimator(unittest.TestCase):
+    def test_requires_five_comps(self):
+        self.assertFalse(robust.assess([10, 11, 12, 13])["robust_ok"])
+        self.assertTrue(robust.assess([10, 10.5, 11, 11.5, 12])["robust_ok"])
+
+    def test_p30_below_median(self):
+        rb = robust.assess([10, 11, 12, 13, 14, 15, 30])
+        self.assertLessEqual(rb["est_sell"], rb["median"])
+
+
+if __name__ == "__main__":
+    unittest.main()
