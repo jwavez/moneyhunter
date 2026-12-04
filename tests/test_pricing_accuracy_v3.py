@@ -125,3 +125,39 @@ class RobustEstimator(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SnapshotRebuiltCoverageIdentity(unittest.TestCase):
+    """Detail checks run on identities rebuilt from persisted snapshots (watchlist.ident)."""
+
+    def rebuilt(self, title, cat):
+        from moneyhunter import watchlist
+        i = market.identity({"title": title, "category": cat})
+        return i, watchlist.ident({"category": cat, "query": i.match, "identity": i.identity})
+
+    def test_variant_survives_snapshot_round_trip(self):
+        for title, cat in (("SOUNDCORE R50i Wireless Bluetooth Earbuds - Black", "tech"),
+                           ("adidas Originals Sl72 Women's Shoes", "trainers"),
+                           ("JOOP! Jump For Him Eau de Toilette Spray 100ml", "fragrance")):
+            i, w = self.rebuilt(title, cat)
+            self.assertEqual(i.variant, w.variant, title)
+            self.assertTrue(getattr(w, "coverage", False))
+            self.assertEqual(market.cache_key(i), market.cache_key(w))
+
+    def test_old_snapshot_without_variant_is_rederived(self):
+        from moneyhunter import watchlist
+        w = watchlist.ident({"category": "tech", "query": "soundcore r50i", "identity": {"condition": "new", "coverage": "coverage-v1"}})
+        self.assertEqual(w.variant.get("model"), "r50i")
+        w = watchlist.ident({"category": "trainers", "query": "adidas sl72 women", "identity": {"condition": "new", "coverage": "coverage-v1"}})
+        self.assertEqual(w.variant.get("model"), "sl72")
+
+    def test_detail_check_on_rebuilt_identity_verifies_same_model(self):
+        _, w = self.rebuilt("SOUNDCORE R50i Wireless Bluetooth Earbuds - Black", "tech")
+        data = {"title": "Anker Soundcore R50i Wireless Bluetooth Earbuds Black Wireless Headset",
+                "localizedAspects": [{"name": "Model", "value": "R50i"}, {"name": "Colour", "value": "Black"}],
+                "conditionId": "1000", "price": {"value": "19.95", "currency": "GBP"},
+                "estimatedAvailabilities": [{"estimatedAvailabilityStatus": "IN_STOCK"}],
+                "shippingOptions": [{"shippingCostType": "FIXED", "shippingCost": {"value": "0", "currency": "GBP"}}]}
+        a = details.assess(data, {"item_id": "v1|1|0", "item_price": 19.95, "shipping": 0.0, "url": ""}, w,
+                           dt.datetime(2026, 12, 4, tzinfo=dt.timezone.utc))
+        self.assertEqual(a["status"], "verified_fields", a["reasons"])

@@ -14,7 +14,20 @@ def ident(snapshot):
     if cat in ('tech','fragrance','trainers','tools') and variant:i.variant=variant
     if fields.get('coverage'):
         i.coverage=True
-        i.variant={k:v for k,v in variant.items() if k!='coverage'}
+        if isinstance(fields.get('coverage_variant'),dict):
+            i.variant=dict(fields['coverage_variant'])
+        else:
+            # Older snapshots (before coverage_variant was persisted) carry only the marker:
+            # re-derive the structured variant from the stored query text.
+            i.variant={k:v for k,v in variant.items() if k!='coverage'}
+            if not i.variant:
+                from . import coverage as _cov
+                parser=_cov.PARSERS.get('trainers' if cat=='sportswear' else cat)
+                parsed=parser(query) if parser else None
+                if parsed is None and parser and cat in ('trainers','sportswear'):
+                    parsed=parser(str(query)+' trainers')
+                if parsed is not None and parsed.match.lower()==str(query).lower():
+                    i.variant=dict(parsed.variant)
     return i
 
 def hours(ts,when):
