@@ -60,3 +60,51 @@ def build_payload(embeds,content="",components=None):
     if os.getenv('MONEYHUNTER_AVATAR_URL'):payload['avatar_url']=os.environ['MONEYHUNTER_AVATAR_URL']
     if components:payload['components']=components
     return payload
+
+
+# Discord embed limits [S] discord.com/developers/docs/resources/message#embed-object-embed-limits:
+# title 256, description 4096, fields 25 (name 256 / value 1024), footer 2048, author 256,
+# and the SUM of all embed text in one message <= 6000; max 10 embeds per message.
+EMBED_TOTAL = 6000
+MAX_EMBEDS = 10
+
+
+def clamp(e):
+    """Clamp one embed to Discord's per-field limits (keeps _mh_ metadata untouched)."""
+    e = dict(e)
+    if 'title' in e: e['title'] = str(e['title'])[:256]
+    if 'description' in e: e['description'] = str(e['description'])[:4096]
+    if e.get('author'): e['author'] = {**e['author'], 'name': str(e['author'].get('name', ''))[:256]}
+    if e.get('footer'): e['footer'] = {**e['footer'], 'text': str(e['footer'].get('text', ''))[:2048]}
+    if 'fields' in e:
+        e['fields'] = [{**f, 'name': str(f.get('name', ''))[:256] or '\u200b', 'value': str(f.get('value', ''))[:1024] or '\u200b'} for f in e['fields'][:25]]
+    return e
+
+
+def embed_chars(e):
+    return (len(str(e.get('title', ''))) + len(str(e.get('description', ''))) + len(str((e.get('footer') or {}).get('text', '')))
+            + len(str((e.get('author') or {}).get('name', ''))) + sum(len(str(f.get('name', ''))) + len(str(f.get('value', ''))) for f in e.get('fields', [])))
+
+
+def split_messages(embeds):
+    """Group embeds into messages that each fit Discord's 6000-char / 10-embed limits.
+
+    An over-long single embed is trimmed from the END of its description (fields kept), so the
+    message is never rejected with HTTP 400. The price-proof check in build_payload still runs
+    on each part and holds anything whose supported price text was cut.
+    """
+    out, cur, size = [], [], 0
+    for e in (clamp(x) for x in embeds):
+        n = embed_chars(e)
+        if n > EMBED_TOTAL:
+            over = n - EMBED_TOTAL + 1
+            d = str(e.get('description', ''))
+            e['description'] = d[:max(0, len(d) - over - 1)] + '…' if over < len(d) else ''
+            while embed_chars(e) > EMBED_TOTAL and e.get('fields'):
+                e['fields'] = e['fields'][:-1]
+            n = embed_chars(e)
+        if cur and (size + n > EMBED_TOTAL or len(cur) >= MAX_EMBEDS):
+            out.append(cur); cur, size = [], 0
+        cur.append(e); size += n
+    if cur: out.append(cur)
+    return out

@@ -36,7 +36,7 @@ def proof(row,now=None):
         try:age=(now-dt.datetime.fromisoformat(m['observed_at'])).total_seconds()/3600
         except (ValueError,KeyError,TypeError):return deny('missing_observation_time')
         if not 0<=age<6:return deny('stale_or_future_estimate')
-        if m.get('model')!='competitor-asks-v1' or not number(m.get('suggested_listing')) or not number(m.get('estimated_resale')):return deny('missing_market_estimate')
+        if m.get('model') not in ('competitor-asks-v1','competitor-asks-v2') or not number(m.get('suggested_listing')) or not number(m.get('estimated_resale')):return deny('missing_market_estimate')
         hold=detail_hold_reason(m)
         if hold:return deny(hold)
         if m.get('competitor_coupon_unknown'):return deny('uncertain_competitor_coupon')

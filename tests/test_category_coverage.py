@@ -64,7 +64,7 @@ class BudgetAndRouting(unittest.TestCase):
     def test_fair_category_order_does_not_starve_legacy(self):
         rows=[('lego',str(i)) for i in range(15)]+[(c,'0') for c in ('trainers','tech','fragrance','gaming')]
         result=research_budget.fair_order(rows,lambda x:x[0],lambda x:x[1])
-        self.assertEqual([x[0] for x in result[:5]],['trainers','fragrance','tech','lego','gaming'])
+        self.assertEqual([x[0] for x in result[:5]],['trainers','tech','lego','gaming','fragrance'])
     def test_acquisition_batch_uses_actual_exact_variants_and_bounded_calls(self):
         raw={'title':'Nike P-6000 sizes 4 or 5','url':'https://example.com/synthetic-trainer','category':'trainers','desc':'Style Code: IM9013-001','price':50}
         payload=Source().payload()

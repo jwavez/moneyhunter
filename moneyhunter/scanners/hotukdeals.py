@@ -56,17 +56,37 @@ def online_status(title, description=""):
         return False
     return True
 
-def delivery_cost(title, description=""):
-    # Never concatenate title/description: an optional £29.99 battery followed
-    # by the description heading "Delivery" used to become £29.99 shipping.
+_AMT = r'£\s*(\d+(?:\.\d{1,2})?)'
+_CONDITIONAL = r'over|spend|prime|members|minimum|orders of'
+
+def delivery_info(title, description="", price=None):
+    """Return (inbound delivery £, basis) or (None, None) when the feed does not state it.
+
+    Never concatenate title/description: an optional £29.99 battery followed by the
+    description heading "Delivery" used to become £29.99 shipping.
+    """
     for text in (title,description):
-        t=text.lower()
-        if re.search(r'free (?:delivery|shipping|postage)|(?:delivery|shipping|postage) free',t) and not re.search(r'over|spend|prime|members|minimum|orders of',t):return 0.0
-        m=re.search(r'\b(?:delivery|shipping|postage)(?: cost| charge)?\s*[:=]?\s*£\s*(\d+(?:\.\d{1,2})?)',t)
-        if m:return float(m[1])
-        m=re.search(r'(?:^|[+;(])\s*£\s*(\d+(?:\.\d{1,2})?)\s+(?:delivery|shipping|postage)\b',t)
-        if m:return float(m[1])
-    return None
+        t=(text or "").lower()
+        if re.search(r'free (?:delivery|shipping|postage)|(?:delivery|shipping|postage) free',t) and not re.search(_CONDITIONAL,t):return 0.0,"free delivery stated"
+        m=re.search(r'\b(?:delivery|shipping|postage)(?: cost| charge)?\s*[:=]?\s*'+_AMT,t)
+        if m:return float(m[1]),"delivery charge stated"
+        m=re.search(r'(?:^|[+;(])\s*'+_AMT+r'\s+(?:delivery|shipping|postage)\b',t)
+        if m:return float(m[1]),"delivery charge stated"
+        # "Now £18.34 including delivery" / "£35.99 inc. delivery" / "£20 delivered": the stated
+        # amount already contains delivery. Only accepted when it matches the deal price (or no price given).
+        m=re.search(_AMT+r'\s*(?:\(|,)?\s*(?:including|incl\.?|inc\.?|with)\s+(?:free\s+)?(?:delivery|shipping|postage|p\s*&\s*p)\b|'+_AMT+r'\s+delivered\b',t)
+        if m:
+            amt=float(m[1] or m[2])
+            if price is None or abs(amt-float(price))<.005:return 0.0,"price stated as including delivery"
+        # Click & collect: "free C&C" / "free click & collect" is £0 with store/parcel-shop collection.
+        if re.search(r'free\s*(?:c\s*&\s*c|c\s*and\s*c|click\s*(?:&|and|\+)\s*collect|collection)\b',t) and not re.search(_CONDITIONAL,t):
+            return 0.0,"free click & collect (collection required)"
+        m=re.search(r'(?:^|[+;(,]|\bor\s)\s*'+_AMT+r'\s*(?:c\s*&\s*c|click\s*(?:&|and)\s*collect)\b',t)
+        if m:return float(m[1]),"click & collect charge stated (collection required)"
+    return None,None
+
+def delivery_cost(title, description="", price=None):
+    return delivery_info(title, description, price)[0]
 
 
 def scan(log=print) -> list:
@@ -133,11 +153,12 @@ def scan(log=print) -> list:
                 except (TypeError, ValueError, OverflowError):
                     LAST_DIAGNOSTICS["age_unknown"] += 1
                 keys.add(k)
+                _dl = delivery_info(title, desc, price)
                 by_link[link] = {}; out.append(by_link[link])
                 by_link[link].update({"title": title, "url": link, "price": price, "merchant": merchant,
                             "category": cat, "acquisition_urls": sorted(set(acquisition_urls)), "heat": heat, "thumb": thumb, "feed": p,
                             "delivery": delivery_speed(title, merchant), "desc": desc,
-                            "price_basis":price_basis,"inbound_delivery": delivery_cost(title, desc), "online_eligible": online_status(title, desc),
+                            "price_basis":price_basis,"inbound_delivery": _dl[0], "inbound_delivery_basis": _dl[1], "online_eligible": online_status(title, desc),
                             "pub": (it.findtext("pubDate") or "").strip()})
                 # Extract a bounded labelled identity BEFORE prose truncation.
                 # Keep original delivery/price parsing and the public body bound.

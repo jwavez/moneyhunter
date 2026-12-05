@@ -1,4 +1,4 @@
-"""Fee and cost engine. Rates [S] checked 7 Nov 2026: official eBay business fees help 4809 (all published rates exclusive of VAT).
+"""Fee and cost engine. Rates [S] re-checked 5 Dec 2026 (help 4809 "Last updated on 1 December, 2026"); first checked 7 Nov 2026: official eBay business fees help 4809 (all published rates exclusive of VAT).
 Scanner adds 20% fee VAT conservatively; promoted listings/account surcharges not modelled.
 - eBay UK private: no final value fee (ebay.co.uk help 4822)
 - eBay UK business: category FVF on item+postage, +£0.30 (<=£10) / £0.40 (>£10) per order, +0.35% regulatory (help 4809)
@@ -11,20 +11,38 @@ Scanner adds 20% fee VAT conservatively; promoted listings/account surcharges no
 from dataclasses import dataclass
 from .config import EBAY_FEE_VAT
 
-EBAY_BUSINESS_FVF = {  # [S] eBay UK business seller rate card (subset)
-    "trainers": [(100, 0.119), (None, 0.07)],   # 11.9%, 7% if price >= £100 (whole item)
+EBAY_BUSINESS_FVF = {  # [S] eBay UK business seller rate card (subset), help 4809, rates excl VAT
+    "trainers": [(100, 0.119), (None, 0.07)],   # #15709/#95672: 11.9%; 7% if ITEM price (excl postage) >= £100
     "sportswear": [(None, 0.119)],
-    "lego": [(None, 0.109)],
-    "fragrance": [(None, 0.109)],
-    "gaming": [(None, 0.099)],                  # video games & accessories; consoles differ
+    "lego": [(None, 0.109)],                    # Toys & Games #220
+    "fragrance": [(None, 0.109)],               # Health & Beauty
+    "gaming": [(None, 0.099)],                  # Video Games & Consoles #1249
+    "gaming_console": [(400, 0.069), (None, 0.02)],   # Video Game Consoles #139971
+    "tech": [(None, 0.099)],                    # Sound & Vision #293 / Computers #58058 / Mobile #15032 defaults
+    "tech_6_9": [(1000, 0.069), (None, 0.03)],  # Headphones #112529, Home Audio, TVs, Tablets, Laptops, Smart Phones
     "tools": [(750, 0.069), (None, 0.03)],      # power tools 6.9% to £750 then 3%
-    "default": [(None, 0.129)],                 # conservative fallback
+    "default": [(None, 0.129)],                 # Everything Else #99 (conservative fallback)
 }
+
+import re as _re
+_TECH_6_9 = _re.compile(r"\b(head ?phones?|ear ?buds?|ear ?phones?|airpods|in[- ]ear|over[- ]ear|on[- ]ear|noise[- ]cancell?ing (?:wireless )?(?:head|ear)|wh-?1000|wf-?1000|galaxy buds|pixel buds|soundbar|sound bar|av receiver|hifi|hi-fi|turntable|televisions?|\btv\b|oled tv|qled|ipad|tablet|kindle|e-?reader|laptop|macbook|chromebook|notebook pc|iphone|smartphone|galaxy s\d+|pixel \d+[a ]?(?:pro)?)\b", _re.I)
+_CONSOLE = _re.compile(r"\b(console|steam deck|rog ally|legion go)\b", _re.I)
+_NOT_CONSOLE = _re.compile(r"\b(controller|game ?pad|headset|charging|stand|case|skin|cover|game\b)", _re.I)
+
+def fee_category(category: str, title: str = "") -> str:
+    """Map a scanner category + title to the eBay UK fee row actually charged (help 4809)."""
+    t = title or ""
+    if category == "tech":
+        return "tech_6_9" if _TECH_6_9.search(t) else "tech"
+    if category == "gaming" and _CONSOLE.search(t) and not _NOT_CONSOLE.search(t):
+        return "gaming_console"
+    return category
 
 def ebay_business_fee(price: float, category: str, postage_charged: float = 0.0, vat: float = EBAY_FEE_VAT) -> float:
     total = price + postage_charged
     bands = EBAY_BUSINESS_FVF.get(category, EBAY_BUSINESS_FVF["default"])
     if category == "trainers":
+        # 7% applies when the ITEM selling price (excluding postage) is >= £100 [S] help 4809.
         pct = 0.07 if price >= 100 else 0.119
         fvf = total * pct
     else:
@@ -67,7 +85,13 @@ def net_profit(sale_price: float, buy_cost: float, platform: str, category: str,
     import math
     if not all(math.isfinite(x) and x >= 0 for x in (sale_price, buy_cost, postage, packaging, returns_pct)) or returns_pct >= 1:
         raise ValueError("invalid cost input")
-    fee = platform_fee(platform, sale_price, category)
+    if platform == "ebay_business":
+        # sale_price is the buyer's delivered total. eBay charges FVF on the total (item+postage),
+        # but band thresholds such as trainers' £100 test the ITEM price excluding postage.
+        item = max(0.0, sale_price - postage)
+        fee = ebay_business_fee(item, category, sale_price - item)
+    else:
+        fee = platform_fee(platform, sale_price, category)
     post = 0.0 if platform in ("vinted", "fb_cash") else postage   # Vinted buyer pays postage [S]
     ret = sale_price * returns_pct
     net = sale_price - fee - post - packaging - ret - buy_cost

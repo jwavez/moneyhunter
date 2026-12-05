@@ -14,14 +14,19 @@ def fields(raw,model=None,legacy=None):
     if m:
         listing=m['suggested_listing'];known=m.get('delivery_known',False);cost=m.get('landed_cost') if known else raw.get('price',m.get('item_price'))
         conditional=m.get('transport_validated') is False
-        net=None if conditional or cost is None else net_profit(listing,cost,'ebay_business',raw.get('category',m.get('category','default')),C.postage_for(raw.get('category',m.get('category','default'))),C.PACKAGING,C.RETURNS_ALLOWANCE).net
+        cat=raw.get('category',m.get('category','default'))
+        net=m.get('net') if known else m.get('net_before_unknown_delivery')
+        if net is None and not conditional and cost is not None:
+            net=net_profit(listing,cost,'ebay_business',m.get('fee_category') or cat,C.postage_for(cat),C.PACKAGING,C.RETURNS_ALLOWANCE).net
+        if conditional:net=None
         indicative=m.get('confidence')!='moderate' or m.get('seller_count',0)<5 or m.get('detail_status') not in (None,'not_required','verified_fields')
-        sell=f"£{listing:.2f} starting listing — {'INDICATIVE ONLY; limited/unverified comparators' if indicative else 'competitor-based, not guaranteed'}. Conservative sale model £{m['estimated_resale']:.2f}."
-        profit='UNKNOWN — actual compliant parcel/packaging costs unverified; conditional scenario below is not actual profit.' if conditional else 'UNKNOWN — acquisition cost not supplied.' if net is None else f"{'Estimated' if known else 'At most'} {signed(net)} at £{listing:.2f} sale"+(' after known inbound and configured selling costs.' if known else ' BEFORE UNKNOWN inbound delivery; actual net/ROI UNKNOWN.')
-        conservative=m.get('net') if known else m.get('net_before_unknown_delivery')
-        if conservative is not None:profit+=f" Conservative £{m['estimated_resale']:.2f} sale: {signed(conservative)}"+(' net.' if known else ' before unknown delivery.')
-        if m.get('above_budget'):decision='ABOVE BUDGET — WATCH ONLY; no purchase approval.'+(' SKIP: estimated loss even before delivery.' if (net is not None and net<0) or (conservative is not None and conservative<0) else '')
-        elif (net is not None and net<0) or (conservative is not None and conservative<0):decision='SKIP — estimated loss'+(' even before unknown inbound delivery.' if not known else ' after selling costs.')
+        sell=f"£{listing:.2f} starting listing (1p under cheapest NEW UK delivered ask) — {'INDICATIVE ONLY; limited/unverified comparators' if indicative else 'competitor asks, not sold or guaranteed'}."
+        profit='UNKNOWN — actual compliant parcel/packaging costs unverified; conditional scenario below is not actual profit.' if conditional else 'UNKNOWN — acquisition cost not supplied.' if net is None else f"{'Estimated' if known else 'At most'} {signed(net)} at £{listing:.2f} sale after eBay business fees, postage, packaging and returns allowance"+('.' if known else ' — inbound delivery UNKNOWN, so this is an upper bound.')
+        conservative=m.get('net_conservative') if known else m.get('net_conservative_before_unknown_delivery')
+        if conservative is not None and not conditional:profit+=f" Downside if you must undercut 3% (£{m['estimated_resale']:.2f}): {signed(conservative)}."
+        loss=net is not None and net<0
+        if m.get('above_budget'):decision='ABOVE BUDGET — WATCH ONLY; no purchase approval.'+(' SKIP: estimated loss.' if loss else '')
+        elif loss:decision='SKIP — estimated loss'+(' even before unknown inbound delivery.' if not known else ' after selling costs.')
         elif conditional:decision='RESEARCH ONLY — actual perfume transport and profit unvalidated.'
         elif m.get('estimated_opportunity'):decision='STRONG CHECK — NOT a verified BUY; verify stock, exact item and checkout costs.'
         elif m.get('worth_reviewing'):decision='MANUAL REVIEW — NOT a verified BUY.'

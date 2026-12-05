@@ -101,11 +101,13 @@ class CoverageDetailChecks(unittest.TestCase):
 
 
 class DetailSlotRotation(unittest.TestCase):
-    def test_fragrance_gets_a_turn(self):
+    def test_fragrance_gets_leftover_turn_only(self):
         dem = [{"category": c, "identity": c + str(n)} for c in ("trainers", "tech", "fragrance") for n in range(3)]
         got = [[g["category"] for g in details.plan_slot_grants(dem, limit=4, rotation=r)] for r in range(3)]
-        self.assertTrue(any("fragrance" in g for g in got))
-        self.assertNotIn("fragrance", got[0])
+        self.assertTrue(all("fragrance" not in g for g in got))
+        dem = [{"category": c, "identity": c + str(n)} for c in ("trainers", "fragrance") for n in range(3)]
+        got = [g["category"] for g in details.plan_slot_grants(dem, limit=4, rotation=0)]
+        self.assertEqual(got.count("trainers"), 3); self.assertEqual(got.count("fragrance"), 1)
 
 
 class StaleResearchWindow(unittest.TestCase):
