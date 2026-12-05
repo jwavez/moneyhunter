@@ -16,8 +16,8 @@
       "item_price": 32.4,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/a4YOn/5056648_1/re/300x300/qt/55/5056648_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/a4YOn/5056648_1/re/300x300/qt/55/5056648_1.jpg",
         "https://images.hotukdeals.com/threads/raw/a4YOn/5056648_1/re/150x150/qt/55/5056648_1.jpg"
@@ -1429,8 +1429,8 @@
       "item_price": 35.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/hUjpR/5056777_1/re/300x300/qt/55/5056777_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/hUjpR/5056777_1/re/300x300/qt/55/5056777_1.jpg",
         "https://images.hotukdeals.com/threads/raw/hUjpR/5056777_1/re/150x150/qt/55/5056777_1.jpg"
@@ -1769,7 +1769,7 @@
         "inbound_delivery_basis": "price stated as including delivery",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.8h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -2046,7 +2046,7 @@
         },
         "est_sell_robust": 56.58,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.8
       },
       "publication_proof": {
         "ok": false,
@@ -2068,8 +2068,8 @@
       "item_price": 36.9,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/lqgCz/5056806_1/re/300x300/qt/55/5056806_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/lqgCz/5056806_1/re/300x300/qt/55/5056806_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lqgCz/5056806_1/re/150x150/qt/55/5056806_1.jpg"
@@ -2539,7 +2539,7 @@
         "inbound_delivery_basis": "free click & collect, collection required",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -2955,7 +2955,7 @@
         },
         "est_sell_robust": 49.91,
         "stale_research_only": true,
-        "observation_age_hours": 11.6
+        "observation_age_hours": 12.2
       },
       "publication_proof": {
         "ok": false,
@@ -2977,8 +2977,8 @@
       "item_price": 52.19,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/MfTUu/5056660_1/re/300x300/qt/55/5056660_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/MfTUu/5056660_1/re/300x300/qt/55/5056660_1.jpg",
         "https://images.hotukdeals.com/threads/raw/MfTUu/5056660_1/re/150x150/qt/55/5056660_1.jpg"
@@ -3445,7 +3445,7 @@
         "inbound_delivery_basis": "free click & collect, collection required",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -3860,7 +3860,7 @@
         },
         "est_sell_robust": 74.0,
         "stale_research_only": true,
-        "observation_age_hours": 15.0
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -3882,8 +3882,8 @@
       "item_price": 6.75,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/clSPa/5056948_1/re/300x300/qt/55/5056948_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/clSPa/5056948_1/re/300x300/qt/55/5056948_1.jpg",
         "https://images.hotukdeals.com/threads/raw/clSPa/5056948_1/re/150x150/qt/55/5056948_1.jpg"
@@ -6871,7 +6871,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -7639,7 +7639,7 @@
         },
         "est_sell_robust": 15.63,
         "stale_research_only": true,
-        "observation_age_hours": 15.6
+        "observation_age_hours": 16.2
       },
       "publication_proof": {
         "ok": false,
@@ -7661,8 +7661,8 @@
       "item_price": 8.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/NBCJV/5055685_1/re/300x300/qt/55/5055685_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/NBCJV/5055685_1/re/300x300/qt/55/5055685_1.jpg",
         "https://images.hotukdeals.com/threads/raw/NBCJV/5055685_1/re/150x150/qt/55/5055685_1.jpg",
@@ -8588,7 +8588,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 13.9h old (supported prices need <6h); research only",
+          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -9271,7 +9271,7 @@
         },
         "est_sell_robust": 15.09,
         "stale_research_only": true,
-        "observation_age_hours": 13.9
+        "observation_age_hours": 14.5
       },
       "publication_proof": {
         "ok": false,
@@ -9291,19 +9291,19 @@
       "offer_ambiguity": null,
       "merchant": "John Lewis &amp; Partners",
       "item_price": 10.39,
-      "image_status": "pending_photo",
-      "image_verified_url": "",
-      "image_verified_until": null,
-      "image_checked_at": null,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/300x300/qt/55/5053491_1.jpg",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/300x300/qt/55/5053491_1.jpg",
         "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/150x150/qt/55/5053491_1.jpg",
         "https://i.ebayimg.com/images/g/iTkAAeSw9CdrA2pb/s-l225.jpg",
         "https://i.ebayimg.com/images/g/iLgAAeSwOsNrDdWL/s-l225.jpg"
       ],
-      "thumb": "",
-      "image_basis": "",
-      "image_source_url": "",
+      "thumb": "https://images.hotukdeals.com/threads/raw/OiDEO/5053491_1/re/300x300/qt/55/5053491_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/harry-potter-76460-hogwarts-castle-sorting-hat-ceremony-5053491",
       "landed_cost": null,
       "breakeven_sell": 19.35,
       "sell_for_minimum_profit": 28.93,
@@ -9524,7 +9524,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -9688,7 +9688,7 @@
         },
         "est_sell_robust": 9.69,
         "stale_research_only": true,
-        "observation_age_hours": 14.5
+        "observation_age_hours": 15.0
       },
       "publication_proof": {
         "ok": false,
@@ -9710,8 +9710,8 @@
       "item_price": 10.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y8gOt/5054442_1/re/300x300/qt/55/5054442_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y8gOt/5054442_1/re/300x300/qt/55/5054442_1.jpg",
         "https://images.hotukdeals.com/threads/raw/aOHfD/5053371_1/re/300x300/qt/55/5053371_1.jpg",
@@ -10726,7 +10726,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -11664,7 +11664,7 @@
         },
         "est_sell_robust": 16.95,
         "stale_research_only": true,
-        "observation_age_hours": 15.6
+        "observation_age_hours": 16.2
       },
       "publication_proof": {
         "ok": false,
@@ -13809,8 +13809,8 @@
       "item_price": 12.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/i7SpO/5054596_1/re/300x300/qt/55/5054596_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/i7SpO/5054596_1/re/300x300/qt/55/5054596_1.jpg",
         "https://images.hotukdeals.com/threads/raw/i7SpO/5054596_1/re/150x150/qt/55/5054596_1.jpg",
@@ -13832,7 +13832,7 @@
       "priority": 10,
       "first_seen": "2026-12-02T13:09:52+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Pok%C3%A9mon+SMART+Play%3A+Berry+Bash+with+Bulbasaur+and+Bidoof+72155+%28+no+rush%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
+      "ask_status": "stale_research_wide_spread",
       "ask_context": {
         "kind": "active_ask",
         "query": "LEGO 72155",
@@ -14791,7 +14791,8 @@
         },
         "query_aliases": [
           "LEGO Pok\u00e9mon SMART Play: Berry Bash with Bulbasaur and Bidoof 72155 (\u00a311.40 no rush)"
-        ]
+        ],
+        "stale_research_only": true
       },
       "ask_estimate": {
         "model": "competitor-asks-v2",
@@ -14869,8 +14870,9 @@
         "conservative_basis": "Downside only: 3% under the cheapest competitor; not stacked into net or gates",
         "inbound_delivery": null,
         "inbound_delivery_basis": null,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
+          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -15899,11 +15901,13 @@
           "robust_reasons": [],
           "basis": "P30 of matched NEW UK Buy It Now delivered asking totals from distinct sellers; active asks are an upper bound on sold prices. Not sold evidence."
         },
-        "est_sell_robust": 17.98
+        "est_sell_robust": 17.98,
+        "stale_research_only": true,
+        "observation_age_hours": 6.5
       },
       "publication_proof": {
         "ok": false,
-        "reason": "low_price_not_supported"
+        "reason": "stale_or_future_estimate"
       }
     },
     {
@@ -15921,8 +15925,8 @@
       "item_price": 12.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/5CSZR/5054313_1/re/300x300/qt/55/5054313_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/5CSZR/5054313_1/re/300x300/qt/55/5054313_1.jpg",
         "https://images.hotukdeals.com/threads/raw/5CSZR/5054313_1/re/150x150/qt/55/5054313_1.jpg",
@@ -16264,7 +16268,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.7h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -16541,7 +16545,7 @@
         },
         "est_sell_robust": 24.25,
         "stale_research_only": true,
-        "observation_age_hours": 8.2
+        "observation_age_hours": 8.7
       },
       "publication_proof": {
         "ok": false,
@@ -16563,8 +16567,8 @@
       "item_price": 12.59,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/300x300/qt/55/5052147_1.jpg",
         "https://images.hotukdeals.com/threads/raw/m42NA/5052147_1/re/150x150/qt/55/5052147_1.jpg",
@@ -17375,8 +17379,8 @@
       "item_price": 12.96,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/300x300/qt/55/5052625_1.jpg",
         "https://images.hotukdeals.com/threads/raw/gAsBs/5052625_1/re/150x150/qt/55/5052625_1.jpg",
@@ -18607,8 +18611,8 @@
       "item_price": 12.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/GLDYY/5055554_1/re/300x300/qt/55/5055554_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/GLDYY/5055554_1/re/300x300/qt/55/5055554_1.jpg",
         "https://images.hotukdeals.com/threads/raw/GLDYY/5055554_1/re/150x150/qt/55/5055554_1.jpg",
@@ -19636,7 +19640,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -20634,7 +20638,7 @@
         },
         "est_sell_robust": 20.88,
         "stale_research_only": true,
-        "observation_age_hours": 15.0
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -20656,8 +20660,8 @@
       "item_price": 13.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/JwJij/5056550_1/re/300x300/qt/55/5056550_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/JwJij/5056550_1/re/300x300/qt/55/5056550_1.jpg",
         "https://images.hotukdeals.com/threads/raw/JwJij/5056550_1/re/150x150/qt/55/5056550_1.jpg"
@@ -21776,7 +21780,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.7h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -22871,7 +22875,7 @@
         },
         "est_sell_robust": 18.41,
         "stale_research_only": true,
-        "observation_age_hours": 16.2
+        "observation_age_hours": 16.7
       },
       "publication_proof": {
         "ok": false,
@@ -22893,8 +22897,8 @@
       "item_price": 14.39,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/i96tW/5054476_1/re/300x300/qt/55/5054476_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/i96tW/5054476_1/re/300x300/qt/55/5054476_1.jpg",
         "https://images.hotukdeals.com/threads/raw/i96tW/5054476_1/re/150x150/qt/55/5054476_1.jpg",
@@ -23836,7 +23840,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -24743,7 +24747,7 @@
         },
         "est_sell_robust": 21.62,
         "stale_research_only": true,
-        "observation_age_hours": 7.6
+        "observation_age_hours": 8.2
       },
       "publication_proof": {
         "ok": false,
@@ -25708,7 +25712,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -26593,7 +26597,7 @@
         },
         "est_sell_robust": 23.76,
         "stale_research_only": true,
-        "observation_age_hours": 15.0
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -27604,7 +27608,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 13.3h old (supported prices need <6h); research only",
+          "Comparator snapshot is 13.9h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -28561,7 +28565,7 @@
         },
         "est_sell_robust": 21.62,
         "stale_research_only": true,
-        "observation_age_hours": 13.3
+        "observation_age_hours": 13.9
       },
       "publication_proof": {
         "ok": false,
@@ -29687,7 +29691,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -30741,7 +30745,7 @@
         },
         "est_sell_robust": 24.04,
         "stale_research_only": true,
-        "observation_age_hours": 15.0
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -30763,8 +30767,8 @@
       "item_price": 15.3,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/iJzOm/5054148_1/re/300x300/qt/55/5054148_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/iJzOm/5054148_1/re/300x300/qt/55/5054148_1.jpg",
         "https://images.hotukdeals.com/threads/raw/iJzOm/5054148_1/re/150x150/qt/55/5054148_1.jpg",
@@ -33456,8 +33460,8 @@
       "item_price": 15.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/300x300/qt/55/5051994_1.jpg",
         "https://images.hotukdeals.com/threads/raw/v3Bzq/5051994_1/re/150x150/qt/55/5051994_1.jpg",
@@ -35945,8 +35949,8 @@
       "item_price": 17.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/19LYe/5055743_1/re/300x300/qt/55/5055743_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/19LYe/5055743_1/re/300x300/qt/55/5055743_1.jpg",
         "https://images.hotukdeals.com/threads/raw/19LYe/5055743_1/re/150x150/qt/55/5055743_1.jpg",
@@ -38598,8 +38602,8 @@
       "item_price": 19.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/XLwhN/5055648_1/re/300x300/qt/55/5055648_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/XLwhN/5055648_1/re/300x300/qt/55/5055648_1.jpg",
         "https://images.hotukdeals.com/threads/raw/XLwhN/5055648_1/re/150x150/qt/55/5055648_1.jpg",
@@ -39653,7 +39657,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -40679,7 +40683,7 @@
         },
         "est_sell_robust": 29.64,
         "stale_research_only": true,
-        "observation_age_hours": 14.5
+        "observation_age_hours": 15.0
       },
       "publication_proof": {
         "ok": false,
@@ -41692,7 +41696,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 13.3h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -42629,7 +42633,7 @@
         },
         "est_sell_robust": 27.73,
         "stale_research_only": true,
-        "observation_age_hours": 12.8
+        "observation_age_hours": 13.3
       },
       "publication_proof": {
         "ok": false,
@@ -43355,7 +43359,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.8h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -44008,7 +44012,7 @@
         },
         "est_sell_robust": 44.99,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.8
       },
       "publication_proof": {
         "ok": false,
@@ -44030,8 +44034,8 @@
       "item_price": 25.64,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/LNYnF/5054607_1/re/300x300/qt/55/5054607_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/LNYnF/5054607_1/re/300x300/qt/55/5054607_1.jpg",
         "https://images.hotukdeals.com/threads/raw/LNYnF/5054607_1/re/150x150/qt/55/5054607_1.jpg",
@@ -44933,7 +44937,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -45769,7 +45773,7 @@
         },
         "est_sell_robust": 39.59,
         "stale_research_only": true,
-        "observation_age_hours": 6.5
+        "observation_age_hours": 7.1
       },
       "publication_proof": {
         "ok": false,
@@ -46170,8 +46174,8 @@
       "item_price": 26.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/ykzuy/5056203_1/re/300x300/qt/55/5056203_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/ykzuy/5056203_1/re/300x300/qt/55/5056203_1.jpg",
         "https://images.hotukdeals.com/threads/raw/ykzuy/5056203_1/re/150x150/qt/55/5056203_1.jpg",
@@ -46549,7 +46553,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.7h old (supported prices need <6h); research only",
           "Low competing offers advertise coupons; check effective competition before buying",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -46872,7 +46876,7 @@
         },
         "est_sell_robust": 38.99,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.7
       },
       "publication_proof": {
         "ok": false,
@@ -47165,7 +47169,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.7h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -47374,7 +47378,7 @@
         },
         "est_sell_robust": 41.43,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.7
       },
       "publication_proof": {
         "ok": false,
@@ -47758,7 +47762,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.0h old (supported prices need <6h); research only",
+          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -48059,7 +48063,7 @@
         },
         "est_sell_robust": 56.86,
         "stale_research_only": true,
-        "observation_age_hours": 11.0
+        "observation_age_hours": 11.6
       },
       "publication_proof": {
         "ok": false,
@@ -48494,7 +48498,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 13.9h old (supported prices need <6h); research only",
+          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -48848,7 +48852,7 @@
         },
         "est_sell_robust": 33.8,
         "stale_research_only": true,
-        "observation_age_hours": 13.9
+        "observation_age_hours": 14.5
       },
       "publication_proof": {
         "ok": false,
@@ -48870,8 +48874,8 @@
       "item_price": 31.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Clszn/5056245_1/re/300x300/qt/55/5056245_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Clszn/5056245_1/re/300x300/qt/55/5056245_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Clszn/5056245_1/re/150x150/qt/55/5056245_1.jpg",
@@ -49956,7 +49960,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.0h old (supported prices need <6h); research only",
+          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
           "Low competing offers advertise coupons; check effective competition before buying",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -51010,7 +51014,7 @@
         },
         "est_sell_robust": 34.83,
         "stale_research_only": true,
-        "observation_age_hours": 11.0
+        "observation_age_hours": 11.6
       },
       "publication_proof": {
         "ok": false,
@@ -51032,8 +51036,8 @@
       "item_price": 32.89,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/lmhD6/5054032_1/re/300x300/qt/55/5054032_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/lmhD6/5054032_1/re/300x300/qt/55/5054032_1.jpg",
         "https://images.hotukdeals.com/threads/raw/lmhD6/5054032_1/re/150x150/qt/55/5054032_1.jpg",
@@ -52449,8 +52453,8 @@
       "item_price": 32.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/u86rK/5054380_1/re/300x300/qt/55/5054380_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/u86rK/5054380_1/re/300x300/qt/55/5054380_1.jpg",
         "https://images.hotukdeals.com/threads/raw/u86rK/5054380_1/re/150x150/qt/55/5054380_1.jpg",
@@ -53151,7 +53155,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -53804,7 +53808,7 @@
         },
         "est_sell_robust": 44.24,
         "stale_research_only": true,
-        "observation_age_hours": 7.1
+        "observation_age_hours": 7.6
       },
       "publication_proof": {
         "ok": false,
@@ -53826,8 +53830,8 @@
       "item_price": 34.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/LLTA4/5056294_1/re/300x300/qt/55/5056294_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/LLTA4/5056294_1/re/300x300/qt/55/5056294_1.jpg",
         "https://images.hotukdeals.com/threads/raw/LLTA4/5056294_1/re/150x150/qt/55/5056294_1.jpg",
@@ -54436,7 +54440,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 10.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 11.0h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -54996,7 +55000,7 @@
         },
         "est_sell_robust": 50.88,
         "stale_research_only": true,
-        "observation_age_hours": 10.5
+        "observation_age_hours": 11.0
       },
       "publication_proof": {
         "ok": false,
@@ -55018,8 +55022,8 @@
       "item_price": 34.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/AdrhB/5056100_1/re/300x300/qt/55/5056100_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/AdrhB/5056100_1/re/300x300/qt/55/5056100_1.jpg",
         "https://images.hotukdeals.com/threads/raw/AdrhB/5056100_1/re/150x150/qt/55/5056100_1.jpg",
@@ -55628,7 +55632,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 10.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 11.0h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -56188,7 +56192,7 @@
         },
         "est_sell_robust": 50.88,
         "stale_research_only": true,
-        "observation_age_hours": 10.5
+        "observation_age_hours": 11.0
       },
       "publication_proof": {
         "ok": false,
@@ -58441,8 +58445,8 @@
       "item_price": 36.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/orMni/5054789_1/re/300x300/qt/55/5054789_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/orMni/5054789_1/re/300x300/qt/55/5054789_1.jpg",
         "https://images.hotukdeals.com/threads/raw/orMni/5054789_1/re/150x150/qt/55/5054789_1.jpg",
@@ -60398,8 +60402,8 @@
       "item_price": 36.26,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/LdcS5/5056771_1/re/300x300/qt/55/5056771_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/LdcS5/5056771_1/re/300x300/qt/55/5056771_1.jpg",
         "https://images.hotukdeals.com/threads/raw/LdcS5/5056771_1/re/150x150/qt/55/5056771_1.jpg",
@@ -60852,7 +60856,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.7h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -61246,7 +61250,7 @@
         },
         "est_sell_robust": 43.07,
         "stale_research_only": true,
-        "observation_age_hours": 16.2
+        "observation_age_hours": 16.7
       },
       "publication_proof": {
         "ok": false,
@@ -61858,7 +61862,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 10.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 11.0h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -62396,7 +62400,7 @@
         },
         "est_sell_robust": 49.31,
         "stale_research_only": true,
-        "observation_age_hours": 10.5
+        "observation_age_hours": 11.0
       },
       "publication_proof": {
         "ok": false,
@@ -62893,7 +62897,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 9.9h old (supported prices need <6h); research only",
+          "Comparator snapshot is 10.5h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -63313,7 +63317,7 @@
         },
         "est_sell_robust": 53.91,
         "stale_research_only": true,
-        "observation_age_hours": 9.9
+        "observation_age_hours": 10.5
       },
       "publication_proof": {
         "ok": false,
@@ -64255,7 +64259,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 9.9h old (supported prices need <6h); research only",
+          "Comparator snapshot is 10.5h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -65115,7 +65119,7 @@
         },
         "est_sell_robust": 53.38,
         "stale_research_only": true,
-        "observation_age_hours": 9.9
+        "observation_age_hours": 10.5
       },
       "publication_proof": {
         "ok": false,
@@ -65137,8 +65141,8 @@
       "item_price": 40.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Y2eEt/5054557_1/re/300x300/qt/55/5054557_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Y2eEt/5054557_1/re/300x300/qt/55/5054557_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Y2eEt/5054557_1/re/150x150/qt/55/5054557_1.jpg",
@@ -65295,7 +65299,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -65389,7 +65393,7 @@
         },
         "est_sell_robust": 43.38,
         "stale_research_only": true,
-        "observation_age_hours": 7.1
+        "observation_age_hours": 7.6
       },
       "publication_proof": {
         "ok": false,
@@ -65884,7 +65888,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 9.3h old (supported prices need <6h); research only",
+          "Comparator snapshot is 9.9h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -66299,7 +66303,7 @@
         },
         "est_sell_robust": 48.2,
         "stale_research_only": true,
-        "observation_age_hours": 9.3
+        "observation_age_hours": 9.9
       },
       "publication_proof": {
         "ok": false,
@@ -66321,8 +66325,8 @@
       "item_price": 43.2,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/24XSa/5056050_1/re/300x300/qt/55/5056050_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/24XSa/5056050_1/re/300x300/qt/55/5056050_1.jpg",
         "https://images.hotukdeals.com/threads/raw/24XSa/5056050_1/re/150x150/qt/55/5056050_1.jpg",
@@ -66862,7 +66866,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -67350,7 +67354,7 @@
         },
         "est_sell_robust": 56.31,
         "stale_research_only": true,
-        "observation_age_hours": 11.6
+        "observation_age_hours": 12.2
       },
       "publication_proof": {
         "ok": false,
@@ -67372,8 +67376,8 @@
       "item_price": 43.52,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/a6WYV/5056802_1/re/300x300/qt/55/5056802_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/a6WYV/5056802_1/re/300x300/qt/55/5056802_1.jpg",
         "https://images.hotukdeals.com/threads/raw/a6WYV/5056802_1/re/150x150/qt/55/5056802_1.jpg",
@@ -68093,7 +68097,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
           "Low competing offers advertise coupons; check effective competition before buying",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -68767,7 +68771,7 @@
         },
         "est_sell_robust": 70.84,
         "stale_research_only": true,
-        "observation_age_hours": 15.6
+        "observation_age_hours": 16.2
       },
       "publication_proof": {
         "ok": false,
@@ -69425,7 +69429,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -70008,7 +70012,7 @@
         },
         "est_sell_robust": 64.3,
         "stale_research_only": true,
-        "observation_age_hours": 14.5
+        "observation_age_hours": 15.0
       },
       "publication_proof": {
         "ok": false,
@@ -71038,7 +71042,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.7h old (supported prices need <6h); research only",
           "Low competing offers advertise coupons; check effective competition before buying",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -71989,7 +71993,7 @@
         },
         "est_sell_robust": 52.79,
         "stale_research_only": true,
-        "observation_age_hours": 16.2
+        "observation_age_hours": 16.7
       },
       "publication_proof": {
         "ok": false,
@@ -72011,8 +72015,8 @@
       "item_price": 45.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/Md7wh/5056902_1/re/300x300/qt/55/5056902_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/Md7wh/5056902_1/re/300x300/qt/55/5056902_1.jpg",
         "https://images.hotukdeals.com/threads/raw/Md7wh/5056902_1/re/150x150/qt/55/5056902_1.jpg"
@@ -72927,7 +72931,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 9.3h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -73786,7 +73790,7 @@
         },
         "est_sell_robust": 50.27,
         "stale_research_only": true,
-        "observation_age_hours": 8.8
+        "observation_age_hours": 9.3
       },
       "publication_proof": {
         "ok": false,
@@ -73808,8 +73812,8 @@
       "item_price": 45.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/a6WYV/5056802_1/re/300x300/qt/55/5056802_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/a6WYV/5056802_1/re/300x300/qt/55/5056802_1.jpg",
         "https://images.hotukdeals.com/threads/raw/a6WYV/5056802_1/re/150x150/qt/55/5056802_1.jpg"
@@ -74527,7 +74531,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field = free, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
           "Low competing offers advertise coupons; check effective competition before buying",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -75201,7 +75205,7 @@
         },
         "est_sell_robust": 70.84,
         "stale_research_only": true,
-        "observation_age_hours": 15.6
+        "observation_age_hours": 16.2
       },
       "publication_proof": {
         "ok": false,
@@ -75222,18 +75226,18 @@
       "merchant": "Very",
       "item_price": 48.59,
       "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/XWi0E/5055977_1/re/300x300/qt/55/5055977_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/rIHjh/5056523_1/re/300x300/qt/55/5056523_1.jpg",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/rIHjh/5056523_1/re/300x300/qt/55/5056523_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/rIHjh/5056523_1/re/150x150/qt/55/5056523_1.jpg",
         "https://images.hotukdeals.com/threads/raw/XWi0E/5055977_1/re/300x300/qt/55/5055977_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/XWi0E/5055977_1/re/150x150/qt/55/5055977_1.jpg",
-        "https://i.ebayimg.com/images/g/mbkAAeSwj8NqisFg/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/y9wAAeSwK4lp9Io0/s-l225.jpg"
+        "https://images.hotukdeals.com/threads/raw/XWi0E/5055977_1/re/150x150/qt/55/5055977_1.jpg"
       ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/XWi0E/5055977_1/re/300x300/qt/55/5055977_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-editions-scuderia-ferrari-hp-charles-leclerc-helmet-43014-5055977",
+      "thumb": "https://images.hotukdeals.com/threads/raw/rIHjh/5056523_1/re/300x300/qt/55/5056523_1.jpg",
+      "image_basis": "Reference product image for same exact LEGO set, not actual listing-condition evidence",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-editions-scuderia-ferrari-hp-charles-leclerc-helmet-43014-wvoucher-5056523",
       "landed_cost": null,
       "breakeven_sell": 65.1,
       "sell_for_minimum_profit": 88.38,
@@ -75901,7 +75905,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -76528,7 +76532,7 @@
         },
         "est_sell_robust": 69.12,
         "stale_research_only": true,
-        "observation_age_hours": 8.2
+        "observation_age_hours": 8.8
       },
       "publication_proof": {
         "ok": false,
@@ -76550,8 +76554,8 @@
       "item_price": 49.47,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/9CcXj/5055329_1/re/300x300/qt/55/5055329_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/9CcXj/5055329_1/re/300x300/qt/55/5055329_1.jpg",
         "https://images.hotukdeals.com/threads/raw/9CcXj/5055329_1/re/150x150/qt/55/5055329_1.jpg"
@@ -76962,7 +76966,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field = free, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
           "eBay acquisition listing identity missing; self-exclusion not confirmed",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -77312,7 +77316,7 @@
         },
         "est_sell_robust": 78.84,
         "stale_research_only": true,
-        "observation_age_hours": 14.5
+        "observation_age_hours": 15.0
       },
       "publication_proof": {
         "ok": false,
@@ -77334,8 +77338,8 @@
       "item_price": 49.49,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/HCVe1/5056954_1/re/300x300/qt/55/5056954_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/HCVe1/5056954_1/re/300x300/qt/55/5056954_1.jpg",
         "https://images.hotukdeals.com/threads/raw/HCVe1/5056954_1/re/150x150/qt/55/5056954_1.jpg",
@@ -78093,7 +78097,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
           "Low competing offers advertise coupons; check effective competition before buying",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -78811,7 +78815,7 @@
         },
         "est_sell_robust": 70.19,
         "stale_research_only": true,
-        "observation_age_hours": 11.6
+        "observation_age_hours": 12.2
       },
       "publication_proof": {
         "ok": false,
@@ -78833,11 +78837,13 @@
       "item_price": 49.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/JSqNu/5056513_1/re/300x300/qt/55/5056513_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/JSqNu/5056513_1/re/300x300/qt/55/5056513_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/JSqNu/5056513_1/re/150x150/qt/55/5056513_1.jpg"
+        "https://images.hotukdeals.com/threads/raw/JSqNu/5056513_1/re/150x150/qt/55/5056513_1.jpg",
+        "https://i.ebayimg.com/images/g/J6oAAeSwXx5rCI3r/s-l225.jpg",
+        "https://i.ebayimg.com/images/g/N1IAAeSwiNBrBKpB/s-l225.jpg"
       ],
       "thumb": "https://images.hotukdeals.com/threads/raw/JSqNu/5056513_1/re/300x300/qt/55/5056513_1.jpg",
       "image_basis": "Own offer/feed product image",
@@ -80046,7 +80052,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -80470,7 +80476,7 @@
         },
         "est_sell_robust": 58.05,
         "stale_research_only": true,
-        "observation_age_hours": 14.5
+        "observation_age_hours": 15.0
       },
       "publication_proof": {
         "ok": false,
@@ -80491,18 +80497,18 @@
       "merchant": "Amazon",
       "item_price": 51.29,
       "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/oAjaB/5054369_1/re/300x300/qt/55/5054369_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/rIHjh/5056523_1/re/300x300/qt/55/5056523_1.jpg",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/rIHjh/5056523_1/re/300x300/qt/55/5056523_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/rIHjh/5056523_1/re/150x150/qt/55/5056523_1.jpg",
         "https://images.hotukdeals.com/threads/raw/oAjaB/5054369_1/re/300x300/qt/55/5054369_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/oAjaB/5054369_1/re/150x150/qt/55/5054369_1.jpg",
-        "https://i.ebayimg.com/images/g/mbkAAeSwj8NqisFg/s-l225.jpg",
-        "https://i.ebayimg.com/images/g/y9wAAeSwK4lp9Io0/s-l225.jpg"
+        "https://images.hotukdeals.com/threads/raw/oAjaB/5054369_1/re/150x150/qt/55/5054369_1.jpg"
       ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/oAjaB/5054369_1/re/300x300/qt/55/5054369_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-editions-scuderia-ferrari-hp-charles-leclerc-helmet-43014-5054369",
+      "thumb": "https://images.hotukdeals.com/threads/raw/rIHjh/5056523_1/re/300x300/qt/55/5056523_1.jpg",
+      "image_basis": "Reference product image for same exact LEGO set, not actual listing-condition evidence",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-editions-scuderia-ferrari-hp-charles-leclerc-helmet-43014-wvoucher-5056523",
       "landed_cost": null,
       "breakeven_sell": 68.33,
       "sell_for_minimum_profit": 92.91,
@@ -81170,7 +81176,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -81797,7 +81803,7 @@
         },
         "est_sell_robust": 69.12,
         "stale_research_only": true,
-        "observation_age_hours": 8.2
+        "observation_age_hours": 8.8
       },
       "publication_proof": {
         "ok": false,
@@ -81819,8 +81825,8 @@
       "item_price": 51.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/9h3Lg/5056452_1/re/300x300/qt/55/5056452_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/9h3Lg/5056452_1/re/300x300/qt/55/5056452_1.jpg",
         "https://images.hotukdeals.com/threads/raw/9h3Lg/5056452_1/re/150x150/qt/55/5056452_1.jpg",
@@ -82627,7 +82633,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Low competing offers advertise coupons; check effective competition before buying",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -83396,7 +83402,7 @@
         },
         "est_sell_robust": 60.68,
         "stale_research_only": true,
-        "observation_age_hours": 6.5
+        "observation_age_hours": 7.1
       },
       "publication_proof": {
         "ok": false,
@@ -83984,7 +83990,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.7h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -84498,7 +84504,7 @@
         },
         "est_sell_robust": 56.99,
         "stale_research_only": true,
-        "observation_age_hours": 16.2
+        "observation_age_hours": 16.7
       },
       "publication_proof": {
         "ok": false,
@@ -85088,7 +85094,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field = free, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 9.3h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -85577,7 +85583,7 @@
         },
         "est_sell_robust": 89.88,
         "stale_research_only": true,
-        "observation_age_hours": 8.8
+        "observation_age_hours": 9.3
       },
       "publication_proof": {
         "ok": false,
@@ -85599,8 +85605,8 @@
       "item_price": 54.0,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/300x300/qt/55/5053237_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/300x300/qt/55/5053237_1.jpg",
         "https://images.hotukdeals.com/threads/raw/QA8VE/5053237_1/re/150x150/qt/55/5053237_1.jpg",
@@ -87834,8 +87840,8 @@
       "item_price": 54.21,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/fhtRS/5056296_1/re/300x300/qt/55/5056296_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/fhtRS/5056296_1/re/300x300/qt/55/5056296_1.jpg",
         "https://images.hotukdeals.com/threads/raw/fhtRS/5056296_1/re/150x150/qt/55/5056296_1.jpg",
@@ -88729,7 +88735,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 9.3h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -89587,7 +89593,7 @@
         },
         "est_sell_robust": 81.26,
         "stale_research_only": true,
-        "observation_age_hours": 8.8
+        "observation_age_hours": 9.3
       },
       "publication_proof": {
         "ok": false,
@@ -89609,8 +89615,8 @@
       "item_price": 89.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/O1Xq3/5056667_1/re/300x300/qt/55/5056667_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/O1Xq3/5056667_1/re/300x300/qt/55/5056667_1.jpg",
         "https://images.hotukdeals.com/threads/raw/O1Xq3/5056667_1/re/150x150/qt/55/5056667_1.jpg"
@@ -91465,8 +91471,8 @@
       "item_price": 98.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/f2Ycc/5056650_1/re/300x300/qt/55/5056650_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/f2Ycc/5056650_1/re/300x300/qt/55/5056650_1.jpg",
         "https://images.hotukdeals.com/threads/raw/f2Ycc/5056650_1/re/150x150/qt/55/5056650_1.jpg"
@@ -93551,7 +93557,7 @@
         "inbound_delivery_basis": "free click & collect, collection required",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.7h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -93763,7 +93769,7 @@
         },
         "est_sell_robust": 26.91,
         "stale_research_only": true,
-        "observation_age_hours": 16.2
+        "observation_age_hours": 16.7
       },
       "publication_proof": {
         "ok": false,
@@ -95324,7 +95330,7 @@
         "inbound_delivery_basis": "free click & collect, collection required",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -95986,7 +95992,7 @@
         },
         "est_sell_robust": 34.84,
         "stale_research_only": true,
-        "observation_age_hours": 7.6
+        "observation_age_hours": 8.2
       },
       "publication_proof": {
         "ok": false,
@@ -96205,7 +96211,7 @@
         "inbound_delivery_basis": "free click & collect, collection required",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -96325,7 +96331,7 @@
         },
         "est_sell_robust": 62.71,
         "stale_research_only": true,
-        "observation_age_hours": 6.5
+        "observation_age_hours": 7.1
       },
       "publication_proof": {
         "ok": false,
@@ -96547,7 +96553,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.7h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -96690,7 +96696,7 @@
         },
         "est_sell_robust": 27.2,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.7
       },
       "publication_proof": {
         "ok": false,
@@ -96912,7 +96918,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.7h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -97054,7 +97060,7 @@
         },
         "est_sell_robust": 27.2,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.7
       },
       "publication_proof": {
         "ok": false,
@@ -97191,7 +97197,7 @@
         "rejected": {
           "identity_or_condition": 25
         },
-        "canonicalized_at": "2026-12-05T22:52:18+00:00",
+        "canonicalized_at": "2026-12-05T23:26:26+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Hell is Us (PS5)"
@@ -98696,7 +98702,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -98865,7 +98871,7 @@
         },
         "est_sell_robust": 23.78,
         "stale_research_only": true,
-        "observation_age_hours": 11.6
+        "observation_age_hours": 12.2
       },
       "publication_proof": {
         "ok": false,
@@ -99298,7 +99304,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.7h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -99632,7 +99638,7 @@
         },
         "est_sell_robust": 46.15,
         "stale_research_only": true,
-        "observation_age_hours": 16.2
+        "observation_age_hours": 16.7
       },
       "publication_proof": {
         "ok": false,
@@ -99769,7 +99775,7 @@
         "rejected": {
           "identity_or_condition": 1
         },
-        "canonicalized_at": "2026-12-05T22:52:18+00:00",
+        "canonicalized_at": "2026-12-05T23:26:26+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Grime II Definitive Edition (Xbox Series X)"
@@ -100240,7 +100246,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -100409,7 +100415,7 @@
         },
         "est_sell_robust": 39.33,
         "stale_research_only": true,
-        "observation_age_hours": 15.6
+        "observation_age_hours": 16.2
       },
       "publication_proof": {
         "ok": false,
@@ -100545,7 +100551,7 @@
         "rejected": {
           "identity_or_condition": 1
         },
-        "canonicalized_at": "2026-12-05T22:52:18+00:00",
+        "canonicalized_at": "2026-12-05T23:26:26+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Starship Troopers: Ultimate Bug War (PS5)"
@@ -100967,7 +100973,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -101086,7 +101092,7 @@
         },
         "est_sell_robust": 25.98,
         "stale_research_only": true,
-        "observation_age_hours": 11.6
+        "observation_age_hours": 12.2
       },
       "publication_proof": {
         "ok": false,
@@ -101285,7 +101291,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -101405,7 +101411,7 @@
         },
         "est_sell_robust": 31.37,
         "stale_research_only": true,
-        "observation_age_hours": 15.6
+        "observation_age_hours": 16.2
       },
       "publication_proof": {
         "ok": false,
@@ -101721,7 +101727,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -101959,7 +101965,7 @@
         },
         "est_sell_robust": 39.64,
         "stale_research_only": true,
-        "observation_age_hours": 7.6
+        "observation_age_hours": 8.2
       },
       "publication_proof": {
         "ok": false,
@@ -102201,7 +102207,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -102344,7 +102350,7 @@
         },
         "est_sell_robust": 22.58,
         "stale_research_only": true,
-        "observation_age_hours": 7.6
+        "observation_age_hours": 8.2
       },
       "publication_proof": {
         "ok": false,
@@ -103316,7 +103322,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -103459,7 +103465,7 @@
         },
         "est_sell_robust": 28.33,
         "stale_research_only": true,
-        "observation_age_hours": 7.6
+        "observation_age_hours": 8.2
       },
       "publication_proof": {
         "ok": false,
@@ -103706,7 +103712,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.8h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -103876,7 +103882,7 @@
         },
         "est_sell_robust": 36.92,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.8
       },
       "publication_proof": {
         "ok": false,
@@ -105714,7 +105720,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -105902,7 +105908,7 @@
         },
         "est_sell_robust": 32.34,
         "stale_research_only": true,
-        "observation_age_hours": 7.1
+        "observation_age_hours": 7.6
       },
       "publication_proof": {
         "ok": false,
@@ -106802,7 +106808,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field = free, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.0h old (supported prices need <6h); research only",
+          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -106896,7 +106902,7 @@
         },
         "est_sell_robust": 34.57,
         "stale_research_only": true,
-        "observation_age_hours": 11.0
+        "observation_age_hours": 11.6
       },
       "publication_proof": {
         "ok": false,
@@ -107936,7 +107942,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 13.3h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -108175,7 +108181,7 @@
         },
         "est_sell_robust": 31.4,
         "stale_research_only": true,
-        "observation_age_hours": 12.8
+        "observation_age_hours": 13.3
       },
       "publication_proof": {
         "ok": false,
@@ -108373,7 +108379,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -108492,7 +108498,7 @@
         },
         "est_sell_robust": 29.87,
         "stale_research_only": true,
-        "observation_age_hours": 15.6
+        "observation_age_hours": 16.2
       },
       "publication_proof": {
         "ok": false,
@@ -108857,7 +108863,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 11.0h old (supported prices need <6h); research only",
+          "Comparator snapshot is 11.6h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -109148,7 +109154,7 @@
         },
         "est_sell_robust": 31.1,
         "stale_research_only": true,
-        "observation_age_hours": 11.0
+        "observation_age_hours": 11.6
       },
       "publication_proof": {
         "ok": false,
@@ -109581,7 +109587,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.7h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -109916,7 +109922,7 @@
         },
         "est_sell_robust": 46.15,
         "stale_research_only": true,
-        "observation_age_hours": 16.2
+        "observation_age_hours": 16.7
       },
       "publication_proof": {
         "ok": false,
@@ -110210,7 +110216,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 10.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 11.0h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -110426,7 +110432,7 @@
         },
         "est_sell_robust": 22.09,
         "stale_research_only": true,
-        "observation_age_hours": 10.5
+        "observation_age_hours": 11.0
       },
       "publication_proof": {
         "ok": false,
@@ -111206,7 +111212,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 13.3h old (supported prices need <6h); research only",
           "Low competing offers advertise coupons; check effective competition before buying",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -111926,7 +111932,7 @@
         },
         "est_sell_robust": 34.64,
         "stale_research_only": true,
-        "observation_age_hours": 12.8
+        "observation_age_hours": 13.3
       },
       "publication_proof": {
         "ok": false,
@@ -112194,7 +112200,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -112384,7 +112390,7 @@
         },
         "est_sell_robust": 46.1,
         "stale_research_only": true,
-        "observation_age_hours": 15.1
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -112553,7 +112559,7 @@
         "rejected": {
           "identity_or_condition": 46
         },
-        "canonicalized_at": "2026-12-05T22:52:18+00:00",
+        "canonicalized_at": "2026-12-05T23:26:26+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Ghost of Yotei (PS5)"
@@ -113023,7 +113029,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -113166,7 +113172,7 @@
         },
         "est_sell_robust": 34.7,
         "stale_research_only": true,
-        "observation_age_hours": 15.1
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -113746,7 +113752,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field = free, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -113957,7 +113963,7 @@
         },
         "est_sell_robust": 47.71,
         "stale_research_only": true,
-        "observation_age_hours": 15.1
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -114257,7 +114263,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.8h old (supported prices need <6h); research only",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
           "Check current retailer stock, checkout price and exact variant before buying"
@@ -114468,7 +114474,7 @@
         },
         "est_sell_robust": 41.5,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.8
       },
       "publication_proof": {
         "ok": false,
@@ -115044,7 +115050,7 @@
         "inbound_delivery_basis": "HUKD deal page shipping field, poster-entered; confirm at checkout",
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -115139,7 +115145,7 @@
         },
         "est_sell_robust": 41.38,
         "stale_research_only": true,
-        "observation_age_hours": 7.1
+        "observation_age_hours": 7.6
       },
       "publication_proof": {
         "ok": false,
@@ -115337,7 +115343,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -115456,7 +115462,7 @@
         },
         "est_sell_robust": 52.48,
         "stale_research_only": true,
-        "observation_age_hours": 15.1
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -115633,7 +115639,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -115729,7 +115735,7 @@
         },
         "est_sell_robust": 40.86,
         "stale_research_only": true,
-        "observation_age_hours": 8.2
+        "observation_age_hours": 8.8
       },
       "publication_proof": {
         "ok": false,
@@ -115904,7 +115910,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -115999,7 +116005,7 @@
         },
         "est_sell_robust": 33.15,
         "stale_research_only": true,
-        "observation_age_hours": 14.5
+        "observation_age_hours": 15.0
       },
       "publication_proof": {
         "ok": false,
@@ -116809,7 +116815,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -117422,7 +117428,7 @@
         },
         "est_sell_robust": 34.97,
         "stale_research_only": true,
-        "observation_age_hours": 6.5
+        "observation_age_hours": 7.1
       },
       "publication_proof": {
         "ok": false,
@@ -117825,7 +117831,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -118131,7 +118137,7 @@
         },
         "est_sell_robust": 30.0,
         "stale_research_only": true,
-        "observation_age_hours": 6.5
+        "observation_age_hours": 7.1
       },
       "publication_proof": {
         "ok": false,
@@ -118473,7 +118479,7 @@
         "checks": [
           "60ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
           "Actual parcel/carrier and protective packaging costs unverified; conditional tariff scenario cannot create a buying signal",
-          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -118643,7 +118649,7 @@
         },
         "est_sell_robust": 52.01,
         "stale_research_only": true,
-        "observation_age_hours": 7.1,
+        "observation_age_hours": 7.6,
         "transport_scenario": {
           "profile": {
             "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
@@ -118872,7 +118878,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -118991,7 +118997,7 @@
         },
         "est_sell_robust": 44.59,
         "stale_research_only": true,
-        "observation_age_hours": 14.5
+        "observation_age_hours": 15.0
       },
       "publication_proof": {
         "ok": false,
@@ -119282,7 +119288,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 15.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.6h old (supported prices need <6h); research only",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
           "Manual review stress test not passed: 10% lower resale must still leave \u00a35 net and 10% ROI",
@@ -119494,7 +119500,7 @@
         },
         "est_sell_robust": 47.71,
         "stale_research_only": true,
-        "observation_age_hours": 15.1
+        "observation_age_hours": 15.6
       },
       "publication_proof": {
         "ok": false,
@@ -119741,7 +119747,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 13.9h old (supported prices need <6h); research only",
+          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -119911,7 +119917,7 @@
         },
         "est_sell_robust": 49.68,
         "stale_research_only": true,
-        "observation_age_hours": 13.9
+        "observation_age_hours": 14.5
       },
       "publication_proof": {
         "ok": false,
@@ -120094,7 +120100,7 @@
         "rejected": {
           "identity_or_condition": 5
         },
-        "canonicalized_at": "2026-12-05T22:52:18+00:00",
+        "canonicalized_at": "2026-12-05T23:26:26+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "The Adventures of Elliot: The Millennium Tales (PS5)"
@@ -120540,7 +120546,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 16.7h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -120635,7 +120641,7 @@
         },
         "est_sell_robust": 69.01,
         "stale_research_only": true,
-        "observation_age_hours": 16.2
+        "observation_age_hours": 16.7
       },
       "publication_proof": {
         "ok": false,
@@ -121858,7 +121864,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -121954,7 +121960,7 @@
         },
         "est_sell_robust": 40.86,
         "stale_research_only": true,
-        "observation_age_hours": 8.2
+        "observation_age_hours": 8.8
       },
       "publication_proof": {
         "ok": false,
@@ -122594,7 +122600,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 17.3h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -123152,7 +123158,7 @@
         },
         "est_sell_robust": 55.26,
         "stale_research_only": true,
-        "observation_age_hours": 16.8
+        "observation_age_hours": 17.3
       },
       "publication_proof": {
         "ok": false,
@@ -123288,7 +123294,7 @@
         "rejected": {
           "identity_or_condition": 14
         },
-        "canonicalized_at": "2026-12-05T22:52:18+00:00",
+        "canonicalized_at": "2026-12-05T23:26:26+00:00",
         "migration_basis": "Real source observations; oldest clock retained, per-offer times preserved",
         "query_aliases": [
           "Marvel\u2019s Spider-Man: Miles Morales Ultimate Edition \u2013 PS5"
@@ -123552,7 +123558,7 @@
       "priority": 0,
       "first_seen": "2026-12-04T11:24:04+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=New+Balance+520V9+Fresh+Foam+Men%27s+Running+Shoes&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "small_sample",
+      "ask_status": "stale_research_small_sample",
       "ask_context": {
         "kind": "active_ask",
         "query": "new balance 520v9 fresh foam men",
@@ -123628,7 +123634,8 @@
         "detail_status": "awaiting_detail_budget",
         "query_aliases": [
           "New Balance 520V9 Fresh Foam Men's Running Shoes W/Code"
-        ]
+        ],
+        "stale_research_only": true
       },
       "ask_estimate": {
         "model": "competitor-asks-v2",
@@ -123706,8 +123713,9 @@
         "conservative_basis": "Downside only: 3% under the cheapest competitor; not stacked into net or gates",
         "inbound_delivery": null,
         "inbound_delivery_basis": null,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
+          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -123801,11 +123809,13 @@
           ],
           "basis": "P30 of matched NEW UK Buy It Now delivered asking totals from distinct sellers; active asks are an upper bound on sold prices. Not sold evidence."
         },
-        "est_sell_robust": 43.68
+        "est_sell_robust": 43.68,
+        "stale_research_only": true,
+        "observation_age_hours": 6.5
       },
       "publication_proof": {
         "ok": false,
-        "reason": "detail_check_pending"
+        "reason": "stale_or_future_estimate"
       }
     },
     {
@@ -123841,7 +123851,7 @@
       "priority": 0,
       "first_seen": "2026-12-03T18:08:31+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Nike+ACG+Pegasus+Men%27s+Trail+Running+Shoes&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "indicative_only",
+      "ask_status": "stale_research_indicative_only",
       "ask_context": {
         "kind": "active_ask",
         "query": "nike acg pegasus trail men",
@@ -124237,7 +124247,8 @@
         "detail_status": "awaiting_detail_budget",
         "query_aliases": [
           "Nike ACG Pegasus Men's Trail Running Shoes - Sizes 6 - 11 w/Code"
-        ]
+        ],
+        "stale_research_only": true
       },
       "ask_estimate": {
         "model": "competitor-asks-v2",
@@ -124315,8 +124326,9 @@
         "conservative_basis": "Downside only: 3% under the cheapest competitor; not stacked into net or gates",
         "inbound_delivery": null,
         "inbound_delivery_basis": null,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
+          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -124645,11 +124657,13 @@
           "robust_reasons": [],
           "basis": "P30 of matched NEW UK Buy It Now delivered asking totals from distinct sellers; active asks are an upper bound on sold prices. Not sold evidence."
         },
-        "est_sell_robust": 65.44
+        "est_sell_robust": 65.44,
+        "stale_research_only": true,
+        "observation_age_hours": 6.5
       },
       "publication_proof": {
         "ok": false,
-        "reason": "detail_check_pending"
+        "reason": "stale_or_future_estimate"
       }
     },
     {
@@ -125074,7 +125088,7 @@
         "checks": [
           "75ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
           "Actual parcel/carrier and protective packaging costs unverified; conditional tariff scenario cannot create a buying signal",
-          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 9.3h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -125337,7 +125351,7 @@
         },
         "est_sell_robust": 52.18,
         "stale_research_only": true,
-        "observation_age_hours": 8.8,
+        "observation_age_hours": 9.3,
         "transport_scenario": {
           "profile": {
             "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
@@ -125935,7 +125949,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 12.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 12.7h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -126418,7 +126432,7 @@
         },
         "est_sell_robust": 54.92,
         "stale_research_only": true,
-        "observation_age_hours": 12.2
+        "observation_age_hours": 12.7
       },
       "publication_proof": {
         "ok": false,
@@ -127311,7 +127325,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 9.3h old (supported prices need <6h); research only",
+          "Comparator snapshot is 9.9h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -128108,7 +128122,7 @@
         },
         "est_sell_robust": 57.71,
         "stale_research_only": true,
-        "observation_age_hours": 9.3
+        "observation_age_hours": 9.9
       },
       "publication_proof": {
         "ok": false,
@@ -128748,7 +128762,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 17.3h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -129306,7 +129320,7 @@
         },
         "est_sell_robust": 55.26,
         "stale_research_only": true,
-        "observation_age_hours": 16.8
+        "observation_age_hours": 17.3
       },
       "publication_proof": {
         "ok": false,
@@ -129498,7 +129512,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 14.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 15.0h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -129594,7 +129608,7 @@
         },
         "est_sell_robust": 28.76,
         "stale_research_only": true,
-        "observation_age_hours": 14.5
+        "observation_age_hours": 15.0
       },
       "publication_proof": {
         "ok": false,
@@ -130487,7 +130501,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 9.3h old (supported prices need <6h); research only",
+          "Comparator snapshot is 9.9h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -131284,7 +131298,7 @@
         },
         "est_sell_robust": 57.71,
         "stale_research_only": true,
-        "observation_age_hours": 9.3
+        "observation_age_hours": 9.9
       },
       "publication_proof": {
         "ok": false,
@@ -131924,7 +131938,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 16.8h old (supported prices need <6h); research only",
+          "Comparator snapshot is 17.3h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -132482,7 +132496,7 @@
         },
         "est_sell_robust": 55.26,
         "stale_research_only": true,
-        "observation_age_hours": 16.8
+        "observation_age_hours": 17.3
       },
       "publication_proof": {
         "ok": false,
@@ -132522,7 +132536,7 @@
       "priority": 0,
       "first_seen": "2026-12-03T13:08:45+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Asics+Gel-Venture+11+Men%27s+Trail+Running+Shoes+%28All+sizes+%26+More+options%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "small_sample",
+      "ask_status": "stale_research_small_sample",
       "ask_context": {
         "kind": "active_ask",
         "query": "asics gel venture11 trail men",
@@ -132621,7 +132635,8 @@
         "detail_status": "awaiting_detail_budget",
         "query_aliases": [
           "Asics Gel-Venture 11 Men's Trail Running Shoes (All sizes & More options)"
-        ]
+        ],
+        "stale_research_only": true
       },
       "ask_estimate": {
         "model": "competitor-asks-v2",
@@ -132699,8 +132714,9 @@
         "conservative_basis": "Downside only: 3% under the cheapest competitor; not stacked into net or gates",
         "inbound_delivery": null,
         "inbound_delivery_basis": null,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
+          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -132818,11 +132834,13 @@
           ],
           "basis": "P30 of matched NEW UK Buy It Now delivered asking totals from distinct sellers; active asks are an upper bound on sold prices. Not sold evidence."
         },
-        "est_sell_robust": 62.84
+        "est_sell_robust": 62.84,
+        "stale_research_only": true,
+        "observation_age_hours": 6.5
       },
       "publication_proof": {
         "ok": false,
-        "reason": "detail_check_pending"
+        "reason": "stale_or_future_estimate"
       }
     },
     {
@@ -132858,7 +132876,7 @@
       "priority": 0,
       "first_seen": "2026-12-04T07:41:26+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=adidas+Originals+Powerphase+Trainers+in+Black%2C+sizes+6-8%2C+9-10.5+%26+11.5-12&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
+      "ask_status": "stale_research_wide_spread",
       "ask_context": {
         "kind": "active_ask",
         "query": "adidas powerphase",
@@ -133228,7 +133246,8 @@
         "detail_status": "awaiting_detail_budget",
         "query_aliases": [
           "adidas Originals Powerphase Trainers in Black, sizes 6-8, 9-10.5 & 11.5-12"
-        ]
+        ],
+        "stale_research_only": true
       },
       "ask_estimate": {
         "model": "competitor-asks-v2",
@@ -133306,8 +133325,9 @@
         "conservative_basis": "Downside only: 3% under the cheapest competitor; not stacked into net or gates",
         "inbound_delivery": null,
         "inbound_delivery_basis": null,
-        "signal": "ASK-BASED RESALE ESTIMATE \u2014 NOT A BUY",
+        "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
+          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -133660,11 +133680,13 @@
           ],
           "basis": "P30 of matched NEW UK Buy It Now delivered asking totals from distinct sellers; active asks are an upper bound on sold prices. Not sold evidence."
         },
-        "est_sell_robust": 49.0
+        "est_sell_robust": 49.0,
+        "stale_research_only": true,
+        "observation_age_hours": 6.5
       },
       "publication_proof": {
         "ok": false,
-        "reason": "detail_check_pending"
+        "reason": "stale_or_future_estimate"
       }
     },
     {
@@ -134048,7 +134070,7 @@
         "checks": [
           "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
           "Actual parcel/carrier and protective packaging costs unverified; conditional tariff scenario cannot create a buying signal",
-          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -134265,7 +134287,7 @@
         },
         "est_sell_robust": 64.55,
         "stale_research_only": true,
-        "observation_age_hours": 6.5,
+        "observation_age_hours": 7.1,
         "transport_scenario": {
           "profile": {
             "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
@@ -134364,7 +134386,7 @@
       "priority": 0,
       "first_seen": "2026-12-05T09:34:29+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Rabanne+Invictus+Eau+de+Toilette+Spray+100ml&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "wide_spread",
+      "ask_status": "stale_research_wide_spread",
       "ask_context": {
         "kind": "active_ask",
         "query": "paco rabanne invictus EDT 100ml",
@@ -134867,7 +134889,8 @@
         "detail_status": "awaiting_detail_budget",
         "query_aliases": [
           "Rabanne Invictus Eau de Toilette Spray 100ml w/code"
-        ]
+        ],
+        "stale_research_only": true
       },
       "ask_estimate": {
         "model": "competitor-asks-v2",
@@ -134949,6 +134972,7 @@
         "checks": [
           "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
           "Actual parcel/carrier and protective packaging costs unverified; conditional tariff scenario cannot create a buying signal",
+          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -135447,6 +135471,8 @@
           "basis": "P30 of matched NEW UK Buy It Now delivered asking totals from distinct sellers; active asks are an upper bound on sold prices. Not sold evidence."
         },
         "est_sell_robust": 23.38,
+        "stale_research_only": true,
+        "observation_age_hours": 6.5,
         "transport_scenario": {
           "profile": {
             "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
@@ -135481,7 +135507,7 @@
       },
       "publication_proof": {
         "ok": false,
-        "reason": "detail_check_pending"
+        "reason": "stale_or_future_estimate"
       }
     },
     {
@@ -139732,7 +139758,7 @@
         "checks": [
           "125ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
           "Actual parcel/carrier and protective packaging costs unverified; conditional tariff scenario cannot create a buying signal",
-          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
           "\u00a38 net / 40% ROI / \u00a360 landed strong policy not demonstrated",
@@ -140822,7 +140848,7 @@
         },
         "est_sell_robust": 25.35,
         "stale_research_only": true,
-        "observation_age_hours": 7.6,
+        "observation_age_hours": 8.2,
         "transport_scenario": {
           "profile": {
             "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
@@ -141082,7 +141108,7 @@
         "checks": [
           "100ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
           "Actual parcel/carrier and protective packaging costs unverified; conditional tariff scenario cannot create a buying signal",
-          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.8h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -141140,7 +141166,7 @@
         },
         "est_sell_robust": 78.5,
         "stale_research_only": true,
-        "observation_age_hours": 8.2,
+        "observation_age_hours": 8.8,
         "transport_scenario": {
           "profile": {
             "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
@@ -142677,7 +142703,7 @@
         "checks": [
           "80ml fits the published bottle-volume limit ONLY. Packaging, formulation/classification, weight, dimensions, destination and counter acceptance remain unverified; tariff scenario is NOT shipping approval.",
           "Actual parcel/carrier and protective packaging costs unverified; conditional tariff scenario cannot create a buying signal",
-          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -143158,7 +143184,7 @@
         },
         "est_sell_robust": 30.61,
         "stale_research_only": true,
-        "observation_age_hours": 7.1,
+        "observation_age_hours": 7.6,
         "transport_scenario": {
           "profile": {
             "service": "Royal Mail Tracked 48 online \u2014 UK small parcel",
@@ -143476,7 +143502,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -143665,7 +143691,7 @@
         },
         "est_sell_robust": 40.66,
         "stale_research_only": true,
-        "observation_age_hours": 7.1
+        "observation_age_hours": 7.6
       },
       "publication_proof": {
         "ok": false,
@@ -143928,7 +143954,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 6.5h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "eBay acquisition listing identity missing; self-exclusion not confirmed",
@@ -144073,7 +144099,7 @@
         },
         "est_sell_robust": 239.58,
         "stale_research_only": true,
-        "observation_age_hours": 6.5
+        "observation_age_hours": 7.1
       },
       "publication_proof": {
         "ok": false,
@@ -146342,7 +146368,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.1h old (supported prices need <6h); research only",
+          "Comparator snapshot is 7.6h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -146931,7 +146957,7 @@
         },
         "est_sell_robust": 182.57,
         "stale_research_only": true,
-        "observation_age_hours": 7.1
+        "observation_age_hours": 7.6
       },
       "publication_proof": {
         "ok": false,
@@ -149148,7 +149174,7 @@
         "inbound_delivery_basis": null,
         "signal": "STALE RESEARCH MODEL \u2014 comps older than 6h, NOT a supported price",
         "checks": [
-          "Comparator snapshot is 7.7h old (supported prices need <6h); research only",
+          "Comparator snapshot is 8.2h old (supported prices need <6h); research only",
           "Fewer than five independent sellers or fewer than two supporting the low price",
           "Lowest comparator details unverified/conflicting: awaiting_detail_budget; cheap observation retained, no buying signal",
           "Inbound delivery unknown; profit is only an upper bound",
@@ -149291,53 +149317,11 @@
         },
         "est_sell_robust": 4.36,
         "stale_research_only": true,
-        "observation_age_hours": 7.7
+        "observation_age_hours": 8.2
       },
       "publication_proof": {
         "ok": false,
         "reason": "stale_or_future_estimate"
-      }
-    },
-    {
-      "title": "LEGO Speed Champions Time Machine from Back to the Future 77256",
-      "url": "https://www.hotukdeals.com/deals/lego-speed-champions-time-machine-from-back-to-the-future-77256-5057136",
-      "policy_key": "83c8139d63a95387adecad42",
-      "category": "lego",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 14.99,
-      "image_status": "verified",
-      "image_verified_url": "https://images.hotukdeals.com/threads/raw/5UEH3/5057136_1/re/300x300/qt/55/5057136_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
-      "image_candidates": [
-        "https://images.hotukdeals.com/threads/raw/5UEH3/5057136_1/re/300x300/qt/55/5057136_1.jpg",
-        "https://images.hotukdeals.com/threads/raw/5UEH3/5057136_1/re/150x150/qt/55/5057136_1.jpg"
-      ],
-      "thumb": "https://images.hotukdeals.com/threads/raw/5UEH3/5057136_1/re/300x300/qt/55/5057136_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/lego-speed-champions-time-machine-from-back-to-the-future-77256-5057136",
-      "landed_cost": null,
-      "breakeven_sell": 24.87,
-      "sell_for_minimum_profit": 34.44,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 20,
-      "first_seen": "2026-12-05T22:54:12+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Speed+Champions+Time+Machine+from+Back+to+the+Future+77256&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
       }
     },
     {
@@ -149393,8 +149377,8 @@
       "item_price": 2.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/VOiPJ/5055178_1/re/300x300/qt/55/5055178_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/VOiPJ/5055178_1/re/300x300/qt/55/5055178_1.jpg",
         "https://images.hotukdeals.com/threads/raw/VOiPJ/5055178_1/re/150x150/qt/55/5055178_1.jpg"
@@ -149414,45 +149398,6 @@
       "priority": 10,
       "first_seen": "2026-12-03T08:35:36+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Polybags&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "Betron Wireless Earbuds, Bluetooth In-Ear Headphones, Black",
-      "url": "https://www.hotukdeals.com/deals/betron-wireless-earbuds-bluetooth-in-ear-headphones-black-5057137",
-      "policy_key": "1d508c6e356f60e1c41d06d0",
-      "category": "tech",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 5.99,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/CjCWx/5057137_1/re/150x150/qt/55/5057137_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/betron-wireless-earbuds-bluetooth-in-ear-headphones-black-5057137",
-      "landed_cost": null,
-      "breakeven_sell": 11.81,
-      "sell_for_minimum_profit": 21.26,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 10,
-      "first_seen": "2026-12-05T22:54:12+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Betron+Wireless+Earbuds%2C+Bluetooth+In-Ear+Headphones%2C+Black&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -149516,8 +149461,8 @@
       "item_price": 13.67,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/300x300/qt/55/5051588_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DXR0r/5051588_1/re/150x150/qt/55/5051588_1.jpg"
@@ -149558,8 +149503,8 @@
       "item_price": 14.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/odyN5/5055057_1/re/300x300/qt/55/5055057_1.jpg",
-      "image_verified_until": "2026-12-05T23:14:40.653865+00:00",
-      "image_checked_at": "2026-12-05T22:54:40.653865+00:00",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/odyN5/5055057_1/re/300x300/qt/55/5055057_1.jpg",
         "https://images.hotukdeals.com/threads/raw/odyN5/5055057_1/re/150x150/qt/55/5055057_1.jpg"
@@ -149586,6 +149531,48 @@
       }
     },
     {
+      "title": "LEGO Speed Champions Time Machine from Back to the Future 77256",
+      "url": "https://www.hotukdeals.com/deals/lego-speed-champions-time-machine-from-back-to-the-future-77256-5057136",
+      "policy_key": "83c8139d63a95387adecad42",
+      "category": "lego",
+      "source": "hotukdeals",
+      "price_basis": null,
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 14.99,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/5UEH3/5057136_1/re/300x300/qt/55/5057136_1.jpg",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
+      "image_candidates": [
+        "https://images.hotukdeals.com/threads/raw/5UEH3/5057136_1/re/300x300/qt/55/5057136_1.jpg",
+        "https://images.hotukdeals.com/threads/raw/5UEH3/5057136_1/re/150x150/qt/55/5057136_1.jpg"
+      ],
+      "thumb": "https://images.hotukdeals.com/threads/raw/5UEH3/5057136_1/re/300x300/qt/55/5057136_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-speed-champions-time-machine-from-back-to-the-future-77256-5057136",
+      "landed_cost": null,
+      "breakeven_sell": 24.87,
+      "sell_for_minimum_profit": 34.44,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-12-05T22:54:12+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=LEGO+Speed+Champions+Time+Machine+from+Back+to+the+Future+77256&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "LEGO Star Wars Clone Trooper & Battle Droid Battle Pack 75372",
       "url": "https://www.hotukdeals.com/deals/lego-star-wars-clone-trooper-battle-droid-battle-pack-75372-5053834",
       "policy_key": "a03d42e44501f608a6c32a1e",
@@ -149598,17 +149585,17 @@
       "offer_ambiguity": null,
       "merchant": "George at ASDA",
       "item_price": 15.5,
-      "image_status": "pending_photo",
-      "image_verified_url": "",
-      "image_verified_until": null,
-      "image_checked_at": null,
+      "image_status": "verified",
+      "image_verified_url": "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/300x300/qt/55/5053834_1.jpg",
+      "image_verified_until": "2026-12-05T23:47:56.930003+00:00",
+      "image_checked_at": "2026-12-05T23:27:56.930003+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/300x300/qt/55/5053834_1.jpg",
         "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/150x150/qt/55/5053834_1.jpg"
       ],
-      "thumb": "",
-      "image_basis": "",
-      "image_source_url": "",
+      "thumb": "https://images.hotukdeals.com/threads/raw/AcOZE/5053834_1/re/300x300/qt/55/5053834_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/lego-star-wars-clone-trooper-battle-droid-battle-pack-75372-5053834",
       "landed_cost": null,
       "breakeven_sell": 25.47,
       "sell_for_minimum_profit": 35.05,
@@ -149840,8 +149827,8 @@
       "item_price": 22.5,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/BPs1O/5056875_1/re/300x300/qt/55/5056875_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/BPs1O/5056875_1/re/300x300/qt/55/5056875_1.jpg",
         "https://images.hotukdeals.com/threads/raw/BPs1O/5056875_1/re/150x150/qt/55/5056875_1.jpg"
@@ -149882,8 +149869,8 @@
       "item_price": 24.99,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/pplTw/5057085_1/re/300x300/qt/55/5057085_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/pplTw/5057085_1/re/300x300/qt/55/5057085_1.jpg",
         "https://images.hotukdeals.com/threads/raw/pplTw/5057085_1/re/150x150/qt/55/5057085_1.jpg"
@@ -149924,8 +149911,8 @@
       "item_price": 31.85,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/DM2lw/5055336_1/re/300x300/qt/55/5055336_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/DM2lw/5055336_1/re/300x300/qt/55/5055336_1.jpg",
         "https://images.hotukdeals.com/threads/raw/DM2lw/5055336_1/re/150x150/qt/55/5055336_1.jpg"
@@ -150081,8 +150068,8 @@
       "item_price": 36.76,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/fSivU/5056687_1/re/300x300/qt/55/5056687_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/fSivU/5056687_1/re/300x300/qt/55/5056687_1.jpg",
         "https://images.hotukdeals.com/threads/raw/fSivU/5056687_1/re/150x150/qt/55/5056687_1.jpg",
@@ -150125,8 +150112,8 @@
       "item_price": 36.76,
       "image_status": "verified",
       "image_verified_url": "https://images.hotukdeals.com/threads/raw/fSivU/5056687_1/re/300x300/qt/55/5056687_1.jpg",
-      "image_verified_until": "2026-12-05T23:12:25.212259+00:00",
-      "image_checked_at": "2026-12-05T22:52:25.212259+00:00",
+      "image_verified_until": "2026-12-05T23:46:34.063635+00:00",
+      "image_checked_at": "2026-12-05T23:26:34.063635+00:00",
       "image_candidates": [
         "https://images.hotukdeals.com/threads/raw/fSivU/5056687_1/re/300x300/qt/55/5056687_1.jpg",
         "https://images.hotukdeals.com/threads/raw/fSivU/5056687_1/re/150x150/qt/55/5056687_1.jpg"
@@ -150318,58 +150305,6 @@
       }
     },
     {
-      "title": "40% off Footwear includes On Running, Adidas, Ugg, Nike, Hoka, Dr Martins & more eg UGG Classic Micro boots /Nike Air Force 1 \u00a377.40",
-      "url": "https://www.hotukdeals.com/deals/40-off-footwear-includes-on-running-adidas-ugg-nike-hoka-dr-martins-more-eg-ugg-classic-micro-boots-nike-air-force-1-ps7740-5057130",
-      "policy_key": "d6d43604ed526440051a6bca",
-      "category": "trainers",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "End Clothing",
-      "item_price": 66.0,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/MkT63/5057130_1/re/150x150/qt/55/5057130_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/40-off-footwear-includes-on-running-adidas-ugg-nike-hoka-dr-martins-more-eg-ugg-classic-micro-boots-nike-air-force-1-ps7740-5057130",
-      "landed_cost": null,
-      "breakeven_sell": 85.66,
-      "sell_for_minimum_profit": 109.9,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "Profit too small",
-        "Return too low",
-        "Sell speed not proven",
-        "Sell-through not proven",
-        "Fewer than 5 sold comps",
-        "Low confidence",
-        "No verified exit price",
-        "Over the price cap",
-        "Sold prices older than 30 days",
-        "No reviewed exact-variant sold evidence",
-        "Inbound delivery unknown",
-        "Availability not confirmed",
-        "Cash exit quote missing/stale",
-        "Velocity evidence missing/stale",
-        "Exact retailer offer identity/price not reviewed"
-      ],
-      "priority": 10,
-      "first_seen": "2026-12-05T22:54:12+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=40%25+off+Footwear+includes+On+Running%2C+Adidas%2C+Ugg%2C+Nike%2C+Hoka%2C+Dr+Martins+%26+more+eg+UGG+Classic+Micro+boots+%2FNike+Air+Force+1&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "2 X Genuine Makita BL1850 18V 5.0Ah Li-Ion LXT Battery 5AH Star Battery BL1850B - W/Code - Sold by buyaparcelstore",
       "url": "https://www.hotukdeals.com/deals/2-x-genuine-makita-bl1850-18v-50ah-li-ion-lxt-battery-5ah-star-battery-bl1850b-5055012",
       "policy_key": "6f8855ebfaf36f09f7c79fde",
@@ -150403,6 +150338,45 @@
       "first_seen": "2026-12-02T23:30:10+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=2+X+Genuine+Makita+BL1850+18V+5.0Ah+Li-Ion+LXT+Battery+5AH+Star+Battery+BL1850B&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "awaiting_query_budget",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Amazon Kindle Coloursoft (Newest Gen) with Colour Display 16GB",
+      "url": "https://www.hotukdeals.com/deals/amazon-kindle-coloursoft-newest-gen-with-colour-display-16gb-5057160",
+      "policy_key": "08a8e2c1e458431baaf82b56",
+      "category": "tech",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "QVC",
+      "item_price": 144.95,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/4O6nT/5057160_1/re/150x150/qt/55/5057160_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/amazon-kindle-coloursoft-newest-gen-with-colour-display-16gb-5057160",
+      "landed_cost": null,
+      "breakeven_sell": 175.88,
+      "sell_for_minimum_profit": 244.33,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 10,
+      "first_seen": "2026-12-05T23:27:31+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Amazon+Kindle+Coloursoft+%28Newest+Gen%29+with+Colour+Display+16GB&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -151329,36 +151303,7 @@
       "priority": 0,
       "first_seen": "2026-12-05T16:57:48+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=METRO+2033+Redux+%28XBOX+One%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "metro 2033 redux xbox one",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-05T16:57:53+00:00",
-        "date": "2026-12-05",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {
-          "identity_or_condition": 2
-        },
-        "query_aliases": [
-          "METRO 2033 Redux (XBOX One)"
-        ]
-      },
+      "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -151514,6 +151459,45 @@
       "priority": 0,
       "first_seen": "2026-11-30T19:30:25+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=NIKE+Boy%27s+Kids+Basic+Pack+Crew+3pk+Socks+Eu+23+1%2F2-27+SOCKS&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
+      "title": "Betron Wireless Earbuds, Bluetooth In-Ear Headphones, Black",
+      "url": "https://www.hotukdeals.com/deals/betron-wireless-earbuds-bluetooth-in-ear-headphones-black-5057137",
+      "policy_key": "1d508c6e356f60e1c41d06d0",
+      "category": "tech",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "Amazon",
+      "item_price": 5.99,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/CjCWx/5057137_1/re/150x150/qt/55/5057137_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/betron-wireless-earbuds-bluetooth-in-ear-headphones-black-5057137",
+      "landed_cost": null,
+      "breakeven_sell": 11.81,
+      "sell_for_minimum_profit": 21.26,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "No exact reviewed sold observations",
+        "Inbound delivery unknown"
+      ],
+      "priority": 0,
+      "first_seen": "2026-12-05T22:54:12+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Betron+Wireless+Earbuds%2C+Bluetooth+In-Ear+Headphones%2C+Black&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -152772,74 +152756,6 @@
       }
     },
     {
-      "title": "SanDisk microSDXC Card for Nintendo Switch 128GB",
-      "url": "https://www.hotukdeals.com/deals/sandisk-microsdxc-card-for-nintendo-switch-128gb-5056989",
-      "policy_key": "60504ee1baf98fcb560245d2",
-      "category": "gaming",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Joybuy",
-      "item_price": 18.05,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/3QJdA/5056989_1/re/150x150/qt/55/5056989_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/sandisk-microsdxc-card-for-nintendo-switch-128gb-5056989",
-      "landed_cost": null,
-      "breakeven_sell": 25.65,
-      "sell_for_minimum_profit": 35.1,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-12-05T16:57:48+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=SanDisk+microSDXC+Card+for+Nintendo+Switch+128GB&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "sandisk microsdxc card for 128gb nintendo switch",
-        "category": "gaming",
-        "name_terms": [],
-        "identity": {
-          "condition": "new"
-        },
-        "observed_at": "2026-12-05T17:31:18+00:00",
-        "date": "2026-12-05",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {
-          "identity_or_condition": 15
-        },
-        "query_aliases": [
-          "SanDisk microSDXC Card for Nintendo Switch 128GB"
-        ]
-      },
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
       "title": "Hitman: World of Assassination PS5 (German) via PROGAMES, FBA",
       "url": "https://www.hotukdeals.com/deals/hitman-world-of-assassination-ps5-german-via-progames-fba-5054491",
       "policy_key": "36c3c29cc16b2b65a48ce815",
@@ -152872,45 +152788,6 @@
       "priority": 0,
       "first_seen": "2026-12-02T11:27:06+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Hitman%3A+World+of+Assassination+PS5+%28German%29+via+PROGAMES%2C+FBA&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "exact_identity_not_supported",
-      "publication_proof": {
-        "ok": false,
-        "reason": "no_supported_resale_estimate"
-      }
-    },
-    {
-      "title": "Under Armour Mens Rival Fleece Zip Hoodie Gray - XL",
-      "url": "https://www.hotukdeals.com/deals/under-armour-mens-rival-fleece-zip-hoodie-gray-xl-5057055",
-      "policy_key": "7dd6bf6648be86ddb707467e",
-      "category": "sportswear",
-      "source": "hotukdeals",
-      "price_basis": "rss_merchant_price",
-      "identity_evidence": [],
-      "primary_offer_status": null,
-      "secondary_offer_note": null,
-      "offer_ambiguity": null,
-      "merchant": "Amazon",
-      "item_price": 19.93,
-      "image_status": null,
-      "image_verified_url": null,
-      "image_verified_until": null,
-      "image_checked_at": null,
-      "image_candidates": null,
-      "thumb": "https://images.hotukdeals.com/threads/raw/pLkoD/5057055_1/re/150x150/qt/55/5057055_1.jpg",
-      "image_basis": "Own offer/feed product image",
-      "image_source_url": "https://www.hotukdeals.com/deals/under-armour-mens-rival-fleece-zip-hoodie-gray-xl-5057055",
-      "landed_cost": null,
-      "breakeven_sell": 29.1,
-      "sell_for_minimum_profit": 38.82,
-      "outbound_transport_status": "configured rate; verify acceptance",
-      "cost_basis": "item-only lower bound; delivery unknown",
-      "blockers": [
-        "No exact reviewed sold observations",
-        "Inbound delivery unknown"
-      ],
-      "priority": 0,
-      "first_seen": "2026-12-05T20:06:50+00:00",
-      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Under+Armour+Mens+Rival+Fleece+Zip+Hoodie+Gray&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
       "ask_status": "exact_identity_not_supported",
       "publication_proof": {
         "ok": false,
@@ -154163,41 +154040,7 @@
       "priority": 0,
       "first_seen": "2026-12-04T09:20:47+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Men%27s+Adidas+Terrex+Eastrail+3id+Cp+Waterproof+Hiking+Shoes+%28Green%29+UK+7&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "adidas terrex eastrail3id cp waterproof men",
-        "category": "trainers",
-        "name_terms": [],
-        "identity": {
-          "condition": "new",
-          "coverage": "coverage-v1",
-          "coverage_variant": {
-            "brand": "adidas",
-            "model": "terrex eastrail3id cp waterproof",
-            "department": "men",
-            "scope": "size-agnostic model family; colourway not pinned unless style code present"
-          }
-        },
-        "observed_at": "2026-12-05T16:57:49+00:00",
-        "date": "2026-12-05",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {},
-        "query_aliases": [
-          "Men's Adidas Terrex Eastrail 3id Cp Waterproof Hiking Shoes (Green) UK 7"
-        ]
-      },
+      "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -154381,44 +154224,7 @@
       "priority": 0,
       "first_seen": "2026-12-02T20:42:00+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Puma+Suede+Classic%2B+Trainers+in+5+Colours+%28Men%27s+Sizes+3.5+to+11%29&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "puma suede classic+ men",
-        "category": "trainers",
-        "name_terms": [],
-        "identity": {
-          "condition": "new",
-          "coverage": "coverage-v1",
-          "coverage_variant": {
-            "brand": "puma",
-            "model": "suede classic+",
-            "department": "men",
-            "scope": "size-agnostic model family; colourway not pinned unless style code present"
-          }
-        },
-        "observed_at": "2026-12-05T16:57:49+00:00",
-        "date": "2026-12-05",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {
-          "identity_or_condition": 49,
-          "multi_variant_listing": 1
-        },
-        "query_aliases": [
-          "Puma Suede Classic+ Trainers in 5 Colours (Men's Sizes 3.5 to 11)"
-        ]
-      },
+      "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -155180,6 +154986,58 @@
       }
     },
     {
+      "title": "40% off Footwear includes On Running, Adidas, Ugg, Nike, Hoka, Dr Martins & more eg UGG Classic Micro boots /Nike Air Force 1 \u00a377.40",
+      "url": "https://www.hotukdeals.com/deals/40-off-footwear-includes-on-running-adidas-ugg-nike-hoka-dr-martins-more-eg-ugg-classic-micro-boots-nike-air-force-1-ps7740-5057130",
+      "policy_key": "d6d43604ed526440051a6bca",
+      "category": "trainers",
+      "source": "hotukdeals",
+      "price_basis": "rss_merchant_price",
+      "identity_evidence": [],
+      "primary_offer_status": null,
+      "secondary_offer_note": null,
+      "offer_ambiguity": null,
+      "merchant": "End Clothing",
+      "item_price": 66.0,
+      "image_status": null,
+      "image_verified_url": null,
+      "image_verified_until": null,
+      "image_checked_at": null,
+      "image_candidates": null,
+      "thumb": "https://images.hotukdeals.com/threads/raw/1sZmE/5057130_1/re/150x150/qt/55/5057130_1.jpg",
+      "image_basis": "Own offer/feed product image",
+      "image_source_url": "https://www.hotukdeals.com/deals/40-off-footwear-includes-on-running-adidas-ugg-nike-hoka-dr-martins-more-eg-ugg-classic-micro-boots-nike-air-force-1-ps7740-5057130",
+      "landed_cost": null,
+      "breakeven_sell": 85.66,
+      "sell_for_minimum_profit": 109.9,
+      "outbound_transport_status": "configured rate; verify acceptance",
+      "cost_basis": "item-only lower bound; delivery unknown",
+      "blockers": [
+        "Profit too small",
+        "Return too low",
+        "Sell speed not proven",
+        "Sell-through not proven",
+        "Fewer than 5 sold comps",
+        "Low confidence",
+        "No verified exit price",
+        "Over the price cap",
+        "Sold prices older than 30 days",
+        "No reviewed exact-variant sold evidence",
+        "Inbound delivery unknown",
+        "Availability not confirmed",
+        "Cash exit quote missing/stale",
+        "Velocity evidence missing/stale",
+        "Exact retailer offer identity/price not reviewed"
+      ],
+      "priority": 0,
+      "first_seen": "2026-12-05T22:54:12+00:00",
+      "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=40%25+off+Footwear+includes+On+Running%2C+Adidas%2C+Ugg%2C+Nike%2C+Hoka%2C+Dr+Martins+%26+more+eg+UGG+Classic+Micro+boots+%2FNike+Air+Force+1&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
+      "ask_status": "exact_identity_not_supported",
+      "publication_proof": {
+        "ok": false,
+        "reason": "no_supported_resale_estimate"
+      }
+    },
+    {
       "title": "Nike Air Zoom Pegasus 42 GORE-TEX Men's Running Shoes, Sizes 8, 9, 10 & 12",
       "url": "https://www.hotukdeals.com/deals/nike-air-zoom-pegasus-42-gore-tex-mens-running-shoes-sizes-8-9-10-12-5054270",
       "policy_key": "b2b6171da7fb772ef3383cb5",
@@ -155351,44 +155209,7 @@
       "priority": 0,
       "first_seen": "2026-12-04T17:29:24+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Beats+Solo+4&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "beats solo 4",
-        "category": "tech",
-        "name_terms": [],
-        "identity": {
-          "condition": "new",
-          "coverage": "coverage-v1",
-          "coverage_variant": {
-            "brand": "beats",
-            "model": "solo 4",
-            "size_variant": "standard",
-            "scope": "exact model; colour agnostic; size variant pinned"
-          }
-        },
-        "observed_at": "2026-12-05T16:57:57+00:00",
-        "date": "2026-12-05",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {
-          "identity_or_condition": 49,
-          "multi_variant_listing": 1
-        },
-        "query_aliases": [
-          "Beats Solo 4 - On-Ear Wireless Headphones - Black/Pink/Blue"
-        ]
-      },
+      "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
@@ -155888,43 +155709,7 @@
       "priority": 0,
       "first_seen": "2026-12-04T20:01:58+00:00",
       "sold_search": "https://www.ebay.co.uk/sch/i.html?_nkw=Apple+AirPods+5+with+Wireless+Charging+Case+Wireless+Earbuds&LH_Sold=1&LH_Complete=1&LH_PrefLoc=1",
-      "ask_status": "no_exact_shipped_samples",
-      "ask_context": {
-        "kind": "active_ask",
-        "query": "apple airpods 5",
-        "category": "tech",
-        "name_terms": [],
-        "identity": {
-          "condition": "new",
-          "coverage": "coverage-v1",
-          "coverage_variant": {
-            "brand": "apple",
-            "model": "airpods 5",
-            "size_variant": "standard",
-            "scope": "exact model; colour agnostic; size variant pinned"
-          }
-        },
-        "observed_at": "2026-12-05T16:57:57+00:00",
-        "date": "2026-12-05",
-        "sample_count": 0,
-        "listed_total_low": null,
-        "listed_total_p25": null,
-        "listed_total_median": null,
-        "listed_total_p75": null,
-        "listed_total_high": null,
-        "status": "no_exact_shipped_samples",
-        "warnings": [
-          "Active asking totals, NOT sold prices or a resale prediction. Buyer-only fees may be additional.",
-          "Title-derived identity with product-name filters, not independently reviewed. No demand, velocity or cash floor inferred."
-        ],
-        "offers": [],
-        "rejected": {
-          "identity_or_condition": 50
-        },
-        "query_aliases": [
-          "Apple AirPods 5 with Wireless Charging Case Wireless Earbuds - discount at checkout"
-        ]
-      },
+      "ask_status": "awaiting_query_budget",
       "publication_proof": {
         "ok": false,
         "reason": "no_supported_resale_estimate"
