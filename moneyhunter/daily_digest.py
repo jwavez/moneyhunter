@@ -100,6 +100,24 @@ def label(row):
     return "NOT A BUY — small margin or evidence/cost gaps"
 
 
+def _primary_net(row):
+    """Net at the card's starting listing (same number as the card header)."""
+    m = row.get("ask_estimate") or {}
+    v = m.get("net") if m.get("delivery_known") else m.get("net_before_unknown_delivery")
+    return v if isinstance(v, (int, float)) and not isinstance(v, bool) and row.get("category") != "fragrance" else None
+
+
+def _money(row, sale):
+    m = row.get("ask_estimate") or {}
+    net = _primary_net(row)
+    if net is None:
+        return ""
+    known = m.get("delivery_known")
+    roi = m.get("roi") if known else None
+    return (f" · profit {('+' if net >= 0 else '−')}£{abs(net):.2f}" + ("" if known else " before unknown delivery")
+            + (f" ({roi:.0f}% ROI)" if isinstance(roi, (int, float)) else "") + " after eBay fees/postage/pack/returns")
+
+
 def line(row):
     p = publication.proof(row)
     buy = buy_price(row)
@@ -107,23 +125,18 @@ def line(row):
     merchant = row.get("merchant") or "retailer"
     rb = p.get("robust") or {}
     est = p.get("est_sell_robust")
+    sell = f"sell £{p['listing']:.2f} (1p under cheapest NEW UK ask)" + _money(row, p['listing'])
     if isinstance(est, (int, float)):
-        sell = (f"est. sell £{est:.2f} (P30 of {rb.get('comp_count', '?')} matched NEW UK asks; "
-                f"range £{rb.get('low', 0):.2f}–£{rb.get('high', 0):.2f}) · supported listing £{p['listing']:.2f}")
-        net = _net_at(row, est)
-        if net is not None:
-            sell += f" · net {('+' if net >= 0 else '−')}£{abs(net):.2f} after eBay fees/postage/packaging/returns"
-    else:
-        sell = f"sell £{p['listing']:.2f} starting listing (supported competitor asks)"
-    return (f"• [{(row.get('title') or '')[:70]}]({row['url']}) · buy {buy_txt} at {merchant} · "
+        sell += f" · typical ask P30 £{est:.2f} ({rb.get('comp_count', '?')} asks; reference only)"
+    return (f"• [{(row.get('title') or '')[:60]}]({row['url']}) · buy {buy_txt} at {merchant} · "
             f"{sell} · {label(row)}")
 
 
 def _net_at(row, sale):
     from . import config as C
-    from .fees import net_profit
+    from .fees import net_profit, fee_category
     buy = buy_price(row)
-    if buy is None or row.get("category") == "fragrance":
+    if buy is None or row.get("category") == "fragrance" or not isinstance(sale, (int, float)):
         return None
     delivery = row.get("inbound_delivery")
     if not isinstance(delivery, (int, float)) or isinstance(delivery, bool):
@@ -135,7 +148,7 @@ def _net_at(row, sale):
     else:
         buy = buy + delivery
     cat = row.get("category", "default")
-    return net_profit(sale, buy, "ebay_business", cat, C.postage_for(cat), C.PACKAGING, C.RETURNS_ALLOWANCE).net
+    return net_profit(sale, buy, "ebay_business", fee_category(cat, row.get("title", "")), C.postage_for(cat), C.PACKAGING, C.RETURNS_ALLOWANCE).net
 
 
 def _counts(rows, cats=None):
@@ -178,16 +191,15 @@ def research_line(row):
         why = f"comps {m.get('observation_age_hours', '?')}h old (>6h)"
     label_txt = "RESEARCH ONLY — fragrance cannot create a buy signal" if row.get("category") == "fragrance" else \
         "RESEARCH ONLY — not a supported price" + (f" ({why})" if why else "")
-    net = _net_at(row, est)
-    net_txt = f" · net {('+' if net >= 0 else '−')}£{abs(net):.2f} after eBay fees/postage/packaging/returns" if net is not None else ""
-    return (f"• [{(row.get('title') or '')[:70]}]({row['url']}) · buy {buy_txt} at {row.get('merchant') or 'retailer'} · "
-            f"research est. sell £{est:.2f} (P30 of {rb.get('comp_count', '?')} matched NEW UK asks; "
-            f"range £{rb.get('low', 0):.2f}–£{rb.get('high', 0):.2f}){net_txt} · {label_txt}")
+    listing = m.get("suggested_listing")
+    sell_txt = f"lowest-ask listing £{listing:.2f}" + _money(row, listing) + " · " if isinstance(listing, (int, float)) else ""
+    return (f"• [{(row.get('title') or '')[:60]}]({row['url']}) · buy {buy_txt} at {row.get('merchant') or 'retailer'} · "
+            f"{sell_txt}typical ask P30 £{est:.2f} ({rb.get('comp_count', '?')} asks; "
+            f"£{rb.get('low', 0):.2f}–£{rb.get('high', 0):.2f}) · {label_txt}")
 
 
 def _research_rank(row):
-    rb = (row.get("ask_estimate") or {}).get("robust") or {}
-    net = _net_at(row, rb.get("est_sell"))
+    net = _primary_net(row)
     return -(net if isinstance(net, (int, float)) else -1e9)
 
 
@@ -303,6 +315,7 @@ def _research_item(row):
             "stale_research_only": bool(m.get("stale_research_only")),
             "observation_age_hours": m.get("observation_age_hours"),
             "net_at_p30": _net_at(row, rb.get("est_sell")),
+            "net_at_listing": _primary_net(row),
             "not_supported_reason": (row.get("publication_proof") or {}).get("reason"),
             "pricing_label": "research_model_only"}
 
@@ -362,7 +375,11 @@ def post_daily(rows, seen, send, ok, dry=False, now=None, card_fn=None):
             entry["status"] = "held_by_serializer"
             report["channels"][ch] = entry
             continue
-        st = send(ch, embeds, None, dry)
+        st = None
+        for part in D.split_messages(embeds):
+            st = send(ch, part, None, dry)
+            if not (ok(st) or dry):
+                break
         if ok(st) or dry:
             new.add(key)
             entry["status"] = "would_post" if dry else "posted"

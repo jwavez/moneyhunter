@@ -56,22 +56,42 @@ def online_status(title, description=""):
         return False
     return True
 
-def delivery_cost(title, description=""):
-    # Never concatenate title/description: an optional £29.99 battery followed
-    # by the description heading "Delivery" used to become £29.99 shipping.
+_AMT = r'£\s*(\d+(?:\.\d{1,2})?)'
+_CONDITIONAL = r'over|spend|prime|members|minimum|orders of'
+
+def delivery_info(title, description="", price=None):
+    """Return (inbound delivery £, basis) or (None, None) when the feed does not state it.
+
+    Never concatenate title/description: an optional £29.99 battery followed by the
+    description heading "Delivery" used to become £29.99 shipping.
+    """
     for text in (title,description):
-        t=text.lower()
-        if re.search(r'free (?:delivery|shipping|postage)|(?:delivery|shipping|postage) free',t) and not re.search(r'over|spend|prime|members|minimum|orders of',t):return 0.0
-        m=re.search(r'\b(?:delivery|shipping|postage)(?: cost| charge)?\s*[:=]?\s*£\s*(\d+(?:\.\d{1,2})?)',t)
-        if m:return float(m[1])
-        m=re.search(r'(?:^|[+;(])\s*£\s*(\d+(?:\.\d{1,2})?)\s+(?:delivery|shipping|postage)\b',t)
-        if m:return float(m[1])
-    return None
+        t=(text or "").lower()
+        if re.search(r'free (?:delivery|shipping|postage)|(?:delivery|shipping|postage) free',t) and not re.search(_CONDITIONAL,t):return 0.0,"free delivery stated"
+        m=re.search(r'\b(?:delivery|shipping|postage)(?: cost| charge)?\s*[:=]?\s*'+_AMT,t)
+        if m:return float(m[1]),"delivery charge stated"
+        m=re.search(r'(?:^|[+;(])\s*'+_AMT+r'\s+(?:delivery|shipping|postage)\b',t)
+        if m:return float(m[1]),"delivery charge stated"
+        # "Now £18.34 including delivery" / "£35.99 inc. delivery" / "£20 delivered": the stated
+        # amount already contains delivery. Only accepted when it matches the deal price (or no price given).
+        m=re.search(_AMT+r'\s*(?:\(|,)?\s*(?:including|incl\.?|inc\.?|with)\s+(?:free\s+)?(?:delivery|shipping|postage|p\s*&\s*p)\b|'+_AMT+r'\s+delivered\b',t)
+        if m:
+            amt=float(m[1] or m[2])
+            if price is None or abs(amt-float(price))<.005:return 0.0,"price stated as including delivery"
+        # Click & collect: "free C&C" / "free click & collect" is £0 with store/parcel-shop collection.
+        if re.search(r'free\s*(?:c\s*&\s*c|c\s*and\s*c|click\s*(?:&|and|\+)\s*collect|collection)\b',t) and not re.search(_CONDITIONAL,t):
+            return 0.0,"free click & collect, collection required"
+        m=re.search(r'(?:^|[+;(,]|\bor\s)\s*'+_AMT+r'\s*(?:c\s*&\s*c|click\s*(?:&|and)\s*collect)\b',t)
+        if m:return float(m[1]),"click & collect charge stated, collection required"
+    return None,None
+
+def delivery_cost(title, description="", price=None):
+    return delivery_info(title, description, price)[0]
 
 
 def scan(log=print) -> list:
     global LAST_DIAGNOSTICS
-    _STATUS.clear()
+    _STATUS.clear(); _SHIP.clear()
     LAST_DIAGNOSTICS = {"feeds_ok": 0, "feeds_failed": 0, "feed_items": 0, "duplicates": 0, "old_dropped": 0, "age_unknown": 0, "missing_price_or_category": 0, "ambiguous_price": 0}
     out, seen, keys, by_link = [], set(), set(), {}
     for hint, paths in C.FEEDS.items():
@@ -133,11 +153,12 @@ def scan(log=print) -> list:
                 except (TypeError, ValueError, OverflowError):
                     LAST_DIAGNOSTICS["age_unknown"] += 1
                 keys.add(k)
+                _dl = delivery_info(title, desc, price)
                 by_link[link] = {}; out.append(by_link[link])
                 by_link[link].update({"title": title, "url": link, "price": price, "merchant": merchant,
                             "category": cat, "acquisition_urls": sorted(set(acquisition_urls)), "heat": heat, "thumb": thumb, "feed": p,
                             "delivery": delivery_speed(title, merchant), "desc": desc,
-                            "price_basis":price_basis,"inbound_delivery": delivery_cost(title, desc), "online_eligible": online_status(title, desc),
+                            "price_basis":price_basis,"inbound_delivery": _dl[0], "inbound_delivery_basis": _dl[1], "online_eligible": online_status(title, desc),
                             "pub": (it.findtext("pubDate") or "").strip()})
                 # Extract a bounded labelled identity BEFORE prose truncation.
                 # Keep original delivery/price parsing and the public body bound.
@@ -157,6 +178,7 @@ def live_status(url: str) -> str:
         req = urllib.request.Request(url, headers={"User-Agent": C.USER_AGENT})
         with urllib.request.urlopen(req, timeout=8) as r:
             html = r.read(400000).decode("utf-8", "replace")
+        _SHIP[url] = page_shipping_from_html(html, url)
         if re.search(r'"isExpired"\s*:\s*true', html): status = "expired"
         elif re.search(r'"isExpired"\s*:\s*false', html): status = "live"
         else: status = "unknown"
@@ -164,6 +186,35 @@ def live_status(url: str) -> str:
         status = "unknown"
     _STATUS[url] = status
     return status
+
+_SHIP = {}
+
+def page_shipping_from_html(html, url):
+    """The deal thread's own shipping object, e.g. "shipping":{"price":0,"isFree":true}.
+
+    Only the object that follows the LAST occurrence of this thread's id and precedes any
+    other thread id is accepted (related-deal widgets carry other threads)."""
+    m = re.search(r'-(\d{5,})/?(?:[?#].*)?$', url or "")
+    if not m: return None
+    tid = m.group(1)
+    hits = [x.end() for x in re.finditer(r'"threadId"\s*:\s*"?%s"?' % tid, html)]
+    if not hits: return None
+    tail = html[hits[-1]:]
+    other = re.search(r'"threadId"\s*:\s*"?(?!%s\b)\d+"?' % tid, tail)
+    if other: tail = tail[:other.start()]
+    sm = re.search(r'"shipping"\s*:\s*\{([^{}]*)\}', tail)
+    if not sm: return None
+    body = sm.group(1)
+    if re.search(r'"isFree"\s*:\s*true', body): return 0.0
+    pm = re.search(r'"price"\s*:\s*(\d+(?:\.\d{1,2})?)', body)
+    if not pm: return None
+    v = float(pm.group(1))
+    return v if 0 <= v <= 50 else None
+
+def page_shipping(url):
+    """Inbound delivery from the HUKD deal page, sharing the bounded page-check budget/cache."""
+    if url not in _STATUS: live_status(url)
+    return _SHIP.get(url)
 
 def is_live(url: str) -> bool:
     return live_status(url) == "live"

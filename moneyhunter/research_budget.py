@@ -2,7 +2,7 @@
 800/day is below eBay's published default 5,000 Browse calls/day, not a quota grant.
 """
 DAILY_LIMIT=800
-CATEGORY_ORDER=('trainers','fragrance','tech','lego','gaming','tools')
+CATEGORY_ORDER=('trainers','tech','tools','lego','gaming','fragrance')  # buy-capable categories first
 
 def reserve(state,when,purpose):
     day=when.date().isoformat()

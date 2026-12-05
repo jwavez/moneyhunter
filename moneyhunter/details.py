@@ -14,8 +14,8 @@ SLOT_EVENTS=[]
 ENRICH_GROUPS=[]
 
 # Primary rotation order for Option B refined. Fragrance is Phase-3 leftover only.
-PRIMARY_ROTATION=('tools','trainers','tech','fragrance')
-LEFTOVER_ROTATION=('lego','gaming','other')
+PRIMARY_ROTATION=('tools','trainers','tech')  # fragrance cannot create buy signals: leftover only
+LEFTOVER_ROTATION=('fragrance','lego','gaming','other')
 TOOL_SLOTS_RESERVED_DEFAULT=2
 
 def reset_slot_log():
@@ -81,7 +81,7 @@ def _queue_demand(state, ident, low, snapshot, when, cache_key):
         'identity': identity,
     }
 
-NON_TOOL_ORDER = ('trainers', 'tech', 'fragrance')
+NON_TOOL_ORDER = ('trainers', 'tech')
 
 
 def plan_slot_grants(demands, limit=None, tool_floor=None, non_tool_floor=None, rotation=0):

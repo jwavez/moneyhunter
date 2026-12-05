@@ -8,9 +8,9 @@ import math
 import re
 from urllib.parse import urlsplit
 from . import config as C
-from .fees import net_profit
+from .fees import net_profit, fee_category
 
-MODEL = "competitor-asks-v1"
+MODEL = "competitor-asks-v2"  # v2: primary sale = starting listing (no stacked 3% undercut)
 STALE_RESEARCH_HOURS = 48
 
 
@@ -26,10 +26,10 @@ def canon(value):
     return (u.hostname or "").lower().removeprefix("www.") + u.path.rstrip("/")
 
 
-def max_cost(sale, category):
+def max_cost(sale, category, fee_cat=None):
     from . import policy
     p = policy.current()
-    proceeds = net_profit(sale, 0, "ebay_business", category, C.postage_for(category), C.PACKAGING, C.RETURNS_ALLOWANCE).net
+    proceeds = net_profit(sale, 0, "ebay_business", fee_cat or category, C.postage_for(category), C.PACKAGING, C.RETURNS_ALLOWANCE).net
     return policy.ceiling(proceeds,p['strong_net'],p['strong_roi'],p['cap'])
 
 
@@ -86,15 +86,21 @@ def estimate(raw, snapshot, when=None):
     if not isinstance(buy,(int,float)) or isinstance(buy,bool) or not math.isfinite(buy) or buy <= 0: return None
     delivery = raw.get("inbound_delivery")
     known = isinstance(delivery,(int,float)) and not isinstance(delivery,bool) and math.isfinite(delivery) and delivery >= 0
-    cost = buy + delivery if known else None
-    upper = net_profit(target,buy,"ebay_business",category,C.postage_for(category),C.PACKAGING,C.RETURNS_ALLOWANCE)
-    breakdown = net_profit(target,cost,"ebay_business",category,C.postage_for(category),C.PACKAGING,C.RETURNS_ALLOWANCE) if known else None
-    maximum = max_cost(target,category)
+    cost = round(buy + delivery, 2) if known else None
+    fcat = fee_category(category, raw.get("title", ""))
+    post = C.postage_for(category)
+    def _np(sale, c): return net_profit(sale, c, "ebay_business", fcat, post, C.PACKAGING, C.RETURNS_ALLOWANCE)
+    # Primary sale price = the starting listing (1p under the cheapest delivered NEW UK competitor).
+    # The 3%-under (target) and 10%-under (quick) prices are DOWNSIDE scenarios, not stacked on top.
+    upper = _np(listing, buy)
+    breakdown = _np(listing, cost) if known else None
+    downside = _np(target, cost if known else buy)
+    maximum = max_cost(listing, category, fcat)
     overlap = promos > 0 or any(o["listed_total"] <= buy+(delivery if known else 0) for o in offers)
     above = buy + (delivery if known else 0) > p['cap']
     money_ok = bool(known and cost <= p['cap'] and breakdown.net >= p['strong_net'] and breakdown.net/cost >= p['strong_roi'])
-    stress_sale = math.floor(target*(1-p['review_stress_drop'])*100)/100
-    stress = net_profit(stress_sale,cost,"ebay_business",category,C.postage_for(category),C.PACKAGING,C.RETURNS_ALLOWANCE) if known else None
+    stress_sale = math.floor(listing*(1-p['review_stress_drop'])*100)/100
+    stress = _np(stress_sale,cost) if known else None
     stress_ok = bool(stress and stress.net >= p['review_stress_net'] and stress.net/cost >= p['review_stress_roi'])
     review_ok = bool(known and cost <= p['cap'] and breakdown.net >= p['review_net'] and breakdown.net/cost >= p['review_roi'] and stress_ok and confidence == 'moderate' and low_support >= 3)
     acquisition_resolved = str(raw.get("merchant", "")).casefold() != "ebay" or bool(ids or own_seller)
@@ -134,10 +140,18 @@ def estimate(raw, snapshot, when=None):
         "packaging":upper.packaging,"returns_allowance":upper.returns_allowance,
         "estimated_opportunity":opportunity,"worth_reviewing":worth_reviewing,"above_budget":watch_only,"policy":p,
         "review_stress_sale":stress_sale,"review_stress_net":stress.net if stress else None,"review_stress_roi":round(stress.net/cost*100,1) if stress else None,
-        "review_stress_passed":stress_ok,"review_stress_basis":"Illustrative 10% resale drop, not a forecast or measured turnover; £5 net AND 10% ROI required",
-        "review_max_landed_buy":min(policy.ceiling(buy + upper.net,p['review_net'],p['review_roi'],p['cap']),policy.ceiling(net_profit(stress_sale,0,"ebay_business",category,C.postage_for(category),C.PACKAGING,C.RETURNS_ALLOWANCE).net,p['review_stress_net'],p['review_stress_roi'],p['cap'])),
+        "review_stress_passed":stress_ok,"review_stress_basis":"Illustrative 10% drop from the starting listing, not a forecast or measured turnover; £5 net AND 10% ROI required",
+        "review_max_landed_buy":min(policy.ceiling(buy + upper.net,p['review_net'],p['review_roi'],p['cap']),policy.ceiling(_np(stress_sale,0).net,p['review_stress_net'],p['review_stress_roi'],p['cap'])),
+        "fee_category":fcat,"sale_basis":"Starting listing = cheapest delivered NEW UK competitor ask − £0.01 (eBay business fees on item+postage)",
+        "net_conservative":downside.net if known else None,"net_conservative_before_unknown_delivery":downside.net if not known else None,
+        "conservative_basis":"Downside only: 3% under the cheapest competitor; not stacked into net or gates",
+        "inbound_delivery":delivery if known else None,"inbound_delivery_basis":raw.get("inbound_delivery_basis"),
         "signal":"ABOVE BUDGET — WATCH ONLY" if watch_only else "ESTIMATED OPPORTUNITY — CHECK BEFORE BUYING" if opportunity else "WORTH REVIEWING — MANUAL CHECK" if worth_reviewing else "ASK-BASED RESALE ESTIMATE — NOT A BUY",
         "checks":blockers,"sources":offers[:50]}
+    from . import channels as CH
+    model["channel_nets"]=CH.nets(offers[0],listing,cost if known else buy,fcat,category,known)
+    model["card_summary"]=CH.summary_line(model)
+    model["channels_summary"]=CH.channels_line(model)
     from . import robust
     rb=robust.assess([o["listed_total"] for o in offers])
     model["robust"]=rb
@@ -154,7 +168,7 @@ def estimate(raw, snapshot, when=None):
         sc=scenario(raw,target,when)
         model['transport_scenario']=sc
         # Market value and a conditional published-tariff scenario are separate from verified costs.
-        model.update({k:None for k in ('net','roi','net_before_unknown_delivery','max_landed_buy','max_item_buy','delivery_headroom','fees','outbound_postage','packaging','returns_allowance','review_stress_net','review_stress_roi','review_max_landed_buy')})
+        model.update({k:None for k in ('channel_nets','card_summary','channels_summary','net_conservative','net_conservative_before_unknown_delivery','net','roi','net_before_unknown_delivery','max_landed_buy','max_item_buy','delivery_headroom','fees','outbound_postage','packaging','returns_allowance','review_stress_net','review_stress_roi','review_max_landed_buy')})
         model.update(transport_validated=False,estimated_opportunity=False,worth_reviewing=False,review_stress_passed=False,
             signal='ABOVE BUDGET — WATCH ONLY' if above else 'ASK-BASED RESALE ESTIMATE — CHECK COSTS')
         model['checks'].insert(0,sc['profile']['reason'])

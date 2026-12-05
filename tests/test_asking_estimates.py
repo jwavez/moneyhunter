@@ -63,10 +63,12 @@ class Estimate(unittest.TestCase):
         self.assertIsNotNone(m["net_before_unknown_delivery"]);self.assertFalse(m["estimated_opportunity"])
         self.assertFalse(m["delivery_known"])
     def test_max_buy_and_cost_breakdown_use_real_fee_engine(self):
-        m=model();k=fees.net_profit(m["estimated_resale"],m["max_landed_buy"],"ebay_business","gaming",config.postage_for("gaming"),.5,.03)
+        m=model();k=fees.net_profit(m["suggested_listing"],m["max_landed_buy"],"ebay_business","gaming",config.postage_for("gaming"),.5,.03)
         self.assertGreaterEqual(k.net,8);self.assertGreaterEqual(k.net/m["max_landed_buy"],.4)
-        actual=fees.net_profit(m["estimated_resale"],17,"ebay_business","gaming",config.postage_for("gaming"),.5,.03)
+        actual=fees.net_profit(m["suggested_listing"],17,"ebay_business","gaming",config.postage_for("gaming"),.5,.03)
         self.assertEqual(m["net"],actual.net);self.assertEqual(m["fees"],actual.platform_fee)
+        downside=fees.net_profit(m["estimated_resale"],17,"ebay_business","gaming",config.postage_for("gaming"),.5,.03)
+        self.assertEqual(m["net_conservative"],downside.net)
     def test_coupon_unknown_or_unresolved_ebay_acquisition_requires_check(self):
         self.assertFalse(model(offers=[offer(i,50+i,available_coupons=True) for i in range(6)])["estimated_opportunity"])
         self.assertFalse(model({**RAW,"merchant":"eBay"})["estimated_opportunity"])

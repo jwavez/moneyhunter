@@ -57,17 +57,21 @@ class PlanSlotGrants(unittest.TestCase):
         # tools may get 2 via floor; trainers/tech get 1 each — no zero-while-another>1 unfairly
         self.assertTrue(all(v >= 1 for v in by.values()))
 
-    def test_4_fragrance_in_primary_rotation_after_tools_floor(self):
-        # Fragrance needs the same getItem detail check as tools/trainers/tech to become a
-        # supported price, so it now shares the primary rotation (tools keep their 2-slot floor).
+    def test_4_fragrance_uses_leftover_after_buy_capable_primary(self):
+        # Dec 2026 rebalance: fragrance cannot create buy signals, so it only gets getItem slots
+        # left after tools/trainers/tech demand; with no other demand it still gets them.
         rows = [demand("fragrance", f"f{i}") for i in range(5)] + [
             demand("tools", f"t{i}") for i in range(3)
         ]
         grants = details.plan_slot_grants(rows)
         self.assertEqual(len(grants), 4)
         by = grants_by_cat(grants)
-        self.assertEqual(by.get("tools"), 2)
-        self.assertEqual(by.get("fragrance"), 2)
+        self.assertEqual(by.get("tools"), 3)
+        self.assertEqual(by.get("fragrance"), 1)
+        rows = [demand("fragrance", f"f{i}") for i in range(5)] + [demand("trainers", f"r{i}") for i in range(2)] + [demand("tech", f"h{i}") for i in range(2)]
+        by = grants_by_cat(details.plan_slot_grants(rows))
+        self.assertEqual(by.get("fragrance", 0), 0)
+        self.assertEqual(by.get("trainers", 0) + by.get("tech", 0), 4)
 
     def test_5_near_publish_priority_within_category(self):
         rows = [

@@ -107,6 +107,10 @@ def watch_card(it, prices):
     if model:
         e["author"]["name"] = CAT_LABEL[it["category"]] + " · " + model["signal"]
         e["fields"] = estimate_fields(model) + e["fields"]
+        if model.get("card_summary"):
+            top = "**" + model["card_summary"] + "**"
+            if model.get("channels_summary"): top += "\nChannels: " + model["channels_summary"]
+            e["description"] = top + "\n" + e["description"]
     if (it.get("image_basis") or "").startswith("Reference"):
         e["description"] += "\nImage: exact-set reference; check actual listing condition."
     if it.get("thumb"):
@@ -136,15 +140,11 @@ def estimate_fields(m):
             {'name':'Conditional profit scenario / actual net UNKNOWN','value':value,'inline':False},
             {'name':'Exact variant and provenance checks','value':' · '.join(m['checks'])[:1000],'inline':False},
             {'name':'Competitor sources','value':' · '.join(f"[Offer {i+1}]({o['url']})" for i,o in enumerate(m['sources'][:3])),'inline':False}]
-    profit = (f"£{m['net']:.2f} / {m['roi']:.1f}% ROI at £{m['landed_cost']:.2f} landed" if m["delivery_known"] else
-              f"Up to £{m['net_before_unknown_delivery']:.2f} before UNKNOWN inbound delivery; actual net/ROI unknown")
-    stress = (f"Resale £{m['review_stress_sale']:.2f}: net £{m['review_stress_net']:.2f}, {m['review_stress_roi']:.1f}% ROI" if m.get('review_stress_net') is not None else "Unknown landed delivery: stress economics not established")
+    stress = (f"10% under listing (£{m['review_stress_sale']:.2f}): net £{m['review_stress_net']:.2f}, {m['review_stress_roi']:.1f}% ROI" if m.get('review_stress_net') is not None else "Stress economics unknown (inbound delivery unknown)")
+    pol = m.get('policy', {})
     return [
-        {"name":"Manual-review downside scenario (not forecast)","value":stress + ". 10% price drop must leave £5 net AND 10% ROI; moderate confidence and 3 supporting low-price sellers required. Velocity unknown unless separately measured.","inline":False},
-        {"name":"Market estimate — supported comparators only", "value":f"£{m['estimated_resale']:.2f} / £{m['suggested_listing']:.2f} · model range £{m['estimated_range'][0]:.2f}–£{m['estimated_range'][1]:.2f}. NOT sold or guaranteed.","inline":False},
-        {"name":"Estimated net / ROI", "value":profit,"inline":False},
-        {"name":"Competition / confidence", "value":f"{m['sample_count']} seller-deduplicated asks · {m['seller_count']} known sellers · {m['confidence']} confidence · observed {m['observed_at']}. Lowest delivered competition £{m['competition_low']:.2f}. {m['discount_note']}","inline":False},
-        {"name":"Max landed buy / delivery headroom", "value":f"£{m['max_landed_buy']:.2f} / £{m['delivery_headroom']:.2f}; strong policy £{m.get('policy',{}).get('strong_net',8):g} net + {m.get('policy',{}).get('strong_roi',.4)*100:g}% ROI. Manual-review ceiling £{m.get('review_max_landed_buy',m['max_landed_buy']):.2f}. Check stock and checkout price. No sales speed measured.","inline":False},
+        {"name":"Downside, stress & max buy (not forecasts)","value":(stress + f" — manual review needs £5 AND 10% ROI here. Max landed buy £{m['max_landed_buy']:.2f} for strong (£{pol.get('strong_net',8):g} + {pol.get('strong_roi',.4)*100:g}% ROI); review ceiling £{m.get('review_max_landed_buy',m['max_landed_buy']):.2f}.")[:1000],"inline":False},
+        {"name":"Competition / confidence — asks, NOT sold or guaranteed", "value":f"{m['sample_count']} asks · {m['seller_count']} sellers · {m['confidence']} confidence · observed {m['observed_at'][:16]}Z. Lowest delivered £{m['competition_low']:.2f}; range £{m['estimated_range'][0]:.2f}–£{m['estimated_range'][1]:.2f}. {m['discount_note']}"[:1000],"inline":False},
         {"name":"Competitor sources", "value":" · ".join(f"[Offer {i+1}]({o['url']})" for i,o in enumerate(m["sources"][:3]))[:1000],"inline":False}]
 
 
@@ -397,7 +397,7 @@ def route(raws, graded, stats, near, seen, dry=False, max_cards=5):
         if stats.get('value_watchlist'):
             w=stats['value_watchlist'];a=stats.get('sources',{}).get('ebay_acquisition',{})
             e['fields'].append({'name':'Value-led watchlist (not buy approval)',
-                'value':f"{w['products']} exact identities / {w['usable_targets']} fresh configured-cost targets; {a.get('price_led_queries',0)} price-targeted + {a.get('research_discovery_queries',0)} discovery searches. getItem {stats.get('item_details',{}).get('calls',0)}/4; shared 800/day cap.",'inline':False})
+                'value':f"{w['products']} exact identities / {w['usable_targets']} fresh configured-cost targets; {a.get('price_led_queries',0)} price-targeted + {a.get('research_discovery_queries',0)} discovery searches. getItem {stats.get('item_details',{}).get('calls',0)}/{__import__('moneyhunter.details',fromlist=['LIMIT']).LIMIT}; shared 800/day cap.",'inline':False})
         if stats.get('publication_holds'):
             e['fields'].append({'name':'Price-required publication gate','value':f"{stats['publication_holds']['eligible']} source-supported market prices / {stats['publication_holds']['held']} held in background research; unpriced product cards are not sent.",'inline':False})
         if stats.get('pricing_coverage'):
