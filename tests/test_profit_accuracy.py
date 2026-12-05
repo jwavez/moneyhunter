@@ -57,7 +57,7 @@ class FeeRows(unittest.TestCase):
 class InboundDelivery(unittest.TestCase):
     def test_free_click_and_collect(self):
         self.assertEqual(delivery_info("LEGO 75439 Darth Vader Bust £32.40 W/Code Free C&C @ Very", "", 32.4),
-                         (0.0, "free click & collect (collection required)"))
+                         (0.0, "free click & collect, collection required"))
         self.assertEqual(delivery_cost("Marshall Major V (free click & collect)"), 0.0)
 
     def test_paid_click_and_collect(self):
@@ -74,7 +74,7 @@ class InboundDelivery(unittest.TestCase):
 
 
 RAW = {"title": "LEGO 21368 Snoopy's Doghouse", "url": "https://www.hotukdeals.com/deals/synthetic-snoopy",
-       "category": "lego", "price": 30.0, "inbound_delivery": 0.0, "inbound_delivery_basis": "free click & collect (collection required)",
+       "category": "lego", "price": 30.0, "inbound_delivery": 0.0, "inbound_delivery_basis": "free click & collect, collection required",
        "online_eligible": True, "merchant": "Very"}
 
 
@@ -103,7 +103,7 @@ class SingleSaleBasis(unittest.TestCase):
     def test_card_summary_header(self):
         m = est(RAW, self.offers())
         s = m["card_summary"]
-        for part in ("BUY £30.00 incl. delivery (free click & collect", "SELL £63.99 (eBay, business fees)",
+        for part in ("BUY £30.00 incl. delivery (free click & collect, collection required)", "SELL £63.99 (eBay, business fees)",
                      f"FEES £{m['fees']:.2f}", "POSTAGE+PACK £5.29", f"ROI {m['roi']:.0f}%"):
             self.assertIn(part, s)
         u = est({**RAW, "inbound_delivery": None}, self.offers())
@@ -170,3 +170,17 @@ class DiscordLimits(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class DealPageShipping(unittest.TestCase):
+    def test_only_the_threads_own_shipping_object_counts(self):
+        from moneyhunter.scanners.hotukdeals import page_shipping_from_html as f
+        url = "https://www.hotukdeals.com/deals/lego-mario-kart-72037-wcode-5056650"
+        main = '{"threadId":"5056650","title":"x"} {"threadId":"5049790","shipping":{"price":3.99,"isFree":false}} '
+        html = main + '{"threadId":"5056650","merchant":{"merchantName":"Very"},"shipping":{"price":0,"isFree":true}}'
+        self.assertEqual(f(html, url), 0.0)
+        html = main + '{"threadId":"5056650","shipping":{"price":4.99,"isFree":false}}'
+        self.assertEqual(f(html, url), 4.99)
+        # Related widget's shipping must not be borrowed when the thread has none.
+        self.assertIsNone(f('{"threadId":"5056650"}{"threadId":"1234567","shipping":{"price":0,"isFree":true}}', url))
+        self.assertIsNone(f(html, "https://www.hotukdeals.com/deals/no-id"))

@@ -80,9 +80,9 @@ def delivery_info(title, description="", price=None):
             if price is None or abs(amt-float(price))<.005:return 0.0,"price stated as including delivery"
         # Click & collect: "free C&C" / "free click & collect" is £0 with store/parcel-shop collection.
         if re.search(r'free\s*(?:c\s*&\s*c|c\s*and\s*c|click\s*(?:&|and|\+)\s*collect|collection)\b',t) and not re.search(_CONDITIONAL,t):
-            return 0.0,"free click & collect (collection required)"
+            return 0.0,"free click & collect, collection required"
         m=re.search(r'(?:^|[+;(,]|\bor\s)\s*'+_AMT+r'\s*(?:c\s*&\s*c|click\s*(?:&|and)\s*collect)\b',t)
-        if m:return float(m[1]),"click & collect charge stated (collection required)"
+        if m:return float(m[1]),"click & collect charge stated, collection required"
     return None,None
 
 def delivery_cost(title, description="", price=None):
@@ -91,7 +91,7 @@ def delivery_cost(title, description="", price=None):
 
 def scan(log=print) -> list:
     global LAST_DIAGNOSTICS
-    _STATUS.clear()
+    _STATUS.clear(); _SHIP.clear()
     LAST_DIAGNOSTICS = {"feeds_ok": 0, "feeds_failed": 0, "feed_items": 0, "duplicates": 0, "old_dropped": 0, "age_unknown": 0, "missing_price_or_category": 0, "ambiguous_price": 0}
     out, seen, keys, by_link = [], set(), set(), {}
     for hint, paths in C.FEEDS.items():
@@ -178,6 +178,7 @@ def live_status(url: str) -> str:
         req = urllib.request.Request(url, headers={"User-Agent": C.USER_AGENT})
         with urllib.request.urlopen(req, timeout=8) as r:
             html = r.read(400000).decode("utf-8", "replace")
+        _SHIP[url] = page_shipping_from_html(html, url)
         if re.search(r'"isExpired"\s*:\s*true', html): status = "expired"
         elif re.search(r'"isExpired"\s*:\s*false', html): status = "live"
         else: status = "unknown"
@@ -185,6 +186,35 @@ def live_status(url: str) -> str:
         status = "unknown"
     _STATUS[url] = status
     return status
+
+_SHIP = {}
+
+def page_shipping_from_html(html, url):
+    """The deal thread's own shipping object, e.g. "shipping":{"price":0,"isFree":true}.
+
+    Only the object that follows the LAST occurrence of this thread's id and precedes any
+    other thread id is accepted (related-deal widgets carry other threads)."""
+    m = re.search(r'-(\d{5,})/?(?:[?#].*)?$', url or "")
+    if not m: return None
+    tid = m.group(1)
+    hits = [x.end() for x in re.finditer(r'"threadId"\s*:\s*"?%s"?' % tid, html)]
+    if not hits: return None
+    tail = html[hits[-1]:]
+    other = re.search(r'"threadId"\s*:\s*"?(?!%s\b)\d+"?' % tid, tail)
+    if other: tail = tail[:other.start()]
+    sm = re.search(r'"shipping"\s*:\s*\{([^{}]*)\}', tail)
+    if not sm: return None
+    body = sm.group(1)
+    if re.search(r'"isFree"\s*:\s*true', body): return 0.0
+    pm = re.search(r'"price"\s*:\s*(\d+(?:\.\d{1,2})?)', body)
+    if not pm: return None
+    v = float(pm.group(1))
+    return v if 0 <= v <= 50 else None
+
+def page_shipping(url):
+    """Inbound delivery from the HUKD deal page, sharing the bounded page-check budget/cache."""
+    if url not in _STATUS: live_status(url)
+    return _SHIP.get(url)
 
 def is_live(url: str) -> bool:
     return live_status(url) == "live"

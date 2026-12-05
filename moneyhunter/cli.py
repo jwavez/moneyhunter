@@ -76,6 +76,7 @@ def _key(d):
     return hotukdeals.dedupe_key(d.title, d.buy_price)
 
 LAST_RAWS = []
+DELIVERY_RESOLUTION = {'checked': 0, 'resolved': 0}
 LIVE_CHECKS = 12   # [H] max deal-page expiry checks per scan (politeness)
 
 def _intel(d, r):
@@ -117,6 +118,7 @@ def run_scan():
     from . import runtime as RT, hub
     import datetime as dt
     global LAST_RAWS, LAST_OPERATIONAL, LAST_REVIEW
+    DELIVERY_RESOLUTION.update(checked=0, resolved=0)
     ebay_health = ebay_status()
     print(f"[ebay] {ebay_health}")
     br = bankroll(); tier = C.tier_for(br); cap = min(br * tier.max_pct / 100, E.community_cap())
@@ -236,6 +238,20 @@ def run_scan():
                     **{k: entry["ask_context"][k] for k in ("query_aliases",) if k in entry["ask_context"]},
                 }
             model = asking.estimate(raw_by_url[entry["url"]], entry["ask_context"])
+            src = raw_by_url[entry["url"]]
+            # Inbound delivery is missing from HUKD RSS. When an item could be profitable, read the
+            # deal page's own shipping field (shared bounded page-check budget) and recompute.
+            if (model and not model.get("delivery_known") and src.get("source", "hotukdeals") == "hotukdeals"
+                    and "hotukdeals.com/deals/" in str(src.get("url")) and src.get("category") != "fragrance"
+                    and isinstance(model.get("net_before_unknown_delivery"), (int, float)) and model["net_before_unknown_delivery"] > 0):
+                ship = hotukdeals.page_shipping(src["url"])
+                DELIVERY_RESOLUTION["checked"] += 1
+                if ship is not None:
+                    src["inbound_delivery"] = ship
+                    src["inbound_delivery_basis"] = "HUKD deal page shipping field" + (" = free" if ship == 0 else "") + ", poster-entered; confirm at checkout"
+                    entry["landed_cost"] = round(entry["item_price"] + ship, 2)
+                    DELIVERY_RESOLUTION["resolved"] += 1
+                    model = asking.estimate(src, entry["ask_context"])
             if model:
                 entry["ask_estimate"] = model
                 raw_by_url[entry["url"]]["ask_estimate"] = model
@@ -361,7 +377,7 @@ def run_scan():
     landed_under=[r for r in retail if r.get('inbound_delivery') is not None and r['price']+r['inbound_delivery']<=cap]
     revalued=[r for r in landed_under if r.get('ask_estimate')]
     revaluation={'retailer_offers':len(retail),'known_landed_under_cap':len(landed_under),'under_cap_revalued_independently':len(revalued),'under_cap_supported':sum(publication.allowed(r) for r in revalued),'under_cap_without_model':len(landed_under)-len(revalued),'retailer_unknown_delivery':sum(r.get('inbound_delivery') is None for r in retail),'method':'All-seller NEW UK shipped competition; excludes only acquisition URLs/item IDs and own seller; cheaper independent promotions retained; not a BUY.'}
-    stats = {"retailer_revaluation":revaluation,"scanned": len(raws), "priced": len(graded), "unpriced": len(unpriced), "affordable": len(affordable),
+    stats = {"inbound_delivery_resolution":dict(DELIVERY_RESOLUTION),"retailer_revaluation":revaluation,"scanned": len(raws), "priced": len(graded), "unpriced": len(unpriced), "affordable": len(affordable),
              "A": sum(r.grade[0] == "A" for _, r in affordable), "B": sum(r.grade[0] == "B" for _, r in affordable),
              "R": sum(r.grade == "REJECT" for _, r in graded),
              "rejected_reference":sum(r.grade=="REJECT" and d.evidence_type!="sold" for d,r in graded),"rejected_sold":sum(r.grade=="REJECT" and d.evidence_type=="sold" for d,r in graded),
