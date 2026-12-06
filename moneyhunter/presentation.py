@@ -17,7 +17,7 @@ def fields(raw,model=None,legacy=None):
         cat=raw.get('category',m.get('category','default'))
         net=m.get('net') if known else m.get('net_before_unknown_delivery')
         if net is None and not conditional and cost is not None:
-            net=net_profit(listing,cost,'ebay_business',m.get('fee_category') or cat,C.postage_for(cat),C.PACKAGING,C.RETURNS_ALLOWANCE).net
+            net=net_profit(listing,cost,'ebay_business',m.get('fee_category') or cat,m.get('outbound_postage') if isinstance(m.get('outbound_postage'),(int,float)) else C.postage_for(cat,raw.get('title',''),listing),C.PACKAGING,C.RETURNS_ALLOWANCE).net
         if conditional:net=None
         indicative=m.get('confidence')!='moderate' or m.get('seller_count',0)<5 or m.get('detail_status') not in (None,'not_required','verified_fields')
         sell=f"£{listing:.2f} starting listing (1p under cheapest NEW UK delivered ask) — {'INDICATIVE ONLY; limited/unverified comparators' if indicative else 'competitor asks, not sold or guaranteed'}."
@@ -28,8 +28,8 @@ def fields(raw,model=None,legacy=None):
         if m.get('above_budget'):decision='ABOVE BUDGET — WATCH ONLY; no purchase approval.'+(' SKIP: estimated loss.' if loss else '')
         elif loss:decision='SKIP — estimated loss'+(' even before unknown inbound delivery.' if not known else ' after selling costs.')
         elif conditional:decision='RESEARCH ONLY — actual perfume transport and profit unvalidated.'
-        elif m.get('estimated_opportunity'):decision='STRONG CHECK — NOT a verified BUY; verify stock, exact item and checkout costs.'
-        elif m.get('worth_reviewing'):decision='MANUAL REVIEW — NOT a verified BUY.'
+        elif m.get('estimated_opportunity'):decision=f"QUALIFIED {str(m.get('tier_label') or '').upper()} FLIP — passes {m.get('tier_rule')}; verify stock, exact item and checkout costs."
+        elif m.get('near_miss'):decision=f"NEAR MISS — positive profit but below the {m.get('tier_label')} rule ({m.get('tier_rule')}). Not a buy yet."
         else:decision='NOT A BUY — small/insufficient modeled margin or evidence/cost gaps. '+('Inbound delivery unknown. ' if not known else '')+(f"{m.get('seller_count',0)} known sellers; {m.get('confidence','unknown')} confidence.")
     elif legacy and legacy.get('evidence_type')=='sold':
         listing=legacy['plan']['list'];known=legacy.get('delivery_known',False);cost=legacy.get('landed_cost',legacy.get('buy'))

@@ -63,11 +63,13 @@ class Estimate(unittest.TestCase):
         self.assertIsNotNone(m["net_before_unknown_delivery"]);self.assertFalse(m["estimated_opportunity"])
         self.assertFalse(m["delivery_known"])
     def test_max_buy_and_cost_breakdown_use_real_fee_engine(self):
-        m=model();k=fees.net_profit(m["suggested_listing"],m["max_landed_buy"],"ebay_business","gaming",config.postage_for("gaming"),.5,.03)
-        self.assertGreaterEqual(k.net,8);self.assertGreaterEqual(k.net/m["max_landed_buy"],.4)
-        actual=fees.net_profit(m["suggested_listing"],17,"ebay_business","gaming",config.postage_for("gaming"),.5,.03)
+        from moneyhunter import tiers
+        m=model();k=fees.net_profit(m["suggested_listing"],m["max_landed_buy"],"ebay_business","gaming",m["outbound_postage"],.5,.03)
+        self.assertTrue(tiers.passes(k.net,m["max_landed_buy"]))
+        self.assertFalse(tiers.passes(fees.net_profit(m["suggested_listing"],m["max_landed_buy"]+.05,"ebay_business","gaming",m["outbound_postage"],.5,.03).net,m["max_landed_buy"]+.05))
+        actual=fees.net_profit(m["suggested_listing"],17,"ebay_business","gaming",m["outbound_postage"],.5,.03)
         self.assertEqual(m["net"],actual.net);self.assertEqual(m["fees"],actual.platform_fee)
-        downside=fees.net_profit(m["estimated_resale"],17,"ebay_business","gaming",config.postage_for("gaming"),.5,.03)
+        downside=fees.net_profit(m["estimated_resale"],17,"ebay_business","gaming",m["outbound_postage"],.5,.03)
         self.assertEqual(m["net_conservative"],downside.net)
     def test_coupon_unknown_or_unresolved_ebay_acquisition_requires_check(self):
         self.assertFalse(model(offers=[offer(i,50+i,available_coupons=True) for i in range(6)])["estimated_opportunity"])
@@ -94,7 +96,7 @@ class FullFlow(unittest.TestCase):
             with patch.object(hotukdeals,"live_status",return_value="live"),patch.object(hub,"send",return_value=204) as send,patch.object(hub,"read_prices",return_value={}),patch.object(hub,"price_drops",return_value=([],{})):
                 hub.route([raw],graded,stats,[],set(),dry=True,max_cards=1)
                 calls=[c.args[0] for c in send.call_args_list if not any(e.get("_mh_daily_digest") for e in c.args[1])]
-                self.assertIn("opportunities",calls)
+                self.assertEqual([c for c in calls if c.startswith("under-")],["under-100"])
                 self.assertNotIn("buy-now",calls);self.assertNotIn("fast-movers",calls)
-                card=next(c.args[1][0] for c in send.call_args_list if c.args[0]=="opportunities")
-                self.assertIn("ESTIMATED OPPORTUNITY",card["author"]["name"])
+                card=next(c.args[1][0] for c in send.call_args_list if c.args[0]=="under-100")
+                self.assertIn("QUALIFIED FLIP",card["author"]["name"]);self.assertIn("UNDER £100",card["author"]["name"])

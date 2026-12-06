@@ -109,6 +109,30 @@ def ebay_status() -> str:
         return f"token FAILED (HTTP {getattr(exc, 'code', '?')}; {type(exc).__name__})"
     return "token OK" + (", Insights scope granted (sold importer not configured)" if ebay.insights_available() else ", active listings only (no Insights entitlement confirmed)")
 
+def probe_rate_limits(state, when=None):
+    """Record this application's real Browse allotment (Developer Analytics getRateLimits) and size
+    the daily cap from it. Counts only; failures keep the conservative default cap."""
+    import datetime as dt
+    from . import research_budget
+    when = when or dt.datetime.now(dt.timezone.utc)
+    health = {"status": "skipped (no keys)"}
+    if ebay.available():
+        try:
+            rl = ebay.rate_limits()
+            if rl.get("limit"):
+                usage = state.get("browse_usage") or {}
+                calls = usage.get("calls") if usage.get("date") == when.date().isoformat() else 0
+                state["ebay_rate_limit"] = {**rl, "checked_at": when.isoformat(timespec="seconds"),
+                                            "calls_at_probe": calls if isinstance(calls, int) else 0, "probe_day": when.date().isoformat()}
+                health = {"status": "confirmed", **{k: rl.get(k) for k in ("resource", "limit", "remaining", "reset", "time_window")}}
+            else:
+                health = {"status": "no daily Browse quota in response"}
+        except Exception as exc:
+            health = {"status": f"probe failed ({type(exc).__name__}{' HTTP ' + str(getattr(exc, 'code', '')) if getattr(exc, 'code', None) else ''})"}
+    health["daily_cap_used"] = research_budget.configure(state)
+    health["policy"] = f"cap = min({research_budget.CONFIGURED_MAX}, {research_budget.SAFETY_SHARE:.0%} of confirmed allotment); default {research_budget.DEFAULT_DAILY_LIMIT} until confirmed"
+    return health
+
 LAST_OPERATIONAL = {}
 LAST_REVIEW = []
 OPERATIONAL = os.path.join(os.path.dirname(STATE), "scan_state.json")
@@ -127,6 +151,7 @@ def run_scan():
     if "FAILED" in ebay_health: errors.append("eBay authentication failed; competition context unavailable")
     if os.getenv("MH_TIER_WARNING"): warnings.append("Using starter policy: £60 cap, £8 net + 40% ROI Strong threshold")
     operational = RT.load(OPERATIONAL)
+    rate_limit_health = probe_rate_limits(operational)
     from . import watchlist
     operational['detail_run']={'calls':0,'cached':0,'errors':[],'reserved_tools':2}
     operational.pop('detail_demands', None)
@@ -144,8 +169,14 @@ def run_scan():
     watchlist.build(operational,when)
     from .scanners import discovery
     from . import policy
-    raws += discovery.scan(raws, operational)
-    errors.extend(discovery.LAST_DIAGNOSTICS["errors"])
+    if C.EBAY_ACQUISITION_ENABLED:
+        raws += discovery.scan(raws, operational)
+        errors.extend(discovery.LAST_DIAGNOSTICS["errors"])
+    else:
+        # Sealed retail stock only: eBay is the SELL-side price reference, never a buy source.
+        raws = [r for r in raws if r.get('source', 'hotukdeals') != 'ebay_browse']
+        discovery.LAST_DIAGNOSTICS = {'status': 'disabled_by_config', 'queries': 0, 'candidates': 0, 'errors': [],
+                                      'purpose': 'eBay acquisition lane disabled: retail sourcing only (config.EBAY_ACQUISITION_ENABLED)'}
     from . import images
     from . import product_format as PF
     raws,nonphysical=PF.partition(raws)
@@ -188,6 +219,10 @@ def run_scan():
             import re
             score += 10 if re.search(r"\b(?:[a-z]{2,}\d{2,}|\d{5,6})\b", raw["title"], re.I) else 0
             score += 5 if d.delivery_known else 0
+            from . import watch_priority
+            watched = watch_priority.match(raw)
+            if watched:
+                raw["watchlist"] = watched; score += 100   # high-demand products are priced first
             raw["review_priority"] = score
             review.append({"title": d.title, "url": d.url,"policy_key":__import__("moneyhunter.routing",fromlist=["policy_key"]).policy_key(d.url), "category": d.category,"source":raw.get("source","hotukdeals"),"price_basis":raw.get("price_basis"),"identity_evidence":raw.get("identity_evidence",[]),"primary_offer_status":raw.get("primary_offer_status"),"secondary_offer_note":raw.get("secondary_offer_note"),"offer_ambiguity":raw.get("offer_ambiguity"),"merchant":raw.get("merchant",""), "item_price": d.buy_price,
                 **{k:raw.get(k) for k in ("image_status","image_verified_url","image_verified_until","image_checked_at","image_candidates")},
@@ -197,7 +232,7 @@ def run_scan():
                 **({"transport_scenario":transport_scenario} if transport_scenario else {}),
                 "outbound_transport_status":transport_scenario["profile"]["reason"] if transport_scenario else "configured rate; verify acceptance",
                 "cost_basis": "Conditional published Royal Mail tariff scenario, not actual verified parcel costs" if transport_scenario else ("landed" if d.delivery_known else "item-only lower bound; delivery unknown"),
-                "blockers": blockers, "priority": score, "first_seen": operational["items"][RT.key(raw)]["first_seen"],
+                "blockers": blockers, "priority": score, "watchlist": raw.get("watchlist"), "first_seen": operational["items"][RT.key(raw)]["first_seen"],
                 "sold_search": E.ebay_sold_url(E.short_query(d.title))})
     from . import market
     review.sort(key=lambda r: (-r["priority"], r["item_price"], r["url"]))
@@ -205,11 +240,11 @@ def run_scan():
     within = [r for r in review if (r['landed_cost'] if r['landed_cost'] is not None else r['item_price']) <= cap]
     above = [r for r in review if (r['landed_cost'] if r['landed_cost'] is not None else r['item_price']) > cap]
     # Buy-capable priority lane (trainers/tech/tools); fragrance cannot create buy signals and uses the shared lanes.
-    tools_health=market.enrich([r for r in within if r['category'] in ('tools','tech','trainers','sportswear')],raws,operational,budget=6,lane='asking-tools')
-    ask_health = market.enrich(within, raws, operational, budget=4, lane="asking-affordable")
+    tools_health=market.enrich([r for r in within if r['category'] in ('tools','tech','trainers','sportswear','tcg')],raws,operational,budget=10,lane='asking-tools')
+    ask_health = market.enrich(within, raws, operational, budget=16, lane="asking-affordable")
     ask_health['tools_research']=tools_health
     ask_health['queries']+=tools_health['queries'];ask_health['errors']+=tools_health['errors']
-    watch_health = market.enrich(above, raws, operational, budget=2, lane="asking-watch")
+    watch_health = market.enrich(above, raws, operational, budget=4, lane="asking-watch")
     ask_health['above_budget_research'] = watch_health
     ask_health['errors'] += watch_health['errors']
     # Adaptive coverage lane: spends only the unused share of the shared 800/day Browse cap
@@ -217,7 +252,8 @@ def run_scan():
     # fair across categories, oldest/never-queried first, lower buy price first.
     from . import coverage_budget
     coverage_extra = coverage_budget.adaptive_asking_budget(operational, when)
-    coverage_health = market.enrich(review, raws, operational, budget=coverage_extra, lane='asking-coverage')
+    coverage_health = market.enrich(review, raws, operational, budget=coverage_extra, lane='asking-coverage',
+                                    refresh_after_hours=market.REFRESH_AFTER_HOURS)
     coverage_health['adaptive_budget'] = coverage_extra
     ask_health['coverage_research'] = coverage_health
     ask_health['queries'] += coverage_health['queries']; ask_health['errors'] += coverage_health['errors']
@@ -248,13 +284,19 @@ def run_scan():
                 DELIVERY_RESOLUTION["checked"] += 1
                 if ship is not None:
                     src["inbound_delivery"] = ship
-                    src["inbound_delivery_basis"] = "HUKD deal page shipping field" + (" = free" if ship == 0 else "") + ", poster-entered; confirm at checkout"
+                    src["inbound_delivery_basis"] = ("HUKD deal page shipping field" + (" = free" if ship == 0 else f" £{ship:.2f}") + ", poster-entered"
+                        + ("; C&C also offered, home delivery used" if src.get("click_collect") else "")
+                        + (f"; ships from {src['cross_border']}" if src.get("cross_border") else "") + "; confirm at checkout")
                     entry["landed_cost"] = round(entry["item_price"] + ship, 2)
                     DELIVERY_RESOLUTION["resolved"] += 1
                     model = asking.estimate(src, entry["ask_context"])
             if model:
                 entry["ask_estimate"] = model
                 raw_by_url[entry["url"]]["ask_estimate"] = model
+    # Demand check: eBay getItem estimatedSoldQuantity for the cheapest comparable listing of rows
+    # that already pass (or nearly pass) their tier. Bounded and cached; low demand = research only.
+    from . import demand_check
+    demand_health = demand_check.run(review, raw_by_url, operational, when)
     ask_by_url = {r["url"]: r.get("ask_context") for r in review if r.get("ask_context")}
     for deal, res in graded:
         deal.ask_context = ask_by_url.get(deal.url)
@@ -377,7 +419,9 @@ def run_scan():
     landed_under=[r for r in retail if r.get('inbound_delivery') is not None and r['price']+r['inbound_delivery']<=cap]
     revalued=[r for r in landed_under if r.get('ask_estimate')]
     revaluation={'retailer_offers':len(retail),'known_landed_under_cap':len(landed_under),'under_cap_revalued_independently':len(revalued),'under_cap_supported':sum(publication.allowed(r) for r in revalued),'under_cap_without_model':len(landed_under)-len(revalued),'retailer_unknown_delivery':sum(r.get('inbound_delivery') is None for r in retail),'method':'All-seller NEW UK shipped competition; excludes only acquisition URLs/item IDs and own seller; cheaper independent promotions retained; not a BUY.'}
-    stats = {"inbound_delivery_resolution":dict(DELIVERY_RESOLUTION),"retailer_revaluation":revaluation,"scanned": len(raws), "priced": len(graded), "unpriced": len(unpriced), "affordable": len(affordable),
+    stats = {"inbound_delivery_resolution":dict(DELIVERY_RESOLUTION),"ebay_rate_limit":rate_limit_health,"demand_check":demand_health,
+             "expiry_check":dict(hotukdeals.EXPIRY),"budget_tiers":__import__("moneyhunter.tiers",fromlist=["summary"]).summary(),
+             "browse_daily_cap":__import__("moneyhunter.research_budget",fromlist=["DAILY_LIMIT"]).DAILY_LIMIT,"retailer_revaluation":revaluation,"scanned": len(raws), "priced": len(graded), "unpriced": len(unpriced), "affordable": len(affordable),
              "A": sum(r.grade[0] == "A" for _, r in affordable), "B": sum(r.grade[0] == "B" for _, r in affordable),
              "R": sum(r.grade == "REJECT" for _, r in graded),
              "rejected_reference":sum(r.grade=="REJECT" and d.evidence_type!="sold" for d,r in graded),"rejected_sold":sum(r.grade=="REJECT" and d.evidence_type=="sold" for d,r in graded),
@@ -568,7 +612,7 @@ def cmd_scan(a):
             _, prices = hub.price_drops(raws)
             atomic_write(hub.PRICES, prices)
     else:
-        new = hub.route(raws, graded, stats, near, seen, dry=a.dry_run, max_cards=a.max_posts)
+        new = hub.route(raws, graded, stats, near, seen, dry=a.dry_run, max_cards=a.max_posts, state=LAST_OPERATIONAL)
     if not a.dry_run:
         from . import runtime as RT
         from .seen_state import coerce_seen
@@ -583,7 +627,9 @@ def cmd_scan(a):
     print(f"[hub] {len(new)} new items routed")
 
 def cmd_digest(a):
-    from . import hub; hub.digest(a.deals, dry=a.dry_run)
+    # Retired: the Flippers Hub posts one daily briefing + one summary per budget channel from the
+    # scan itself (flippers.route). Kept as a no-op so old schedules cannot double-post.
+    print("[digest] retired — daily summaries are posted by the scan (Flippers Hub)")
 
 def cmd_leaderboard(a):
     from . import hub; hub.leaderboard(a.api, dry=a.dry_run)

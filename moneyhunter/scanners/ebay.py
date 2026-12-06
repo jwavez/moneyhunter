@@ -107,3 +107,36 @@ def item_details(item_id: str) -> dict:
     url='https://api.ebay.com/buy/browse/v1/item/'+urllib.parse.quote(item_id,safe='')
     req=urllib.request.Request(url,headers={'Authorization':'Bearer '+_auth(),'X-EBAY-C-MARKETPLACE-ID':'EBAY_GB'})
     with urllib.request.urlopen(req,timeout=15) as r:return json.load(r)
+
+
+def rate_limits(api_name: str = "browse", api_context: str = "buy") -> dict:
+    """Developer Analytics getRateLimits for this application (documented, same application token).
+
+    Returns only counts {'limit','remaining','count','reset','time_window','resource'} for the
+    Browse search resource; never tokens or credentials. Raises on HTTP/network errors.
+    developer.ebay.com/api-docs/developer/analytics/resources/rate_limit/methods/getRateLimits
+    """
+    q = urllib.parse.urlencode({"api_name": api_name, "api_context": api_context})
+    req = urllib.request.Request("https://api.ebay.com/developer/analytics/v1_beta/rate_limit/?" + q,
+                                 headers={"Authorization": "Bearer " + _auth()})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        js = json.load(r)
+    return parse_rate_limits(js)
+
+
+def parse_rate_limits(js: dict) -> dict:
+    """Pick the daily (86400 s) Browse item_summary/search quota from a getRateLimits payload."""
+    best = None
+    for api in (js or {}).get("rateLimits", []) or []:
+        for res in api.get("resources", []) or []:
+            name = str(res.get("name") or "")
+            for rate in res.get("rates", []) or []:
+                limit = rate.get("limit")
+                if not isinstance(limit, int) or isinstance(limit, bool) or limit <= 0: continue
+                row = {"resource": name, "limit": limit, "remaining": rate.get("remaining"), "count": rate.get("count"),
+                       "reset": rate.get("reset"), "time_window": rate.get("timeWindow")}
+                daily = rate.get("timeWindow") == 86400
+                search = "search" in name.lower() or name.lower() in ("buy.browse", "browse")
+                score = (daily, search)
+                if best is None or score > best[0]: best = (score, row)
+    return best[1] if best else {}

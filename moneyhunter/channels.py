@@ -21,9 +21,9 @@ ASSUMPTION = ("ASSUMPTION — no Vinted/Facebook comparators: assumes the buyer 
               "competitor's item price (excl. its postage); not market evidence, never a buy signal")
 
 
-def nets(lowest_offer, listing, cost, fee_cat, category, known):
+def nets(lowest_offer, listing, cost, fee_cat, category, known, post=None):
     """Return {channel: {...}} plus best channel. cost is landed (known) or item-only (upper bound)."""
-    post = C.postage_for(category)
+    post = C.postage_for(category, "", listing) if post is None else post
     out = {}
     b = net_profit(listing, cost, "ebay_business", fee_cat, post, C.PACKAGING, C.RETURNS_ALLOWANCE)
     out["ebay_business"] = {"sale": listing, "sale_basis": "buyer's delivered total (real NEW UK comps)",

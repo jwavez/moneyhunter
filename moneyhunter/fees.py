@@ -15,6 +15,7 @@ EBAY_BUSINESS_FVF = {  # [S] eBay UK business seller rate card (subset), help 48
     "trainers": [(100, 0.119), (None, 0.07)],   # #15709/#95672: 11.9%; 7% if ITEM price (excl postage) >= £100
     "sportswear": [(None, 0.119)],
     "lego": [(None, 0.109)],                    # Toys & Games #220
+    "tcg": [(None, 0.109)],                     # Toys & Games #220 (CCG sealed product; only CCG NFTs differ)
     "fragrance": [(None, 0.109)],               # Health & Beauty
     "gaming": [(None, 0.099)],                  # Video Games & Consoles #1249
     "gaming_console": [(400, 0.069), (None, 0.02)],   # Video Game Consoles #139971
@@ -93,9 +94,10 @@ def net_profit(sale_price: float, buy_cost: float, platform: str, category: str,
     else:
         fee = platform_fee(platform, sale_price, category)
     post = 0.0 if platform in ("vinted", "fb_cash") else postage   # Vinted buyer pays postage [S]
-    ret = sale_price * returns_pct
+    # Every displayed component is rounded to the penny first, so a card's maths line reconciles exactly.
+    ret = round(sale_price * returns_pct, 2)
     net = sale_price - fee - post - packaging - ret - buy_cost
-    return CostBreakdown(sale_price, fee, post, packaging, round(ret, 2), buy_cost, round(net, 2))
+    return CostBreakdown(sale_price, fee, post, packaging, ret, buy_cost, round(net, 2))
 
 def ebay_buyer_protection(price: float) -> float:
     """Fee eBay adds ON TOP for UK private-seller listings (buyer pays). [S] help 5595."""

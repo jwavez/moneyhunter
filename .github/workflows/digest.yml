@@ -1,41 +1,13 @@
 name: moneyhunter-daily-digest
+# Retired (Flippers Hub): the scan itself posts one #daily-briefing summary plus one summary per
+# budget channel, once per UK day at or after 08:00. This workflow no longer has a schedule and
+# only prints a notice when dispatched by hand, so old digests can never double-post.
 on:
-  schedule:
-    - cron: "0 7,8 * * *"   # both GMT and BST hours; the gate keeps only 08 UK
   workflow_dispatch: {}
 permissions: { contents: read }
 jobs:
-  post:
+  notice:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 2
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
-      - name: UK-hour gate
-        id: gate
-        run: |
-          h=$(TZ=Europe/London date +%H)
-          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$h" = "08" ]; then echo run=1 >> $GITHUB_OUTPUT; fi
-      - name: Post
-        if: steps.gate.outputs.run == '1'
-        env:
-          MONEYHUNTER_WEBHOOKS: ${{ secrets.MONEYHUNTER_WEBHOOKS }}
-        run: |
-          git fetch origin state --depth 1 && git show origin/state:deals.json > /tmp/deals.json
-          # The scan cadence posts the once-per-UK-day channel digests and records
-          # daily:<UK date>:research-watch in seen.json. Skip this legacy digest when that
-          # already happened today, so #research-watch does not get two daily digests.
-          if git show origin/state:seen.json > /tmp/seen.json 2>/dev/null && python - <<'PY'
-          import json, sys, datetime as dt
-          from zoneinfo import ZoneInfo
-          seen = json.load(open('/tmp/seen.json'))
-          keys = seen if isinstance(seen, list) else seen.get('keys', [])
-          key = 'daily:' + dt.datetime.now(ZoneInfo('Europe/London')).date().isoformat() + ':research-watch'
-          sys.exit(0 if key in keys else 1)
-          PY
-          then
-            echo "Daily research-watch digest already posted by the scan today; skipping legacy digest."
-          else
-            python -m moneyhunter.cli digest --deals /tmp/deals.json
-          fi
+      - run: echo "Daily digest retired — daily summaries are posted by the scan (Flippers Hub)."

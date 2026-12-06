@@ -4,7 +4,7 @@ import {summaryFields,soldSummary} from "./presentation.js";
 import {imageMeta,guardResponse} from "./images.js";
 import {productImage} from "./capture.js";
 // MONEYHUNTER Discord bot: HTTP interactions on Cloudflare Workers (no gateway), button-driven UI.
-import { calc, parseCsv, findComp, findReviewed, gbp, verifyDiscord } from "./logic.js";
+import { calc, parseCsv, findComp, findReviewed, gbp, verifyDiscord, tierFor, MAX_PURCHASE } from "./logic.js";
 import * as CM from "./community.js";
 import * as EV from "./evidence.js";
 import { capture, readCapture, publicCapture } from "./capture.js";
@@ -243,14 +243,17 @@ function calcView(buy, sell, platform, cat, postage) {
   if(cat==="fragrance" && postage==null) return {content:"Fragrance calculator: supply a compliant outbound postage cost; default Evri is prohibited for perfume. Research/Price Check separately shows competitor resale estimates and any conditional Royal Mail tariff scenario."};
   if (![buy, sell].every(x => Number.isFinite(x) && x >= 0) || (postage != null && (!Number.isFinite(postage) || postage < 0))) return { content: "Enter finite nonnegative landed buy cost, sale price and postage." };
   const k = calc(buy, sell, platform, cat || "default", postage);
-  const verdict = k.net >= 8 && (k.roi ?? 0) >= 40 ? ["🧮 Money gates only — not a BUY", C.INFO] : k.net > 0 ? ["🟡 Thin margin", C.B] : ["🔴 Loses money", C.R];
+  const tier = tierFor(buy);
+  const verdict = k.passes ? [`🧮 Money gates only — passes ${tier.label} — not a BUY`, C.INFO] : !tier && buy > 0 ? [`⛔ Above the £${MAX_PURCHASE} max purchase`, C.R] : k.net > 0 ? ["🟡 Below its budget tier rule", C.B] : ["🔴 Loses money", C.R];
+  const rule = tier ? `${tier.label}: £${tier.minProfit}+ profit and ${tier.minRoi * 100}%+ ROI` : `Max purchase £${MAX_PURCHASE}`;
   return { embeds: [{ title: `${verdict[0]} · ${sgbp(k.net)} net · ${k.roi == null ? "—" : pct(k.roi)} ROI`, color: verdict[1],
     description: `Sell **${gbp(sell)}** on **${platform.replace("_", " ")}**${cat ? ` · ${cat}` : ""}`,
     fields: [
-      { name: "Buy", value: gbp(buy), inline: true }, { name: "Platform fee", value: gbp(k.fee), inline: true }, { name: "Postage", value: gbp(k.postage), inline: true },
+      { name: "Buy", value: gbp(buy), inline: true }, { name: "Platform fee", value: gbp(k.fee), inline: true }, { name: "Postage", value: `${gbp(k.postage)}\n${k.postageService}`, inline: true },
       { name: "Packaging", value: gbp(k.packaging), inline: true }, { name: "Returns (3%)", value: gbp(k.returns), inline: true }, { name: "Max landed cost (money gates only)", value: `**${gbp(k.maxBuy)}**`, inline: true },
-      { name: "Margin bar", value: `${bar(Math.max(0, Math.min(100, (k.roi ?? 0))))} ${k.roi ?? 0}% (target 40%)`, inline: false },
-    ], footer: { text: "Financial ceiling only, not approval · business fees incl 20% VAT · Vinted buyer pays postage · FB shipped = PayPal 2.9%+30p · Fees checked 2 Nov 2026" } }],
+      { name: "Budget tier rule", value: rule, inline: false },
+      { name: "Margin bar", value: `${bar(Math.max(0, Math.min(100, (k.roi ?? 0) * 2)))} ${k.roi ?? 0}% ROI`, inline: false },
+    ], footer: { text: "Financial ceiling only, not approval · business fees incl 20% VAT · Vinted buyer pays postage · FB shipped = PayPal 2.9%+30p · Fees checked 1 Dec 2026 · postage 6 Dec 2026" } }],
     components: [row(btn("p:calc", "New calculation", "🧮", 1), btn("p:home", "Menu", "🏠"))] };
 }
 
@@ -318,13 +321,30 @@ async function priceView(q, buy, env, landedConfirmed = false) {
 // ---------- misc views ----------
 const catsView = () => ({ embeds: [{ title: "🗂️ Browse by category", color: C.BRAND, description: "Pick a category to page through every priced deal in it." }],
   components: [row({ type: 3, custom_id: "cat", placeholder: "Choose a category…", options: CATS.map(([v, l, e]) => ({ label: l, value: v, emoji: { name: e } })) }), row(btn("p:home", "Menu", "🏠"))] });
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// Read-only "Full maths" page linked from Flippers Hub cards (MH_DETAILS_PAGE_BASE). Public scan data only.
+export function dealPage(x) {
+  const m = x?.ask_estimate;
+  if (!x || !m || !Number.isFinite(m.suggested_listing) || !Number.isFinite(m.landed_cost)) return null;
+  const k = calc(m.landed_cost, m.suggested_listing, "ebay_business", m.fee_category || x.category || "default", Number.isFinite(m.outbound_postage) ? m.outbound_postage : null);
+  const t = tierFor(m.landed_cost);
+  const comps = (m.sources ?? []).slice(0, 10).map(o => `<li><a href="${esc(o.url)}" rel="noopener nofollow">${esc(gbp(o.listed_total))}</a> · ${esc(o.seller)} · ${esc(o.country)} · ${esc(o.declared_condition)}</li>`).join("");
+  const row = (a, b) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`;
+  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(x.title)} · Full maths</title>
+<style>body{font:15px/1.5 system-ui,sans-serif;background:#1e1f22;color:#dbdee1;max-width:720px;margin:24px auto;padding:0 16px}a{color:#00a8fc}table{border-collapse:collapse;width:100%}td{padding:6px 8px;border-bottom:1px solid #2b2d31}td:last-child{text-align:right;font-variant-numeric:tabular-nums}.net{font-weight:700;color:${k.net >= 0 ? "#23a55a" : "#f23f43"}}small{color:#949ba4}</style>
+<h1>${esc(x.title)}</h1><p><a href="${esc(x.url)}" rel="noopener nofollow">Open the deal</a> · ${esc(t ? t.label : "above max purchase")} · ${esc(m.confidence)} confidence · comps observed ${esc(m.observed_at)}</p>
+<table>${row("Sell (cheapest NEW UK eBay ask − 1p)", gbp(k.sell))}${row("eBay business fee incl VAT", "−" + gbp(k.fee))}${row("Postage · " + (m.postage_service ?? k.postageService), "−" + gbp(k.postage))}${row("Packaging", "−" + gbp(k.packaging))}${row("Returns allowance (3%)", "−" + gbp(k.returns))}${row("Landed buy (item + delivery)", "−" + gbp(k.buy))}
+<tr><td><b>Profit</b></td><td class="net">${esc(gbp(k.net))} · ${esc(k.roi)}% ROI</td></tr></table>
+<p>Downside (undercut 3%): ${esc(gbp(m.net_conservative ?? 0))}. Tier rule: ${esc(t ? `£${t.minProfit}+ and ${t.minRoi * 100}%+ ROI` : "—")}.</p><h2>Comparable NEW listings</h2><ul>${comps || "<li>none recorded</li>"}</ul>
+<p><small>Asking prices, not sold prices. Verify stock, the exact item and the checkout total before buying. Not financial advice.</small></p></html>`;
+}
 const howView = () => ({ embeds: [{ title: "📘 How MONEYHUNTER works", color: C.BRAND, fields: [
   { name: "1 · Scan", value: "Best-effort 30-minute cron reads hotukdeals. New/rescan counts and coverage are reported; most products may need reviewed evidence." },
   { name: "2 · Strict matching", value: "A sold price only prices the exact same item. Kids' sizes, bundles, multipacks, pre-orders, used/refurbished, other editions, kits vs body-only and other bottle sizes are never priced." },
   { name: "3 · Count every cost", value: "eBay standard business fees incl 20% VAT (promotions/surcharges extra), home-delivery postage by category, £0.50 packaging and a 3% returns allowance." },
   { name: "4 · Grade", value: "🟢 **BUY**: all evidence, offer, availability and money checks pass · 🟡 **VERIFY**: profit works on estimates, check eBay sold first · 🔴 **PASS**: fails a check. Sold prices older than 30 days never give BUY or VERIFY; expired deals never alert." },
-  { name: "Ask-based CHECK opportunities", value: "Strong starter CHECK requires £8 net AND 40% ROI. Separate WORTH REVIEWING requires £10 net AND 20% ROI, exact matching, independent supported competition and known delivery. Review also requires a 10% lower resale scenario still leaving £5 net AND 10% ROI, moderate confidence and three low-price supporting sellers. Above-budget candidates remain WATCH ONLY, never BUY. This is not verified BUY or measured fast turnover." },
-  { name: "5 · Max buy", value: "Financial landed-cost ceiling for £8 net/40% ROI; not permission to buy without the evidence gates." },
+  { name: "Budget tiers (qualified flips)", value: "Under £100: £10+ profit and 20%+ ROI · £100–£250: £20+ and 15%+ · £250–£500: £35+ and 12%+ · £500–£1,000: £60+ and 10%+. Profit is after eBay business fees, postage by parcel size, packaging, a 3% returns allowance and real inbound delivery. Also needs 5+ NEW UK sellers, a tight price spread, non-low demand and a profit that survives a 3% undercut. Max purchase £1,000." },
+  { name: "5 · Max buy", value: "Highest landed cost that still passes its own budget tier at this sale price; not permission to buy without the evidence gates." },
   { name: "Honest limits", value: "Competitor-ask models estimate resale, not sold prices or guaranteed turnover. Check actual stock, delivery and current competition. Verified BUY still requires its separate evidence gates." },
 ] }], components: [row(btn("p:home", "Menu", "🏠"))] });
 
@@ -435,6 +455,14 @@ export default {
           pricing_status:d.pricing_status ?? {blocker:"Awaiting first migrated scan; legacy guide is not sold evidence",products:0,sold_observations:0,automatic_sold_feed:false},
           sources:d.stats?.sources ?? null,review_candidates:d.review_queue?.length ?? 0});
       } catch { return json({service:"moneyhunter-bot",contract_version:4,error:"Public scan feed unavailable"},503); }
+    }
+    if (req.method === "GET" && url.pathname.startsWith("/deal/")) {
+      const key = decodeURIComponent(url.pathname.slice(6));
+      try {
+        const d = await getDeals(env), x = [...(d.review_queue ?? []), ...(d.deals ?? [])].find(x => x.policy_key === key);
+        const html = dealPage(x);
+        return html ? new Response(html, { status: 200, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "public, max-age=300" } }) : new Response("Deal not found in the latest scan", { status: 404 });
+      } catch { return new Response("Scan feed unavailable", { status: 503 }); }
     }
     if (req.method === "GET" && url.pathname === "/api/leaderboard") return json({ top: await CM.leaderboard(env, 25) });
     if (req.method !== "POST") return new Response("MONEYHUNTER bot is running", { status: 200 });

@@ -9,25 +9,27 @@ from moneyhunter.scanners import discovery, ebay
 from tests.test_asking_estimates import RAW, NOW, offer, snap
 
 class Policy(unittest.TestCase):
-    def test_distinct_manual_review_and_strong(self):
+    def test_budget_tier_rule_replaces_flat_forty_percent_and_manual_review(self):
+        # £60 landed, ~£100 asks: well under 40% ROI but passes Under £100 (£10 + 20%).
         m=asking.estimate({**RAW,'price':60,'inbound_delivery':0},snap([offer(i,100+i) for i in range(6)]),NOW)
-        self.assertFalse(m['estimated_opportunity']);self.assertTrue(m['worth_reviewing'])
-        self.assertGreaterEqual(m['net'],10);self.assertGreaterEqual(m['roi'],20)
-        self.assertIn('MANUAL',m['signal'])
-    def test_above_budget_never_promoted_even_when_profitable(self):
-        m=asking.estimate({**RAW,'price':70,'inbound_delivery':0},snap([offer(i,150+i) for i in range(6)]),NOW)
+        self.assertTrue(m['estimated_opportunity']);self.assertFalse(m['worth_reviewing'])
+        self.assertEqual(m['budget_tier'],'under-100');self.assertTrue(m['tier_passed'])
+        self.assertGreaterEqual(m['net'],10);self.assertGreaterEqual(m['roi'],20);self.assertLess(m['roi'],40)
+        self.assertIn('QUALIFIED',m['signal'])
+    def test_higher_tiers_use_their_own_rule(self):
+        m=asking.estimate({**RAW,'price':400,'inbound_delivery':0},snap([offer(i,480+i) for i in range(6)]),NOW)
+        self.assertEqual(m['budget_tier'],'under-500');self.assertEqual(m['tier_passed'],m['net']>=35 and m['roi']>=12)
+    def test_above_max_purchase_never_promoted_even_when_profitable(self):
+        m=asking.estimate({**RAW,'price':1001,'inbound_delivery':0},snap([offer(i,1500+i) for i in range(6)]),NOW)
         self.assertTrue(m['above_budget']);self.assertFalse(m['estimated_opportunity']);self.assertFalse(m['worth_reviewing'])
-        self.assertIn('WATCH ONLY',m['signal'])
+        self.assertIsNone(m['budget_tier']);self.assertIn('WATCH ONLY',m['signal'])
     def test_missing_delivery_and_sparse_comps_never_manual_review(self):
         for raw,xs in [({**RAW,'inbound_delivery':None},[offer(i,100+i) for i in range(6)]),(RAW,[offer(0,100)])]:
             m=asking.estimate(raw,snap(xs),NOW);self.assertFalse(m['worth_reviewing']);self.assertFalse(m['estimated_opportunity'])
-    def test_exact_tiers_and_safe_fallback(self):
-        for index,cap in enumerate((60,120,300,600,1200)):
-            with self.subTest(index=index),patch.dict(os.environ,{'MH_TIER':str(index),'MH_TIER_WARNING':''}):
-                self.assertEqual(policy.current()['cap'],cap)
-        for value in ('bad','-1','5'):
-            with patch.dict(os.environ,{'MH_TIER':value}):self.assertEqual(policy.current()['cap'],60)
-        with patch.dict(os.environ,{'MH_TIER':'4','MH_TIER_WARNING':'fallback'}):self.assertEqual(policy.current()['cap'],60)
+    def test_max_purchase_is_fixed_and_mh_tier_cannot_raise_it(self):
+        for value in ('0','4','bad','-1','5'):
+            with self.subTest(value=value),patch.dict(os.environ,{'MH_TIER':value}):
+                self.assertEqual(policy.current()['cap'],1000);self.assertEqual(policy.current()['tiers'],'budget')
     def test_exact_sony_model_colour_and_accessory(self):
         raw={'category':'tech','title':'Sony WH-1000XM5 Wireless Headphones Black','price':120}
         ident=market.identity(raw);self.assertIsNotNone(ident)
@@ -86,24 +88,22 @@ class Boundaries(unittest.TestCase):
         self.assertGreaterEqual((proceeds-ceiling)/ceiling,.2)
         self.assertTrue(ceiling==60 or proceeds-ceiling-.01<10 or (proceeds-ceiling-.01)/(ceiling+.01)<.2)
     @patch("moneyhunter.publication.allowed",new=lambda *a:True)
-    def test_review_to_strong_routes_separately_never_buy_and_no_html(self):
-        from unittest.mock import patch
+    def test_qualified_flip_routes_to_one_budget_channel_never_buy_now(self):
         model=asking.estimate({**RAW,'price':60,'inbound_delivery':0},snap([offer(i,100+i) for i in range(6)]),NOW)
-        raw={**RAW,'price':60,'inbound_delivery':0,'heat':0,'ask_estimate':model,'source':'ebay_browse'}
+        raw={**RAW,'price':60,'inbound_delivery':0,'heat':0,'ask_estimate':model}
         with patch.object(hub,'acquisition_status',return_value='live'),patch.object(hub,'send',return_value=204) as send,patch.object(hub,'read_prices',return_value={}),patch.object(hub,'price_drops',return_value=([],{})):
             seen=hub.route([raw],[],{'errors':[],'scanned':1,'priced':0,'unpriced':1,'affordable':0,'A':0,'B':0,'R':0},[],set(),dry=True,max_cards=1)
-            self.assertTrue(any(k.startswith('review:') for k in seen))
-            self.assertNotIn('buy-now',[c.args[0] for c in send.call_args_list if c.args[1][0].get('author')])
-            raw['ask_estimate']={**model,'estimated_opportunity':True,'worth_reviewing':False,'signal':'ESTIMATED OPPORTUNITY — CHECK BEFORE BUYING'}
-            after=hub.route([raw],[],{'errors':[],'scanned':1,'priced':0,'unpriced':1,'affordable':0,'A':0,'B':0,'R':0},[],seen,dry=True,max_cards=1)
-            self.assertTrue(any(k.startswith('estimated:') for k in after))
+            chans=[c.args[0] for c in send.call_args_list if c.args[1][0].get('_mh_hub_kind')]
+            self.assertEqual(chans,['under-100']);self.assertTrue(any(k.startswith('deal:v2:') for k in seen))
+            again=hub.route([raw],[],{'errors':[],'scanned':1,'priced':0,'unpriced':1,'affordable':0,'A':0,'B':0,'R':0},[],seen,dry=True,max_cards=1)
+            self.assertFalse(any(k.startswith('deal:v2:') for k in again))
     def test_above_budget_routing_watch_only(self):
-        m=asking.estimate({**RAW,'price':70,'inbound_delivery':0},snap([offer(i,150+i) for i in range(6)]),NOW)
-        raw={**RAW,'price':70,'inbound_delivery':0,'heat':0,'ask_estimate':m}
+        m=asking.estimate({**RAW,'price':1070,'inbound_delivery':0},snap([offer(i,1500+i) for i in range(6)]),NOW)
+        raw={**RAW,'price':1070,'inbound_delivery':0,'heat':0,'ask_estimate':m}
         with patch.object(hub,'acquisition_status',return_value='live'),patch.object(hub,'send',return_value=204) as send,patch.object(hub,'read_prices',return_value={}),patch.object(hub,'price_drops',return_value=([],{})):
             seen=hub.route([raw],[],{'errors':[],'scanned':1,'priced':0,'unpriced':1,'affordable':0,'A':0,'B':0,'R':0},[],set(),dry=True,max_cards=1)
-            self.assertFalse(any(k.startswith(('review:','estimated:','alert:')) for k in seen))
-            self.assertTrue(any('WATCH ONLY' in str(c.args[1]) for c in send.call_args_list))
+            self.assertFalse(any(k.startswith(('deal:','nm:','alert:')) for k in seen))
+            self.assertFalse(any(c.args[1][0].get('_mh_hub_kind') for c in send.call_args_list))
 
 class Stress(unittest.TestCase):
     def test_low_margin_review_must_survive_scenario_not_just_twenty_percent(self):
@@ -115,7 +115,7 @@ class Stress(unittest.TestCase):
                 if m['net']>=10 and m['roi']>=20 and not m['review_stress_passed']:
                     self.assertFalse(m['worth_reviewing']);return
         self.fail('fixture must exercise a nominally profitable but stress-failing trade')
-    def test_wide_spread_does_not_gain_lower_roi_review(self):
+    def test_wide_spread_is_not_a_qualified_flip(self):
         m=asking.estimate({**RAW,'price':60,'inbound_delivery':0},snap([offer(i,100+i) for i in range(3)]+[offer(i,200+i) for i in range(3,6)]),NOW)
         self.assertFalse(m['estimated_opportunity']);self.assertFalse(m['worth_reviewing'])
 

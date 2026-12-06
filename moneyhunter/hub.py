@@ -8,7 +8,7 @@ from . import product_format as PF, presentation, publication, routing
 DATA = os.path.join(os.path.dirname(__file__), "..", "data")
 PRICES = os.path.join(DATA, "prices.json")
 CAT_CHANNEL = {"trainers": "trainers", "sportswear": "trainers", "lego": "lego", "gaming": "games-consoles",
-               "tools": "tools", "fragrance": "fragrance", "tech": "tech"}
+               "tools": "tools", "fragrance": "fragrance", "tech": "tech", "tcg": "pokemon-tcg"}
 PRICE_ERROR_RE = re.compile(r"price (error|glitch|mistake)|pricing error|glitch|mispric", re.I)   # [H]
 HOT_HEAT, ERROR_HEAT, DROP_PCT = 200, 500, 10   # [H] hot ≥200° to category channels, very hot ≥500° to #price-errors, drop ≥10%
 GROCERY_RE = re.compile(r"\b(tesco|asda|sainsbury|iceland|morrisons|aldi|lidl|co-?op|ocado|waitrose|clubcard|nectar|"
@@ -26,7 +26,7 @@ NOT_RESELLABLE_RE = re.compile(
     r"pre-?order|preorder|blu-?ray|dvd|4k uhd|box ?set|film collection|movie collection|"
     r"e-?scooter|electric scooter|scooter|e-?bike)\b", re.I)   # [H] digital, pre-orders, discs, scooters never flip fast
 CAT_LABEL = {"trainers": "👟 Trainers", "sportswear": "👕 Sportswear", "lego": "🧱 LEGO", "gaming": "🎮 Games & consoles",
-             "tools": "🛠️ Tools", "fragrance": "🧴 Fragrance", "tech": "🎧 Tech"}
+             "tools": "🛠️ Tools", "fragrance": "🧴 Fragrance", "tech": "🎧 Tech", "tcg": "🃏 Pokémon TCG"}
 DELIVERY_FAILURES = []
 DELIVERY_COUNTS = {}
 WATCH_PER_CHANNEL = 3   # [H] max WATCH cards per category channel per run
@@ -48,7 +48,8 @@ def resellable(it) -> bool:
     return it.get("category") in CAT_LABEL and it.get("online_eligible", hotukdeals.online_status(it.get("title", ""))) and not digital_store_risk(it) and not NOT_RESELLABLE_RE.search(it.get("title") or "")
 
 def sell_needed(buy: float, category: str, postage=None):
-    """From the fee engine at this buy price: breakeven sell price, and the sell price for £8 net and 40% ROI."""
+    """From the fee engine at this landed buy price: breakeven sell price, and the sell price that meets
+    the budget-tier rule for that buy (e.g. under £100 needs £10 and 20%)."""
     from . import config as C
     from .fees import net_profit
     post = C.postage_for(category) if postage is None else postage
@@ -59,9 +60,9 @@ def sell_needed(buy: float, category: str, postage=None):
             mid = (lo + hi) / 2
             lo, hi = (mid, hi) if net(mid) < goal else (lo, mid)
         import math; return math.ceil(hi * 100) / 100
-    from .policy import current
-    p = current()
-    return solve(0.0), solve(max(p["strong_net"], buy * p["strong_roi"])), post
+    from . import tiers as T
+    t = T.tier_for(buy) or T.TIERS[-1]
+    return solve(0.0), solve(max(t.min_profit, buy * t.min_roi)), post
 
 def watch_card(it, prices):
     from . import intel as I
@@ -171,6 +172,11 @@ def hooks() -> dict:
     except ValueError: return {}
 
 def send(ch, embeds, components=None, dry=False, content=""):
+    """Post to one webhook key. Flippers Hub keys resolve through flippers.resolve() first."""
+    from . import flippers
+    if ch in flippers.CHANNELS:
+        used, _ = flippers.resolve(ch)
+        ch = used or ch
     h = hooks()
     url = h.get(ch) or h.get({"opportunities":"verify","research-watch":"near-misses","diagnostics":"bot-status"}.get(ch,"")) or (os.getenv(D.ENV) if ch in ("bot-status","diagnostics") else None)
     if not url and not dry:
@@ -243,143 +249,46 @@ def acquisition_status(raw):
     return hotukdeals.live_status(raw['url'])
 
 
-def route(raws, graded, stats, near, seen, dry=False, max_cards=5):
-    """Post everything new. Returns keys to add to seen."""
+def route(raws, graded, stats, near, seen, dry=False, max_cards=5, state=None):
+    """Flippers Hub routing (see flippers.py). Returns keys to add to seen.
+
+    Loss / SKIP / unpriced rows are never posted; #diagnostics carries the counts."""
     DELIVERY_FAILURES.clear()
     DELIVERY_COUNTS.clear()
     new = set()
     from .seen_state import coerce_seen
     seen = coerce_seen(seen)
     from .images import publishable
+    from . import flippers, tiers as T
     raws,_=PF.partition(raws)
     graded=[(d,r) for d,r in graded if not PF.reason(vars(d))]
     original_raws=raws
-    raws=[r for r in raws if publishable(r) and publication.allowed(r)]
-    graded=[(d,r) for d,r in graded if publishable(vars(d)) and publication.allowed(vars(d)) and (not getattr(d,"ask_estimate",None) or routing.opportunity(vars(d)))]
-    # 1) graded A/B cards -> buy-now / verify + category channel
+    # 1) Reviewed SOLD-evidence grades (rare): same tier channels, never above the max purchase.
     n = 0
     for d, r in graded:
         g = r.grade[0]
-        if g not in "AB" or r.cost > E.community_cap() or r.ev_net<=0: continue
-        if getattr(d,"ask_estimate",None) and not routing.opportunity(vars(d)):continue
+        if g not in "AB" or r.ev_net <= 0 or not T.tier_for(r.cost): continue
+        if not (publishable(vars(d)) and publication.allowed(vars(d))): continue
+        if getattr(d,"ask_estimate",None): continue   # ask-model rows route through flippers below
         k = "alert:" + g + ":" + hotukdeals.dedupe_key(d.title, d.buy_price)
         if k in seen or n >= max_cards: continue
-        card, comps = E.deal_card(d, r), E.link_buttons(d)
-        st = send("buy-now" if g == "A" else "verify", card, comps, dry)
-        ch = CAT_CHANNEL.get(d.category)
-        if ch: send(ch, card[:1], comps, dry)
-        if S.fast_route(g, d.category, d.days_to_sell): send("fast-movers", card[:1], comps, dry)
+        if acquisition_status({"url": d.url, "source": d.source}) != "live": continue
+        tier = T.tier_for(r.cost)
+        used, _ = flippers.resolve(tier.channel)
+        st = send(used or tier.channel, E.deal_card(d, r), E.link_buttons(d), dry)
         if ok(st) or dry: new.add(k); n += 1
-    # Separate ask-based CHECK path, never BUY / sold-verified / fast-mover.
-    for it in raws:
-        model = it.get("ask_estimate")
-        if not routing.opportunity(it): continue
-        k = ("estimated:" if model["estimated_opportunity"] else "review:") + hotukdeals.dedupe_key(it["title"], it["price"])
-        if k in seen or n >= max_cards: continue
-        if acquisition_status(it) != "live": continue
-        st = send("opportunities", [watch_card(it, read_prices())], buttons(it), dry)
-        if ok(st) or dry:
-            new.add(k); n += 1
-            ch=CAT_CHANNEL.get(it.get("category"))
-            if ch:send(ch,[watch_card(it,read_prices())],buttons(it),dry)
-    # Only existing qualified buying signals enter opportunity/category/heat/drop feeds.
-    opportunity_urls={it['url'] for it in raws if routing.opportunity(it)} | {d.url for d,r in graded if r.grade[0] in 'AB' and r.cost<=E.community_cap()}
-    signals=[it for it in raws if it['url'] in opportunity_urls]
-    # 2) price errors / very hot
-    for it in signals:
-        k = "pe:" + it["url"]
-        if k in seen: continue
-        if PRICE_ERROR_RE.search(it["title"]) or (it.get("heat") or 0) >= ERROR_HEAT:
-            status = acquisition_status(it)
-            if status == "expired": continue
-            if status != "live": continue  # unknown must be retryable, never marked sent/expired
-            st = send("price-errors", [mini(it, 0xF97316, "⚡ ")], buttons(it), dry)
-            if ok(st) or dry: new.add(k)
-    # 3) trending digest: new hot items, one message, up to 10
-    hot = sorted([it for it in signals if (it.get("heat") or 0) >= TREND_MIN and "tr:" + it["url"] not in seen
-                  and resellable(it) and not GROCERY_RE.search(it.get("merchant", ""))],
-                 key=lambda x: -x["heat"])[:10]
-    if hot:
-        lego_hot=[it for it in hot if it.get('category')=='lego'][:1]
-        hot=[it for it in hot if it.get('category')!='lego'][:4]+lego_hot
-        lines=[];nonlego=[]
-        for it in [x for x in hot if x.get('category')!='lego']:
-            line=f"**{it['heat']}°** · [{it['title'][:60]}]({it['url']}) · £{it['price']:.2f} buy · {publication.summary(it)}"
-            if sum(map(len,lines))+len(line)+len(lines)<=3000:lines.append(line);nonlego.append(it)
-        hot=nonlego+lego_hot
-        digest_embeds=[{'title':f"Trending · {len(hot)} priced offers",'color':0xEF4444,'description':('HUKD heat only — not resale evidence.\n'+'\n'.join(lines))[:4000],'_mh_product_rows':[it for it in hot if it.get('category')!='lego']}] if lines else []
-        digest_embeds += [mini(it,0xEF4444,'🔥 ') for it in lego_hot]
-        st=send("trending",digest_embeds,None,dry)
-        if ok(st) or dry: new |= {"tr:" + it["url"] for it in hot}
-        for it in hot:   # hot items also go to their category channel
-            ch = CAT_CHANNEL.get(it["category"])
-            if ch and it["heat"] >= HOT_HEAT and "cat:" + it["url"] not in seen:
-                if ok(send(ch, [mini(it, 0xEF4444, "🔥 ")], buttons(it), dry)) or dry: new.add("cat:" + it["url"])
-    # 3b) WATCH cards: relevant new deals per category channel (no profit claimed)
-    # Task 17: same seen key; re-post when buy price moved ≥10% vs last_delivered_price.
-    graded_urls = {d.url for d, r in graded if r.grade[0] in "AB"}
-    prices_now = read_prices()
-    per = {}
-    repost_diag = []
-    reposts_allowed = 0
-    for it in sorted(raws, key=lambda x: (x.get('source')=='ebay_browse',-x.get("review_priority", 0), -(x.get("heat") or 0))):
-        ch = CAT_CHANNEL.get(it.get("category"))
-        k = ("w:ask-model-v1:" if it.get("ask_estimate") else "w:") + it["url"]
-        if not ch or "cat:" + it["url"] in seen or it["url"] in opportunity_urls or "tr:"+it["url"] in seen or "pe:"+it["url"] in seen or any(x.startswith("pd:"+it["url"]+":") for x in seen) or not resellable(it): continue
-        from .policy import current
-        if it["price"] + (it.get("inbound_delivery") or 0) > current()["watch_ceiling"]: continue
-        if re.search(r"in.?store|pre.?order|tester", it["title"], re.I): continue   # no car; no pre-orders or testers
-        status = acquisition_status(it)
-        if status == "expired": continue
-        if status != "live": continue
-        # publication.allowed already applied to raws; still gate unpriced if ever present
-        priced = publication.allowed(it)
-        last = seen.last_delivered_price(k)
-        decision = seen.decide(k, it["price"], priced=priced)
-        pct = decision.get("pct_change")
-        item_diag = {
-            "identity": k,
-            "url": it.get("url"),
-            "title": (it.get("title") or "")[:120],
-            "current_price": it.get("price"),
-            "last_delivered_price": last,
-            "pct_change": None if pct is None else round(pct, 6),
-            "would_deliver": decision["would_deliver"],
-            "reason": decision["reason"],
-            "is_repost": decision.get("is_repost", False),
-        }
-        repost_diag.append(item_diag)
-        if not decision["would_deliver"]:
-            if decision.get("record_price") and not dry:
-                seen.record_price(k, it["price"])
-            continue
-        if per.get(ch, 0) >= WATCH_PER_CHANNEL: continue
-        if ok(send("research-watch", [watch_card(it, prices_now)], buttons(it), dry)) or dry:
-            new.add(k); per[ch] = per.get(ch, 0) + 1
-            if decision.get("is_repost"):
-                reposts_allowed += 1
-            if decision.get("record_price") and not dry:
-                seen.record_price(k, it["price"])
-    stats["seen_price_change"] = {
-        "reposts_allowed": reposts_allowed,
-        "report_line": f"re-posts allowed: {reposts_allowed} (price change ≥10%)",
-        "items": repost_diag,
-    }
-    print(f"[hub] {stats['seen_price_change']['report_line']}")
-    # 3c) quiet-market pulse: no A/B this scan -> one note per hour [H]
-    n_drops = 0
-    if not stats.get("A") and not stats.get("B") and not stats.get("estimated_opportunities"):
+    # 2) Qualified flips, near-misses, price drops, daily summaries.
+    drops, prices = price_drops(original_raws)
+    new |= flippers.route(original_raws, stats, seen, send, ok, dry=dry, max_cards=max(0, max_cards - n), state=state, drops=drops, live_status=lambda r: acquisition_status({'url': r['url'], 'source': r.get('source')}))
+    hubc = stats.get("flippers_hub", {})
+    stats["seen_price_change"] = {"reposts_allowed": 0, "report_line": "re-posts: deal keys include the price, so a new price is a new card", "items": []}
+    print(f"[hub] flips {hubc.get('posted_deals', 0)} · near-misses {hubc.get('posted_near', 0)} · drops {hubc.get('posted_drops', 0)} · loss/skip held {hubc.get('loss_or_skip_held', 0)}")
+    # 3) quiet-market note (admin only), at most hourly
+    n_drops = hubc.get("posted_drops", 0)
+    if not hubc.get("posted_deals") and not stats.get("A") and not stats.get("B"):
         qk = E.quiet_key()
         if qk not in seen and not (stats.get("errors") and not stats.get("scanned")):
             if ok(send("diagnostics", [E.quiet_card(stats, market_pulse(original_raws, stats).split(chr(10))[0][:300])], None, dry)) or dry: new.add(qk)
-    # 4) price drops
-    drops, prices = price_drops(original_raws)
-    for it, prev in [x for x in drops if x[0]["url"] in opportunity_urls and resellable(x[0]) and publishable(x[0]) and publication.allowed(x[0])][:5]:
-        k = f"pd:{it['url']}:{it['price']}"
-        if k in seen: continue
-        e = mini(it, 0x06B6D4, "📉 ")
-        e["description"] = f"**£{prev['price']:.2f} → £{it['price']:.2f}** (−{(1 - it['price'] / prev['price']) * 100:.0f}%) since {prev['ts'][:10]}\n" + e["description"].split("\n", 1)[1]
-        if ok(send("price-drops", [e], buttons(it), dry)) or dry: new.add(k); n_drops += 1
     if not dry:
         from .evidence import atomic_write
         atomic_write(PRICES, prices)
@@ -388,6 +297,8 @@ def route(raws, graded, stats, near, seen, dry=False, max_cards=5):
     errs = stats["errors"]
     if errs or dt.datetime.now(dt.timezone.utc).minute < 30 or os.getenv("MONEYHUNTER_FORCE_STATUS") == "1":
         e = E.scan_summary(stats, near)
+        hubc = stats.get("flippers_hub", {})
+        e["fields"].insert(0, {"name": "🏁 Flippers Hub this scan", "value": (f"Qualified {hubc.get('qualified', 0)} (" + ", ".join(f"{k} {v}" for k, v in hubc.get('per_tier', {}).items()) + f") · near-misses {hubc.get('near_miss', 0)} · loss/SKIP held internally {hubc.get('loss_or_skip_held', 0)} · low-demand research {hubc.get('low_demand_research', 0)} · expiry checks {stats.get('expiry_check', {})}")[:1024], "inline": False})
         e["fields"].insert(0, {"name":"Evidence-state counts — NOT messages delivered", "value":routing.counts_text(stats.get('publication_stages') or routing.stages(original_raws,graded))[:1024],"inline":False})
         e["fields"].append({"name": "📉 price-drops", "value": f"{n_drops} new this scan" + ("" if n_drops or os.path.exists(PRICES) else " · fills after a few days of price history"), "inline": True})
         e["fields"].insert(0, {"name": "📈 Market pulse (deals this scan)", "value": market_pulse(original_raws, stats)[:1000], "inline": False})
@@ -397,7 +308,7 @@ def route(raws, graded, stats, near, seen, dry=False, max_cards=5):
         if stats.get('value_watchlist'):
             w=stats['value_watchlist'];a=stats.get('sources',{}).get('ebay_acquisition',{})
             e['fields'].append({'name':'Value-led watchlist (not buy approval)',
-                'value':f"{w['products']} exact identities / {w['usable_targets']} fresh configured-cost targets; {a.get('price_led_queries',0)} price-targeted + {a.get('research_discovery_queries',0)} discovery searches. getItem {stats.get('item_details',{}).get('calls',0)}/{__import__('moneyhunter.details',fromlist=['LIMIT']).LIMIT}; shared 800/day cap.",'inline':False})
+                'value':f"{w['products']} exact identities / {w['usable_targets']} fresh configured-cost targets; {a.get('price_led_queries',0)} price-targeted + {a.get('research_discovery_queries',0)} discovery searches. getItem {stats.get('item_details',{}).get('calls',0)}/{__import__('moneyhunter.details',fromlist=['LIMIT']).LIMIT}; shared {stats.get('browse_daily_cap','?')}/day cap.",'inline':False})
         if stats.get('publication_holds'):
             e['fields'].append({'name':'Price-required publication gate','value':f"{stats['publication_holds']['eligible']} source-supported market prices / {stats['publication_holds']['held']} held in background research; unpriced product cards are not sent.",'inline':False})
         if stats.get('pricing_coverage'):
@@ -412,17 +323,6 @@ def route(raws, graded, stats, near, seen, dry=False, max_cards=5):
             e["color"] = 0xEF4444; e["title"] = "⚠️ Scan problem · " + e["title"]
             e["fields"].insert(0, {"name": "Errors", "value": "\n".join(errs)[:1000], "inline": False})
         send("diagnostics", [e], None, dry)
-    # Once-per-UK-day digest for every deal channel (category, research-watch, signal channels).
-    try:
-        from . import daily_digest
-        daily_new, daily_report = daily_digest.post_daily(
-            original_raws, seen | new, send, ok, dry=dry,
-            card_fn=lambda row: watch_card(row, prices))
-        new |= daily_new
-        stats["daily_channel_digest"] = daily_report
-    except Exception as exc:  # never break the scan because of the digest
-        stats["daily_channel_digest"] = {"error": type(exc).__name__}
-        print(f"[daily] digest skipped: {type(exc).__name__}")
     stats["notification_delivery"]={"mode":"preview" if dry else "live","product_messages_delivered":sum(DELIVERY_COUNTS.values()),"by_route":dict(DELIVERY_COUNTS)}
     stats["delivery_failures"] = len(DELIVERY_FAILURES)
     stats["errors"] = list(dict.fromkeys(stats["errors"] + DELIVERY_FAILURES))[:20]

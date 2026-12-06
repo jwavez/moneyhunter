@@ -4,6 +4,9 @@ An online-to-online UK flipping scanner. It reads public hotukdeals RSS feeds fo
 
 Labels: [S] means sourced (see the Page), [H] means a house rule you can change in `moneyhunter/config.py`.
 
+## Flippers Hub (Dec 2026)
+Budget-tier deal channels, near-misses, price drops and a daily briefing: see [docs/FLIPPERS_HUB.md](docs/FLIPPERS_HUB.md). The tier rules replace the old £60 cap and flat 40% ROI rule.
+
 ## 1. Create the Discord webhook
 1. In your MONEYHUNTER Discord server, go to Server Settings > Integrations > Webhooks > New Webhook.
 2. Pick the alerts channel (for example #moneyhunter), name it MONEYHUNTER, then Copy Webhook URL.

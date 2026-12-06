@@ -109,5 +109,5 @@ class Hub(unittest.TestCase):
         be, tgt, post = hub.sell_needed(48, "trainers")
         n = lambda p: F.net_profit(p, 48, "ebay_business", "trainers", post, 0.5, 0.03).net
         self.assertGreaterEqual(n(be), 0); self.assertLess(n(be - 0.05), 0)
-        self.assertGreaterEqual(n(tgt), 48 * 0.40)
+        self.assertGreaterEqual(n(tgt), max(10, 48 * 0.20)); self.assertLess(n(tgt - 0.05), max(10, 48 * 0.20))
 if __name__ == "__main__": unittest.main()

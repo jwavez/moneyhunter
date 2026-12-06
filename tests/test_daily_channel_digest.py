@@ -100,9 +100,17 @@ class DailyDigest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td, patch.object(hub, "PRICES", td + "/prices.json"), \
              patch.object(hub, "send", return_value=204), patch.object(hub, "price_drops", return_value=([], {})), \
              contextlib.redirect_stdout(io.StringIO()):
-            keys = hub.route([], [], stats, [], set(), dry=True)
-        self.assertTrue(any(str(k).startswith("daily:") for k in keys))
-        self.assertIn("channels", stats["daily_channel_digest"])
+            state = {}
+            with patch("moneyhunter.flippers.daily_due", return_value=True):
+                keys = hub.route([], [], stats, [], set(), dry=True, state=state)
+            sends = [c.args[0] for c in hub.send.call_args_list]
+        # Flippers Hub: one daily briefing + one summary per budget channel, keyed once per UK day.
+        self.assertTrue(any(str(k).startswith("hubday:") for k in keys))
+        self.assertEqual(sends.count("daily-briefing"), 1)
+        for t in ("under-100", "under-250", "under-500", "under-1000"):
+            self.assertLessEqual(sends.count(t), 1)
+        self.assertNotIn("research-watch", sends)
+        self.assertNotIn("daily_channel_digest", stats)
 
 
 if __name__ == "__main__":

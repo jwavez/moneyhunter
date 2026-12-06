@@ -114,7 +114,7 @@ class ExactDetails(unittest.TestCase):
             details.inspect_snapshot(s,i,state,NOW+dt.timedelta(hours=1));details.flush_slot_allocation(state,NOW+dt.timedelta(hours=1));self.assertEqual(api.call_count,1)
             self.assertIn('browse_details_blocked',state)
     def test_four_detail_calls_bounded_and_pending_does_not_raise_low(self):
-        i,s,o,d=self.fixture();state={'ask_cache':{},'detail_run':{'calls':4,'cached':0,'errors':[],'reserved_tools':2},'detail_demands_closed':False}
+        i,s,o,d=self.fixture();state={'ask_cache':{},'detail_run':{'calls':details.LIMIT,'cached':0,'errors':[],'reserved_tools':2},'detail_demands_closed':False}
         with patch.object(ebay,'available',return_value=True),patch.object(ebay,'item_details') as api:
             details.inspect_snapshot(s,i,state,NOW);details.flush_slot_allocation(state,NOW)
             result=details.inspect_snapshot(s,i,state,NOW);api.assert_not_called()
@@ -127,8 +127,11 @@ class ExactDetails(unittest.TestCase):
         self.assertFalse(m['estimated_opportunity']);self.assertFalse(m['worth_reviewing'])
 
 class RetailPreserved(unittest.TestCase):
-    def test_all18_retail_feeds_and_10minute_capture_still_connected(self):
-        self.assertEqual(sum(len(paths) for paths in C.FEEDS.values()),18)
+    def test_widened_retail_feeds_and_10minute_capture_still_connected(self):
+        paths=[p for ps in C.FEEDS.values() for p in ps]
+        self.assertGreaterEqual(len(paths),40);self.assertEqual(len(paths),len(set(paths)))
+        for p in ('tag/ps5','tag/nintendo-switch-2','tag/pokemon','tag/lego','tag/trainers','tag/dyson'):self.assertIn(p,paths)
+        self.assertNotIn('tag/amazon-warehouse',paths)  # used/open-box stock is never sourced
         self.assertIn('crons = ["*/10 * * * *"]',Path('worker/wrangler.toml').read_text())
         self.assertIn('capture.merge(raws, capture.scan',Path('moneyhunter/cli.py').read_text())
     def test_retailer_original_image_price_url_not_overwritten_by_ebay(self):
@@ -143,8 +146,8 @@ class RetailPreserved(unittest.TestCase):
         extras=[{**retail,'url':f'https://www.ebay.co.uk/itm/{1000+n}','source':'ebay_browse','review_priority':100} for n in range(8)]
         with patch.object(hub,'acquisition_status',return_value='live'),patch.object(hub,'send',return_value=204) as send,patch.object(hub,'read_prices',return_value={}),patch.object(hub,'price_drops',return_value=([],{})):
             hub.route(extras+[retail],[],{'errors':[],'scanned':9,'priced':0,'affordable':0,'unpriced':9,'R':0,'A':0,'B':0},[],set(),dry=True)
-            category=[c for c in send.call_args_list if c.args[0]=='research-watch']
-            self.assertEqual(len(category),3);self.assertIn(retail['url'],str(category[0]))
+            # eBay sellers are never a buy source: no card for any ebay_browse row.
+            self.assertFalse(any('ebay.co.uk/itm/' in str(c.args[1][0].get('url')) for c in send.call_args_list))
     def test_retail_candidate_gets_same_independent_comps_as_ebay_without_overwrite(self):
         raw=Source().raw();i=market.identity(raw);retail={**raw,'url':'https://www.hotukdeals.com/deals/synthetic-retail','merchant':'Retailer'}
         eb={**raw,'url':'https://www.ebay.co.uk/itm/987654321000','source':'ebay_browse','source_observed_at':NOW.isoformat()}

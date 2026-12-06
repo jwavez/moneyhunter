@@ -29,7 +29,7 @@ class PlanSlotGrants(unittest.TestCase):
             + [demand("trainers", f"r{i}") for i in range(5)]
             + [demand("tech", f"e{i}") for i in range(3)]
         )
-        grants = details.plan_slot_grants(rows)
+        grants = details.plan_slot_grants(rows, limit=4)
         self.assertEqual(len(grants), 4)
         by = grants_by_cat(grants)
         self.assertGreaterEqual(by.get("tools", 0), 1)
@@ -38,7 +38,7 @@ class PlanSlotGrants(unittest.TestCase):
 
     def test_2_round_robin_one_category_all_to_tools(self):
         rows = [demand("tools", f"t{i}") for i in range(10)]
-        grants = details.plan_slot_grants(rows)
+        grants = details.plan_slot_grants(rows, limit=4)
         self.assertEqual(len(grants), 4)
         self.assertEqual(grants_by_cat(grants), {"tools": 4})
 
@@ -48,7 +48,7 @@ class PlanSlotGrants(unittest.TestCase):
             + [demand("trainers", "r0")]
             + [demand("tech", "e0")]
         )
-        grants = details.plan_slot_grants(rows)
+        grants = details.plan_slot_grants(rows, limit=4)
         self.assertEqual(len(grants), 4)
         by = grants_by_cat(grants)
         # No category with demand gets 0 while another gets >1 beyond fair floor+RR.
@@ -63,13 +63,13 @@ class PlanSlotGrants(unittest.TestCase):
         rows = [demand("fragrance", f"f{i}") for i in range(5)] + [
             demand("tools", f"t{i}") for i in range(3)
         ]
-        grants = details.plan_slot_grants(rows)
+        grants = details.plan_slot_grants(rows, limit=4)
         self.assertEqual(len(grants), 4)
         by = grants_by_cat(grants)
         self.assertEqual(by.get("tools"), 3)
         self.assertEqual(by.get("fragrance"), 1)
         rows = [demand("fragrance", f"f{i}") for i in range(5)] + [demand("trainers", f"r{i}") for i in range(2)] + [demand("tech", f"h{i}") for i in range(2)]
-        by = grants_by_cat(details.plan_slot_grants(rows))
+        by = grants_by_cat(details.plan_slot_grants(rows, limit=4))
         self.assertEqual(by.get("fragrance", 0), 0)
         self.assertEqual(by.get("trainers", 0) + by.get("tech", 0), 4)
 
@@ -220,8 +220,10 @@ class DiagnosticLabels(unittest.TestCase):
 
 
 class LimitUnchanged(unittest.TestCase):
-    def test_detail_limit_still_four(self):
-        self.assertEqual(details.LIMIT, 4)
+    def test_detail_limit_raised_and_ttl_outlives_scan_cadence(self):
+        # Hub upgrade: 10 slots per scan; a 90-minute TTL outlives the ~34-minute cadence.
+        self.assertEqual(details.LIMIT, 10)
+        self.assertGreaterEqual(details.TTL_MINUTES, 90)
 
 
 if __name__ == "__main__":

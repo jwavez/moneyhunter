@@ -86,8 +86,8 @@ class SlotAllocationUnchanged(unittest.TestCase):
             r2 = details.inspect_snapshot(s, i, state, NOW + dt.timedelta(minutes=1))
             self.assertEqual(api.call_count, 1)
             self.assertEqual(state["detail_run"]["cached"], cached_after_first_hit + 1)
-            # Exhaust remaining slots (LIMIT=4); tools may use all 4
-            state["detail_run"]["calls"] = 4
+            # Exhaust remaining slots (LIMIT is now 10); tools may use them all
+            state["detail_run"]["calls"] = details.LIMIT
             state["detail_demands_closed"] = False
             details.inspect_snapshot(
                 snapshot_for(i, item_id="v1|999|0", price=40.0),
