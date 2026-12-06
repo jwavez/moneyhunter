@@ -46,6 +46,7 @@ class GateAudit(unittest.TestCase):
         self.assertEqual(a["tier_passed_any_gate"], 1)
         t = flippers.gate_text(a)
         self.assertIn("4 priced · 1 meet a tier", t); self.assertIn("Thing 15", t); self.assertNotIn("http", t)
+        self.assertNotIn("Best profit", flippers.gate_text(a, best=False)); self.assertNotIn("Stopped by", flippers.gate_text(a, gates=False))
 
 
 class Coverage(unittest.TestCase):

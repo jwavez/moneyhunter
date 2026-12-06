@@ -129,16 +129,18 @@ def gate_audit(rows, now=None, top=8):
             "tier_passed_any_gate": sum(1 for x in out if x["tier_passed"]), "best": out[:top]}
 
 
-def gate_text(audit):
-    """One plain-English line: what stopped the best-priced items."""
+def gate_text(audit, gates=True, best=True):
+    """Plain English: what stopped the priced items (gates) and the best-profit rows (best)."""
     if not audit or not audit.get("modelled"): return "No priced research models this scan."
     def lab(g): return GATE_LABELS.get(g, g.replace("evidence:", "evidence: ").replace("_", " "))
-    best = []
+    rows = []
     for x in audit["best"][:3]:
         cost = f"£{x['cost']:.2f}" + (" item only" if x["cost_is_item_only"] else "")
-        best.append(f"{x['title'][:48]} {cost}, profit £{x['net']:.2f} ({x['tier_rule'] or 'above £1,000 max'}) → {lab(x['gate'])}")
+        rows.append(f"{x['title'][:48]} {cost}, profit £{x['net']:.2f} ({x['tier_rule'] or 'above £1,000 max'}) → {lab(x['gate'])}")
     top = ", ".join(f"{v} {lab(k)}" for k, v in list(audit["by_gate"].items())[:5])
-    return (f"{audit['modelled']} priced · {audit['tier_passed_any_gate']} meet a tier's profit+ROI before evidence gates. Stopped by: {top}. Best: " + " · ".join(best))[:1000]
+    head = f"{audit['modelled']} priced · {audit['tier_passed_any_gate']} meet a tier's profit+ROI before evidence gates."
+    parts = ([head + f" Stopped by: {top}."] if gates else []) + (["Best profit: " + (" · ".join(rows) or "none positive")] if best else [])
+    return " ".join(parts)[:1000]
 
 
 def _age_text(m, now):

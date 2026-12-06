@@ -165,7 +165,7 @@ def nearest_above(stats):
     """Closest priced items against their Flippers Hub budget tier (the old £60-cap wording is retired)."""
     from . import flippers
     audit = (stats.get('flippers_hub') or {}).get('gate_audit')
-    if audit: return flippers.gate_text(audit)
+    if audit: return flippers.gate_text(audit, gates=False)
     x=stats.get('nearest_above_cap')
     return f"Nearest fully priced item above the £{C.MAX_PURCHASE:,.0f} maximum: {x['title'][:140]} at £{x['landed']:.2f}. Watch only." if x else "No priced candidate met its budget tier this scan."
 
