@@ -1,4 +1,4 @@
-"""Adaptive per-scan asking-research budget inside the shared 800/day Browse cap.
+"""Adaptive per-scan asking-research budget inside the shared daily Browse cap (research_budget.DAILY_LIMIT).
 
 Why: the fixed asking lanes (4 + 5 + 2 queries per scan) could not keep ~170 distinct
 review-queue identities fresh within the 6h TTL, so most offers stayed
@@ -15,9 +15,9 @@ import datetime as dt
 from . import research_budget
 
 SCAN_INTERVAL_HOURS = 0.5
-SAFETY_RESERVE = 40
-NON_ASKING_PER_SCAN = 10
-MAX_PER_SCAN = 30
+SAFETY_RESERVE = 100
+NON_ASKING_PER_SCAN = 20   # details 10 + demand 8 + persistent 2 (acquisition lane disabled)
+MAX_PER_SCAN = 90
 
 
 def used_today(state, when):

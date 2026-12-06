@@ -5,8 +5,8 @@ import datetime as dt
 import re
 from . import research_budget, variants
 from .scanners import ebay
-LIMIT=4
-TTL_MINUTES=30
+LIMIT=10
+TTL_MINUTES=90  # must exceed the ~34-minute scan cadence, or verifications expire before reuse
 
 # Read-only slot allocation log for diagnostics. Never drives decisions.
 

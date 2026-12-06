@@ -237,10 +237,12 @@ class Operational(unittest.TestCase):
         r = grading.grade(d, 200); r.grade = "A — BUY"
         base = hotukdeals.dedupe_key(d.title, d.buy_price)
         seen = {"alert:B:" + base, "w:" + d.url, base}
-        with patch.object(hub, "send", return_value=204) as send, patch.object(hub, "price_drops", return_value=([], {})), tempfile.TemporaryDirectory() as td, patch.object(hub, "PRICES", str(Path(td)/"prices.json")):
+        with patch.object(hub, "send", return_value=204) as send, patch.object(hub, "acquisition_status", return_value="live"), patch.object(hub, "price_drops", return_value=([], {})), tempfile.TemporaryDirectory() as td, patch.object(hub, "PRICES", str(Path(td)/"prices.json")):
             out = hub.route([], [(d,r)], {"A":1, "B":0, "errors":[], "scanned":1, "priced":0, "unpriced":1, "affordable":0, "R":0}, [], seen, dry=True)
             self.assertIn("alert:A:"+base, out)
-            self.assertTrue(any(c.args[0] == "buy-now" for c in send.call_args_list))
+            # Sold-evidence grades go to their budget-tier channel; #buy-now is retired.
+            self.assertTrue(any(c.args[0].startswith("under-") for c in send.call_args_list))
+            self.assertFalse(any(c.args[0] == "buy-now" for c in send.call_args_list))
     def test_unknown_watch_check_is_retryable_not_marked_seen(self):
         r=raw()
         with patch.object(hub, "send", return_value=204), patch.object(hotukdeals, "live_status", return_value="unknown"), patch.object(hub, "price_drops", return_value=([], {})), tempfile.TemporaryDirectory() as td, patch.object(hub, "PRICES", str(Path(td)/"prices.json")):

@@ -55,13 +55,18 @@ class FeeRows(unittest.TestCase):
 
 
 class InboundDelivery(unittest.TestCase):
-    def test_free_click_and_collect(self):
-        self.assertEqual(delivery_info("LEGO 75439 Darth Vader Bust £32.40 W/Code Free C&C @ Very", "", 32.4),
-                         (0.0, "free click & collect, collection required"))
-        self.assertEqual(delivery_cost("Marshall Major V (free click & collect)"), 0.0)
+    def test_free_click_and_collect_is_recorded_but_not_assumed_as_delivery(self):
+        from moneyhunter.scanners.hotukdeals import click_collect_info, retailer_home_delivery
+        t = "LEGO 75439 Darth Vader Bust £32.40 W/Code Free C&C @ Very"
+        self.assertEqual(click_collect_info(t), (0.0, "free click & collect, collection required"))
+        self.assertEqual(delivery_info(t, "", 32.4), (None, None))   # a reseller pays home delivery
+        self.assertEqual(retailer_home_delivery("Very"), 3.99)
+        self.assertIsNone(retailer_home_delivery("Smyths Toys"))
 
     def test_paid_click_and_collect(self):
-        self.assertEqual(delivery_info("Astro Bot - PS5 (£2.95 C&C)", "", 29.99)[0], 2.95)
+        from moneyhunter.scanners.hotukdeals import click_collect_info
+        self.assertEqual(click_collect_info("Astro Bot - PS5 (£2.95 C&C)")[0], 2.95)
+        self.assertIsNone(delivery_info("Astro Bot - PS5 (£2.95 C&C)", "", 29.99)[0])
 
     def test_including_delivery_only_when_amount_is_the_deal_price(self):
         self.assertEqual(delivery_info("Skullcandy Now £18.34 including delivery", "", 18.34),
@@ -85,9 +90,10 @@ class SingleSaleBasis(unittest.TestCase):
     def test_net_is_at_listing_and_conservative_is_only_a_downside(self):
         m = est(RAW, self.offers())
         self.assertEqual(m["suggested_listing"], 63.99)
-        want = fees.net_profit(63.99, 30.0, "ebay_business", "lego", C.postage_for("lego"), C.PACKAGING, C.RETURNS_ALLOWANCE)
+        self.assertEqual(m["outbound_postage"], C.postage_for("lego", RAW["title"], 63.99))
+        want = fees.net_profit(63.99, 30.0, "ebay_business", "lego", m["outbound_postage"], C.PACKAGING, C.RETURNS_ALLOWANCE)
         self.assertEqual(m["net"], want.net); self.assertEqual(m["fees"], want.platform_fee)
-        down = fees.net_profit(m["estimated_resale"], 30.0, "ebay_business", "lego", C.postage_for("lego"), C.PACKAGING, C.RETURNS_ALLOWANCE)
+        down = fees.net_profit(m["estimated_resale"], 30.0, "ebay_business", "lego", m["outbound_postage"], C.PACKAGING, C.RETURNS_ALLOWANCE)
         self.assertEqual(m["net_conservative"], down.net)
         self.assertGreater(m["net"], m["net_conservative"])
 
@@ -104,7 +110,7 @@ class SingleSaleBasis(unittest.TestCase):
         m = est(RAW, self.offers())
         s = m["card_summary"]
         for part in ("BUY £30.00 incl. delivery (free click & collect, collection required)", "SELL £63.99 (eBay, business fees)",
-                     f"FEES £{m['fees']:.2f}", "POSTAGE+PACK £5.29", f"ROI {m['roi']:.0f}%"):
+                     f"FEES £{m['fees']:.2f}", f"POSTAGE+PACK £{m['outbound_postage'] + C.PACKAGING:.2f}", f"ROI {m['roi']:.0f}%"):
             self.assertIn(part, s)
         u = est({**RAW, "inbound_delivery": None}, self.offers())
         self.assertIn("delivery UNKNOWN", u["card_summary"]); self.assertIn("(upper bound)", u["card_summary"])

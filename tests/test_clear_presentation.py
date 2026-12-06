@@ -39,11 +39,12 @@ class Clarity(unittest.TestCase):
   return raw,asking.estimate(raw,s,NOW)
  def test_one_seller_resident_price_profit_same_basis_and_no_buy(self):
   raw,m=self.model();f=presentation.fields(raw,m)
-  self.assertIn('51.02',f[0]['value']);self.assertIn('INDICATIVE ONLY',f[0]['value']);self.assertIn('51.02 sale',f[1]['value']);self.assertIn('UNKNOWN',f[1]['value']);self.assertIn('NOT A BUY',f[2]['value'])
+  self.assertIn('51.02',f[0]['value']);self.assertIn('INDICATIVE ONLY',f[0]['value']);self.assertIn('51.02 sale',f[1]['value']);self.assertIn('UNKNOWN',f[1]['value']);self.assertTrue('NOT A BUY' in f[2]['value'] or 'SKIP' in f[2]['value'],f[2]['value'])
   from moneyhunter.fees import net_profit
   from moneyhunter import config as C
-  n=net_profit(m['suggested_listing'],raw['price'],'ebay_business','gaming',C.postage_for('gaming'),C.PACKAGING,C.RETURNS_ALLOWANCE).net
-  self.assertIn(presentation.signed(n),f[1]['value']);self.assertIn('3.25',f[1]['value'])
+  n=net_profit(m['suggested_listing'],raw['price'],'ebay_business','gaming',m['outbound_postage'],C.PACKAGING,C.RETURNS_ALLOWANCE).net
+  dn=net_profit(m['estimated_resale'],raw['price'],'ebay_business','gaming',m['outbound_postage'],C.PACKAGING,C.RETURNS_ALLOWANCE).net
+  self.assertIn(presentation.signed(n),f[1]['value']);self.assertIn(presentation.signed(dn),f[1]['value'])
  def test_all_categories_unpriced_explicit_no_reliable_estimate(self):
   for cat in hub.CAT_LABEL:
    raw={**RAW,'category':cat,'title':'Physical product','price':20}

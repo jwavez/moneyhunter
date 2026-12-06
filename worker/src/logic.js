@@ -1,15 +1,74 @@
-// Pure logic shared by the Worker and tests. Fee rates mirror moneyhunter/fees.py [S] (checked 2 Nov 2026).
+// Pure logic shared by the Worker and tests. Mirrors moneyhunter/fees.py, postage.py, tiers.py and
+// config.py (Flippers Hub, checked 6 Dec 2026). eBay business fees: help 4809 (updated 1 Dec 2026).
 export const PACKAGING = 0.5, RETURNS = 0.03;
-// Home-delivery postage by category [S] evri.com/our-services/our-prices, checked 2 Nov 2026 (mirrors config.py)
-export const POSTAGE_BY_CAT = { gaming: 2.70, fragrance: 3.04, tech: 3.04, sportswear: 3.04, trainers: 3.52, lego: 4.79, tools: 6.59, default: 3.52 };
-export const MIN_NET = 8, MIN_ROI = 40; // [H] neutral community max-buy rule
-const FVF = { sportswear: 0.119, lego: 0.109, fragrance: 0.109, gaming: 0.099, default: 0.129 };
+// Parcel bands [S] (checked 2026-12-06): Evri home drop-off, Royal Mail Tracked 48 online, Special Delivery 1pm online.
+// band: [label, Evri (cover £20), Tracked 48 (cover £75), SD £750 cover, SD £1,000 cover]
+export const PARCEL_BANDS = {
+  letter: ["Large letter", 2.70, 2.90, 11.95, 14.95],
+  small: ["Small parcel", 3.04, 3.75, 11.95, 14.95],
+  medium: ["Medium parcel", 3.52, 3.75, 16.05, 19.05],
+  large: ["Large parcel", 4.79, 5.70, 16.05, 19.05],
+  xl: ["Extra-large parcel", 6.68, 7.55, 22.95, 25.95],
+};
+export const POSTAGE_COVER = { evri: 20, tracked48: 75, fullCoverAbove: 250, sd750: 750 };
+export const CATEGORY_BAND = { gaming: "letter", fragrance: "small", tech: "medium", trainers: "medium", sportswear: "small", lego: "medium", tools: "xl", tcg: "small", default: "medium" };
+// Same as postage.band(category, "", sale) when no product type is known: LEGO by price, tools body-only.
+export function defaultBand(cat, sale = 0) {
+  if (cat === "lego") return sale <= 25 ? "small" : sale <= 60 ? "medium" : sale <= 150 ? "large" : "xl";
+  if (cat === "tools") return "large";
+  if (cat === "gaming" || cat === "gaming_console") return "letter";
+  return CATEGORY_BAND[cat] ?? CATEGORY_BAND.default;
+}
+export function postageQuote(cat = "default", sale = 0, band = null) {
+  const key = band && PARCEL_BANDS[band] ? band : defaultBand(cat, Number(sale) || 0);
+  const [label, evri, t48, sd750, sd1000] = PARCEL_BANDS[key];
+  const v = Number(sale) || 0;
+  if (v <= POSTAGE_COVER.evri) return { band: key, label, cost: evri, service: "Evri (cover £20)" };
+  if (v <= Math.max(POSTAGE_COVER.tracked48, POSTAGE_COVER.fullCoverAbove)) return { band: key, label, cost: t48, service: "Royal Mail Tracked 48" + (v > POSTAGE_COVER.tracked48 ? " (over £75 uninsured)" : "") };
+  if (v <= POSTAGE_COVER.sd750) return { band: key, label, cost: sd750, service: "Special Delivery (cover £750)" };
+  return { band: key, label, cost: sd1000, service: "Special Delivery (cover £1,000)" };
+}
+// Legacy export (category default at a £0 sale = Evri rate); calc() uses postageQuote at the sale price.
+export const POSTAGE_BY_CAT = Object.fromEntries(Object.entries(CATEGORY_BAND).map(([k, b]) => [k, PARCEL_BANDS[b][1]]));
+// Budget tiers [H] (config.BUDGET_TIERS): landed cost band -> minimum profit and ROI. No flat ROI rule.
+export const MAX_PURCHASE = 1000;
+export const TIERS = [
+  { key: "under-100", label: "Under £100", max: 100, minProfit: 10, minRoi: 0.20 },
+  { key: "under-250", label: "£100–£250", max: 250, minProfit: 20, minRoi: 0.15 },
+  { key: "under-500", label: "£250–£500", max: 500, minProfit: 35, minRoi: 0.12 },
+  { key: "under-1000", label: "£500–£1,000", max: 1000, minProfit: 60, minRoi: 0.10 },
+];
+export function tierFor(cost) {
+  if (!Number.isFinite(cost) || cost <= 0 || cost > MAX_PURCHASE) return null;
+  return TIERS.find(t => cost <= t.max) ?? null;
+}
+export function passesTier(net, cost) {
+  const t = tierFor(cost); return !!(t && Number.isFinite(net) && net >= t.minProfit && net / cost >= t.minRoi);
+}
+export function maxLandedBuy(proceeds) {
+  let best = 0, lower = 0;
+  for (const t of TIERS) {
+    const c = Math.min(proceeds - t.minProfit, proceeds / (1 + t.minRoi), t.max);
+    if (c > lower) best = Math.max(best, Math.floor(c * 100) / 100);
+    lower = t.max;
+  }
+  return Math.max(0, best);
+}
+const FVF = { sportswear: [[null, 0.119]], lego: [[null, 0.109]], tcg: [[null, 0.109]], fragrance: [[null, 0.109]], gaming: [[null, 0.099]],
+  gaming_console: [[400, 0.069], [null, 0.02]], tech: [[null, 0.099]], tech_6_9: [[1000, 0.069], [null, 0.03]], tools: [[750, 0.069], [null, 0.03]], default: [[null, 0.129]] };
 
 export function ebayBusinessFee(price, cat, post = 0) {
-  const t = price + post; let f;
+  const t = price + post; let f = 0;
   if (cat === "trainers") f = t * (price >= 100 ? 0.07 : 0.119);
-  else if (cat === "tools") f = Math.min(t, 750) * 0.069 + Math.max(0, t - 750) * 0.03;
-  else f = t * (FVF[cat] ?? FVF.default);
+  else {
+    let prev = 0;
+    for (const [cap, pct] of FVF[cat] ?? FVF.default) {
+      const top = cap == null ? t : Math.min(t, cap);
+      if (top > prev) f += (top - prev) * pct;
+      if (cap == null || t <= cap) break;
+      prev = cap;
+    }
+  }
   return r2((f + (t <= 10 ? 0.3 : 0.4) + t * 0.0035) * 1.20); // VAT on published business fees
 }
 export function platformFee(pl, price, cat) {
@@ -23,12 +82,15 @@ export function platformFee(pl, price, cat) {
 export function calc(buy, sell, pl = "ebay_business", cat = "default", outbound = null) {
   if (![buy, sell].every(x => Number.isFinite(x) && x >= 0) || (outbound != null && (!Number.isFinite(outbound) || outbound < 0))) throw new Error("Finite nonnegative costs required");
   const fee = platformFee(pl, sell, cat);
-  const post = pl === "vinted" || pl === "fb_cash" ? 0 : (outbound ?? POSTAGE_BY_CAT[cat] ?? POSTAGE_BY_CAT.default);
+  const quote = postageQuote(cat.replace(/_6_9$|_console$/, ""), sell);
+  const post = pl === "vinted" || pl === "fb_cash" ? 0 : (outbound ?? quote.cost);
   const ret = r2(sell * RETURNS);
   const net = r2(sell - fee - post - PACKAGING - ret - buy);
   const proceeds = sell - fee - post - PACKAGING - ret;
-  const maxBuy = Math.floor(Math.max(0, Math.min(proceeds - MIN_NET, proceeds / (1 + MIN_ROI / 100))) * 100) / 100;
-  return { buy, sell, platform: pl, category: cat, fee, postage: post, packaging: PACKAGING, returns: ret, net, roi: buy ? r2(net / buy * 100) : null, maxBuy };
+  const maxBuy = maxLandedBuy(proceeds);
+  const tier = tierFor(buy);
+  return { buy, sell, platform: pl, category: cat, fee, postage: post, postageService: outbound == null ? quote.service : "your postage", packaging: PACKAGING, returns: ret, net,
+    roi: buy ? r2(net / buy * 100) : null, maxBuy, tier: tier?.label ?? null, passes: passesTier(net, buy) };
 }
 export function parseCsv(text) {
   const rows = []; let row = [], cur = "", q = false;
@@ -104,7 +166,8 @@ export function findReviewed(query, catalog, today = new Date()) {
   }
   return blocked;
 }
-export const r2 = x => Math.round(x * 100) / 100;
+// Round like Python's round(x, 2) on the exact binary value (penny parity with the scanner).
+export const r2 = x => Number(x.toFixed(2)) + 0;
 export const gbp = x => (x < 0 ? "−£" : "£") + Math.abs(x).toFixed(2);
 export function hexToBytes(h) { const a = new Uint8Array(h.length / 2); for (let i = 0; i < a.length; i++) a[i] = parseInt(h.substr(i * 2, 2), 16); return a; }
 export async function verifyDiscord(req, body, publicKeyHex) {

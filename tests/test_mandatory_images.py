@@ -34,9 +34,9 @@ class MandatoryPhotos(unittest.TestCase):
   stats={'A':1,'B':0,'errors':[],'scanned':1,'priced':0,'unpriced':1,'affordable':0,'R':0}
   with tempfile.TemporaryDirectory() as td,patch.object(hub,'PRICES',td+'/prices.json'),patch.object(hub,'send',return_value=204) as send,patch.object(hub,'acquisition_status',return_value='live'),patch.object(hub,'read_prices',return_value={}),patch.object(hub,'price_drops',return_value=([],{})),contextlib.redirect_stdout(io.StringIO()):
    keys=hub.route([bad],[],stats,[],set(),dry=False)
-   self.assertEqual(keys,set());self.assertFalse(any('lego'==c.args[0] for c in send.call_args_list))
-   good=ready();keys=hub.route([good],[],stats,[],set(),dry=False)
-   self.assertTrue(any(RAW['url'] in k for k in keys))
+   self.assertEqual(keys,set());self.assertFalse(any(c.args[1][0].get('_mh_hub_kind') for c in send.call_args_list))
+   good=priced({**ready(),"online_eligible":True});keys=hub.route([good],[],stats,[],set(),dry=False)
+   self.assertTrue(any(k.startswith(('deal:v2:','nm:v1:')) for k in keys),keys)
  def test_final_webhook_serializer_fails_closed_even_if_router_bypassed(self):
   r=ready();e=hub.watch_card(r,{})
   good=discord.build_payload([e]);self.assertEqual(good['embeds'][0]['image']['url'],URL);self.assertNotIn('_mh_',json.dumps(good))
@@ -56,9 +56,10 @@ class MandatoryPhotos(unittest.TestCase):
    p=discord.build_payload(cards);self.assertIsNotNone(p,ch)
    payloads.append((ch,p));return 204
   stats={'A':1,'B':0,'errors':[],'scanned':1,'priced':0,'unpriced':1,'affordable':0,'R':0}
-  with tempfile.TemporaryDirectory() as td,patch.object(hub,'PRICES',td+'/prices.json'),patch.object(hub,'send',side_effect=capture),patch.object(hub,'acquisition_status',return_value='live'),patch.object(hub,'read_prices',return_value={}),patch.object(hub,'price_drops',return_value=([(r,{'price':40,'ts':'2026-11-01'})],{})),contextlib.redirect_stdout(io.StringIO()):
+  hooks=json.dumps({k:'https://discord.invalid/'+k for k in ('under-100','lego','price-drops','near-misses')})
+  with tempfile.TemporaryDirectory() as td,patch.dict(os.environ,{'MONEYHUNTER_WEBHOOKS':hooks}),patch.object(hub,'PRICES',td+'/prices.json'),patch.object(hub,'send',side_effect=capture),patch.object(hub,'acquisition_status',return_value='live'),patch.object(hub,'read_prices',return_value={}),patch.object(hub,'price_drops',return_value=([(r,{'price':40,'ts':'2026-11-01'})],{})),contextlib.redirect_stdout(io.StringIO()):
    hub.route([r],[],stats,[],set(),dry=False)
-  for ch in ('lego','trending','price-errors','price-drops'):self.assertTrue(any(c==ch for c,p in payloads),ch)
+  for ch in ('under-100','lego','price-drops'):self.assertTrue(any(c==ch for c,p in payloads),(ch,[c for c,p in payloads]))
   for ch,p in payloads:
    for e in p['embeds']:
     if 'LEGO' in e.get('title',''):self.assertEqual(e['image']['url'],URL)

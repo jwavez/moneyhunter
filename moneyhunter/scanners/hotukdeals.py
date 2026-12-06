@@ -46,7 +46,8 @@ def dedupe_key(title: str, price: float) -> str:
 
 LAST_DIAGNOSTICS = {}
 _STATUS = {}
-CHECK_BUDGET = 24  # shared graded/WATCH/trending page-check budget per scan
+CHECK_BUDGET = 60  # shared expiry + page-shipping check budget per scan (one HUKD page read per deal) [H]
+EXPIRY = {"checked": 0, "live": 0, "expired": 0, "unknown": 0}
 
 def online_status(title, description=""):
     from .. import product_format as PF
@@ -78,12 +79,38 @@ def delivery_info(title, description="", price=None):
         if m:
             amt=float(m[1] or m[2])
             if price is None or abs(amt-float(price))<.005:return 0.0,"price stated as including delivery"
-        # Click & collect: "free C&C" / "free click & collect" is £0 with store/parcel-shop collection.
-        if re.search(r'free\s*(?:c\s*&\s*c|c\s*and\s*c|click\s*(?:&|and|\+)\s*collect|collection)\b',t) and not re.search(_CONDITIONAL,t):
-            return 0.0,"free click & collect, collection required"
-        m=re.search(r'(?:^|[+;(,]|\bor\s)\s*'+_AMT+r'\s*(?:c\s*&\s*c|click\s*(?:&|and)\s*collect)\b',t)
-        if m:return float(m[1]),"click & collect charge stated, collection required"
+        # Click & collect needs a trip to a store. Unless config says C&C is realistic, a C&C price is
+        # recorded separately (click_collect_info) and home delivery is resolved from the retailer
+        # rate table or the deal page instead.
+        if C.CLICK_AND_COLLECT_REALISTIC:
+            cc=click_collect_info(text)
+            if cc:return cc
     return None,None
+
+def click_collect_info(text):
+    """(cost, basis) when the text states a click & collect price, else None."""
+    t=(text or "").lower()
+    if re.search(r'free\s*(?:c\s*&\s*c|c\s*and\s*c|click\s*(?:&|and|\+)\s*collect|collection)\b',t) and not re.search(_CONDITIONAL,t):
+        return 0.0,"free click & collect, collection required"
+    m=re.search(r'(?:^|[+;(,]|\bor\s)\s*'+_AMT+r'\s*(?:c\s*&\s*c|click\s*(?:&|and)\s*collect)\b',t)
+    if m:return float(m[1]),"click & collect charge stated, collection required"
+    return None
+
+def retailer_home_delivery(merchant):
+    """Known standard home-delivery charge for a retailer (config.RETAILER_HOME_DELIVERY), else None."""
+    key=(merchant or "").strip().casefold()
+    for name,cost in C.RETAILER_HOME_DELIVERY.items():
+        if key==name or key.startswith(name+" "):return cost
+    return None
+
+def cross_border(title, merchant):
+    """Country/retailer label for foreign retailers (e.g. Amazon France), else None."""
+    m=re.search(C.CROSS_BORDER_RE,f"{merchant} {title}",re.I)
+    if not m:return None
+    v=m.group(0).lower()
+    for k,label in (("fr","France"),("de","Germany"),("es","Spain"),("it","Italy"),("nl","Netherlands"),("eu","EU"),("com","US/International")):
+        if v.endswith(k) or {"fr":"france","de":"germany","es":"spain","it":"italy","nl":"netherlands"}.get(k,"~") in v:return label
+    return "outside the UK"
 
 def delivery_cost(title, description="", price=None):
     return delivery_info(title, description, price)[0]
@@ -91,7 +118,7 @@ def delivery_cost(title, description="", price=None):
 
 def scan(log=print) -> list:
     global LAST_DIAGNOSTICS
-    _STATUS.clear(); _SHIP.clear()
+    _STATUS.clear(); _SHIP.clear(); EXPIRY.update(checked=0, live=0, expired=0, unknown=0)
     LAST_DIAGNOSTICS = {"feeds_ok": 0, "feeds_failed": 0, "feed_items": 0, "duplicates": 0, "old_dropped": 0, "age_unknown": 0, "missing_price_or_category": 0, "ambiguous_price": 0}
     out, seen, keys, by_link = [], set(), set(), {}
     for hint, paths in C.FEEDS.items():
@@ -154,11 +181,17 @@ def scan(log=print) -> list:
                     LAST_DIAGNOSTICS["age_unknown"] += 1
                 keys.add(k)
                 _dl = delivery_info(title, desc, price)
+                cc = click_collect_info(title) or click_collect_info(desc)
+                foreign = cross_border(title, merchant)
+                if _dl[0] is None and cc and not foreign:
+                    home = retailer_home_delivery(merchant)
+                    if home is not None: _dl = (home, f"{merchant} standard home delivery £{home:.2f} (C&C not assumed); confirm at checkout")
                 by_link[link] = {}; out.append(by_link[link])
                 by_link[link].update({"title": title, "url": link, "price": price, "merchant": merchant,
                             "category": cat, "acquisition_urls": sorted(set(acquisition_urls)), "heat": heat, "thumb": thumb, "feed": p,
                             "delivery": delivery_speed(title, merchant), "desc": desc,
                             "price_basis":price_basis,"inbound_delivery": _dl[0], "inbound_delivery_basis": _dl[1], "online_eligible": online_status(title, desc),
+                            "click_collect": {"cost": cc[0], "basis": cc[1]} if cc else None, "cross_border": foreign,
                             "pub": (it.findtext("pubDate") or "").strip()})
                 # Extract a bounded labelled identity BEFORE prose truncation.
                 # Keep original delivery/price parsing and the public body bound.
@@ -179,13 +212,31 @@ def live_status(url: str) -> str:
         with urllib.request.urlopen(req, timeout=8) as r:
             html = r.read(400000).decode("utf-8", "replace")
         _SHIP[url] = page_shipping_from_html(html, url)
-        if re.search(r'"isExpired"\s*:\s*true', html): status = "expired"
-        elif re.search(r'"isExpired"\s*:\s*false', html): status = "live"
-        else: status = "unknown"
+        status = expiry_from_html(html, url)
     except Exception:
         status = "unknown"
     _STATUS[url] = status
+    EXPIRY["checked"] += 1; EXPIRY[status] = EXPIRY.get(status, 0) + 1
     return status
+
+def _thread_tail(html, url):
+    """Page text belonging to this deal thread only (related-deal widgets carry other thread ids)."""
+    m = re.search(r'-(\d{5,})/?(?:[?#].*)?$', url or "")
+    if not m: return None
+    tid = m.group(1)
+    hits = [x.end() for x in re.finditer(r'"threadId"\s*:\s*"?%s"?' % tid, html)]
+    if not hits: return None
+    tail = html[hits[-1]:]
+    other = re.search(r'"threadId"\s*:\s*"?(?!%s\b)\d+"?' % tid, tail)
+    return tail[:other.start()] if other else tail
+
+def expiry_from_html(html, url):
+    """live / expired / unknown from THIS thread's isExpired flag (falls back to the first flag)."""
+    for text in (_thread_tail(html, url), html):
+        if not text: continue
+        m = re.search(r'"isExpired"\s*:\s*(true|false)', text)
+        if m: return "expired" if m.group(1) == "true" else "live"
+    return "unknown"
 
 _SHIP = {}
 

@@ -140,6 +140,11 @@ def identity(raw):
     raw=PF.normalize(raw)
     title, cat = raw.get("title", ""), raw.get("category")
     t = M.norm(title)
+    if cat == "tcg":
+        # Sealed TCG products: "booster bundle" is a product type, not a multi-item bundle.
+        if M.has(t, *M.CONDITION, *M.PREORDER, "digital", "code card", "online code"): return None
+        from . import tcg
+        return tcg.identity(title)
     if M.has(t, *M.CONDITION, *M.BUNDLE, *M.PREORDER, "digital", "download", "code in a box", "dlc", "compatible", "replica", "moc"):
         return None
     if M._multipack(t):
@@ -208,9 +213,41 @@ def identity(raw):
     return c
 
 
+# Accessory / part / sample listings that share a product name but are not the product [H].
+# Applied to every identity before the category matcher, and to retained snapshots via revalidate().
+JUNK_ANY = re.compile(r"\b(?:box only|empty box|for parts|spares or repair|spares/repair|faulty|not working|dummy|replica|"
+                      r"display model|ex[- ]display|read description|no box|unboxed|pre[- ]?owned|refurb(?:ished)?|renewed)\b", re.I)
+JUNK_BY_CATEGORY = {
+    "tech": re.compile(r"\b(?:ear ?tips?|eartips|silicone tips|tips only|replacement|left (?:ear ?bud|side|only)|right (?:ear ?bud|side|only)|"
+                       r"single (?:ear ?bud|bud)|(?:ear ?bud|bud) only|charging case only|case only|case cover|cover case|skin|"
+                       r"screen protector|strap only|band only|cable only|charger only|ear ?pads?|ear ?cushions?|headband|dock only|"
+                       r"compatible with|for (?:apple|sony|samsung|bose|google))\b", re.I),
+    "fragrance": re.compile(r"\b(?:tester|testers|sample|samples|decant|decants|vial|vials|miniature|mini|travel size|travel spray|"
+                            r"refill(?! bottle)|atomi[sz]er|inspired by|dupe|impression of|body mist|body spray|shower gel|deodorant)\b", re.I),
+    "gaming": re.compile(r"\b(?:case only|disc only|cover art only|no game|code only|skin|stand only|charging dock|faceplate|replacement shell)\b", re.I),
+    "tcg": re.compile(r"\b(?:empty|opened|single card|singles|code card|online code|proxy|custom|resealed|japanese|korean|chinese|"
+                      r"sleeves only|binder|deck box only|art only|graded|psa)\b", re.I),
+    "tools": re.compile(r"\b(?:case only|box only|inlay|insert only|replacement (?:chuck|switch|brush|motor)|brushes only|parts)\b", re.I),
+    "trainers": re.compile(r"\b(?:laces only|insoles?|box only|replacement laces|kids|junior|infant|toddler|youth|gs)\b", re.I),
+}
+
+
+def junk_comparator(title, ident):
+    """True when an eBay listing is an accessory/part/sample/used item, never the sealed product."""
+    t = str(title or "")
+    own = " ".join([str(getattr(ident, "match", "") or "")] + [str(x) for x in getattr(ident, "name_terms", []) or []])
+    if JUNK_ANY.search(t) and not JUNK_ANY.search(own): return True
+    rx = JUNK_BY_CATEGORY.get(getattr(ident, "category", None))
+    return bool(rx and rx.search(t) and not rx.search(own))
+
+
 def matches(title, ident):
     from . import product_format as PF
     if PF.reason({'title':title}):return False
+    if junk_comparator(title, ident):return False
+    if getattr(ident, "category", None) == "tcg":
+        from . import tcg
+        return tcg.matches(title, ident)
     if getattr(ident, "coverage", False):
         from . import coverage
         return coverage.matches(title, ident)
@@ -404,8 +441,14 @@ def freshest_same_query(cache, key, ident, when, max_hours=None):
     return best
 
 
-def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"):
-    """Rotate absent/oldest research keys, reuse six-hour snapshots, never alter grades."""
+REFRESH_AFTER_HOURS = 4.0   # [H] proactive refresh so supported estimates do not lapse at 6h
+
+
+def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking", refresh_after_hours=None):
+    """Rotate absent/oldest research keys, reuse six-hour snapshots, never alter grades.
+
+    Watchlist products go first. With ``refresh_after_hours`` a still-fresh snapshot older than
+    that is re-queried while budget remains (it stays usable when budget runs out)."""
     when = when or dt.datetime.now(dt.timezone.utc)
     cache = state["ask_cache"]
     health = {"purpose": "indicative current asks only; not sold valuation", "queries": 0, "cached": 0,
@@ -424,7 +467,7 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
         except (KeyError, TypeError, ValueError): return float("inf")
     rotation=state.setdefault('research_rotation',{})
     ordered=research_budget.fair_order(pending.items(),lambda kv:kv[1][0].category,
-        lambda kv:(-int(any(by_url.get(r['url'],{}).get('source')!='ebay_browse' for r in kv[1][1])),-age(cache.get(kv[0],{})),-max(r.get('priority',0) for r in kv[1][1]),
+        lambda kv:(-int(any(r.get('watchlist') for r in kv[1][1])),-int(any(by_url.get(r['url'],{}).get('source')!='ebay_browse' for r in kv[1][1])),-age(cache.get(kv[0],{})),-max(r.get('priority',0) for r in kv[1][1]),
                    min((r.get('item_price') for r in kv[1][1] if isinstance(r.get('item_price'),(int,float))),default=1e9),kv[0]),rotation.get(lane,0))
     for k, (ident, rows) in ordered:
         snapshot = cache.get(k, {})
@@ -449,6 +492,13 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
         acquisition_rows = [by_url.get(c['url'],{}) for c in rows]
         newer_acquisition = any(r.get('source') == 'ebay_browse' and r.get('source_observed_at','') > snapshot.get('observed_at','') for r in acquisition_rows)
         if newer_acquisition: fresh = False
+        if (fresh and refresh_after_hours is not None and hours >= refresh_after_hours and ebay.available()
+                and health["queries"] < budget and not cache.get("browse-blocked")):
+            fresh = False   # proactive refresh; falls back to the cached snapshot if the call is refused
+            health["proactive_refresh"] = health.get("proactive_refresh", 0) + 1
+            proactive = snapshot
+        else:
+            proactive = None
         if fresh: health["cached"] += 1
         blocked = cache.get("browse-blocked")
         if not fresh and blocked:
@@ -459,7 +509,11 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
             # stop ALL subsequent calls until an operator explicitly clears the marker.
             if snapshot.get("kind") == "ask_error" and 0 <= hours < .25: continue
             if not research_budget.reserve(state,when,lane):
-                health['status']='daily_budget_exhausted';continue
+                health['status']='daily_budget_exhausted'
+                if proactive is None:continue
+                snapshot,fresh=proactive,True
+            else:
+                proactive=None
             health['queries'] += 1
             health['queries_by_category'][ident.category]=health['queries_by_category'].get(ident.category,0)+1
             rotation[lane]=rotation.get(lane,0)+1
@@ -475,6 +529,8 @@ def enrich(candidates, raws, state, when=None, budget=CALL_BUDGET, lane="asking"
                 if code in (401, 403, 429):
                     cache["browse-blocked"] = {"kind": "source_paused", "date": when.date().isoformat(), "status": code}
                     health["status"] = "paused_operator_review_required"
+                if proactive is not None:   # keep the still-fresh observation after a failed refresh
+                    cache[k] = snapshot = proactive; fresh = True
         if fresh:
             from . import details
             details.record_enrich_group(lane, ident, [c.get("url") for c in rows])

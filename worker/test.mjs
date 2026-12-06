@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { calc, ebayBusinessFee, parseCsv, findComp, findReviewed, verifyDiscord } from "./src/logic.js";
+import { calc, ebayBusinessFee, parseCsv, findComp, findReviewed, verifyDiscord, tierFor, passesTier, maxLandedBuy, postageQuote } from "./src/logic.js";
 import { readFileSync } from "node:fs";
 import { webcrypto } from "node:crypto";
 // fees match the Python tests
@@ -11,7 +11,14 @@ const comps = parseCsv(readFileSync("../data/comps.csv", "utf8")); assert.ok(com
 assert.equal(findComp("Mario Kart 8 Deluxe Switch", comps).match, "mario kart 8 deluxe");
 assert.ok(findComp("Girls Samba OG Trainers", comps).blocked);
 assert.ok(findComp("Nintendo Switch OLED Refurbished", comps).blocked);
-assert.equal(calc(30, 65, "ebay_business", "trainers").net, 19);
+assert.equal(calc(30, 65, "ebay_business", "trainers").net, 18.77); // Tracked 48 medium £3.75 at a £65 sale (Python parity)
+// Flippers Hub budget tiers and parcel bands (mirror config.py / tiers.py / postage.py)
+assert.equal(tierFor(100).key, "under-100"); assert.equal(tierFor(100.01).key, "under-250"); assert.equal(tierFor(1000.01), null);
+assert.ok(passesTier(10, 50)); assert.ok(!passesTier(12, 80)); assert.ok(passesTier(60, 600)); assert.ok(!passesTier(59.99, 600));
+for (const p of [30, 130, 300, 700, 1200]) { const c = maxLandedBuy(p); if (c) assert.ok(passesTier(Math.round((p - c) * 100) / 100, c), String(p)); }
+assert.equal(postageQuote("gaming", 15).cost, 2.70); assert.equal(postageQuote("gaming", 50).cost, 2.90);
+assert.equal(postageQuote("lego", 400).cost, 22.95); assert.equal(postageQuote("tools", 900).cost, 19.05);
+assert.equal(ebayBusinessFee(100, "tcg"), ebayBusinessFee(100, "lego"));
 assert.equal(calc(20, 40, "fb", "gaming").fee, 1.46);
 // ed25519 signature check with a throwaway key
 const kp = await webcrypto.subtle.generateKey({ name: "Ed25519" }, true, ["sign", "verify"]);
