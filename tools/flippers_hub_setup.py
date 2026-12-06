@@ -168,11 +168,13 @@ def verify():
     text = {c["name"]: c for c in chans if c["type"] == 0}
     ok = True
     for cname, items in LAYOUT:
-        names = [c["name"] for c in sorted((c for c in chans if c["type"] == 0 and (byid.get(c.get("parent_id")) or {}).get("name") == cname), key=lambda c: c["position"])]
-        print(f"{cname}: {', '.join('#' + n for n in names) or '(missing)'}")
+        incat = lambda c: bare((byid.get(c.get("parent_id")) or {}).get("name", "")) == bare(cname)   # emoji may differ on a reused category
+        label = next((c["name"] for c in chans if c["type"] == 4 and bare(c["name"]) == bare(cname)), cname)
+        names = [c["name"] for c in sorted((c for c in chans if c["type"] == 0 and incat(c)), key=lambda c: c["position"])]
+        print(f"{label}: {', '.join('#' + n for n in names) or '(missing)'}")
         for name, mode in items:
             ch = text.get(name)
-            if not ch or (byid.get(ch.get("parent_id")) or {}).get("name") != cname:
+            if not ch or not incat(ch):
                 ok = False; print(f"  FAIL #{name} not in {cname}"); continue
             if mode == "keep": continue
             ev, bot = effective(ch, None, every, botp, me)
