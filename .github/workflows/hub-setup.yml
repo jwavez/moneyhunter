@@ -1,0 +1,21 @@
+name: flippers-hub-discord-setup
+on:
+  workflow_dispatch:
+    inputs:
+      apply: { description: "Apply changes (false = dry run)", type: boolean, default: false }
+      verify: { description: "Verify only (read back layout and permissions)", type: boolean, default: false }
+permissions: { contents: read }
+concurrency: { group: hub-setup, cancel-in-progress: false }
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Flippers Hub layout (never posts messages, never deletes/renames)
+        env: { DISCORD_BOT_TOKEN: "${{ secrets.DISCORD_BOT_TOKEN }}" }
+        run: |
+          if [ "${{ inputs.verify }}" = "true" ]; then python tools/flippers_hub_setup.py --verify
+          elif [ "${{ inputs.apply }}" = "true" ]; then python tools/flippers_hub_setup.py --apply && python tools/flippers_hub_setup.py --verify
+          else python tools/flippers_hub_setup.py; fi

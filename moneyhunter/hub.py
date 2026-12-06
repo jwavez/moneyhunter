@@ -168,8 +168,11 @@ def market_pulse(raws, stats) -> str:
 TREND_MIN = 100                                   # [H] minimum heat to list in #trending
 
 def hooks() -> dict:
-    try: return json.loads(os.getenv("MONEYHUNTER_WEBHOOKS") or "{}")
-    except ValueError: return {}
+    """MONEYHUNTER_WEBHOOKS, plus Flippers Hub channels found in the guild (secret entries win)."""
+    try: h = json.loads(os.getenv("MONEYHUNTER_WEBHOOKS") or "{}")
+    except ValueError: h = {}
+    from . import guild_hooks
+    return guild_hooks.merged(h if isinstance(h, dict) else {})
 
 def send(ch, embeds, components=None, dry=False, content=""):
     """Post to one webhook key. Flippers Hub keys resolve through flippers.resolve() first."""

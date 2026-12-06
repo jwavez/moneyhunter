@@ -70,6 +70,7 @@ jobs:
           MONEYHUNTER_DISABLE_SEND: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
           MONEYHUNTER_DISCORD_WEBHOOK: ${{ secrets.MONEYHUNTER_DISCORD_WEBHOOK }}
           MONEYHUNTER_WEBHOOKS: ${{ secrets.MONEYHUNTER_WEBHOOKS }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           MH_DETAILS_PAGE_BASE: ${{ vars.MH_DETAILS_PAGE_BASE }}

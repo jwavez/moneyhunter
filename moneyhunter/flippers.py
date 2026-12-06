@@ -27,9 +27,8 @@ WOULD_POST = []
 
 # ---------- routing ----------
 def hooks():
-    import json
-    try: return json.loads(os.getenv("MONEYHUNTER_WEBHOOKS") or "{}")
-    except ValueError: return {}
+    from . import hub
+    return hub.hooks()
 
 
 def resolve(key, h=None):
@@ -47,7 +46,9 @@ def route_table(h=None):
     out = {}
     for key, meta in CHANNELS.items():
         used, fb = resolve(key, h)
+        from . import guild_hooks
         out[key] = {"discord_category": meta["category"], "channel": "#" + meta["name"], "configured": bool(h.get(key)),
+                    "source": guild_hooks.SOURCES.get(key, "secret" if h.get(key) else "missing"),
                     "posts_to": ("#" + used) if used else None, "fallback": fb}
     return out
 
@@ -325,6 +326,8 @@ def route(rows, stats, seen, send, ok, dry=False, max_cards=None, state=None, no
         if ok(sent) or dry: new.add(f"hubday:{_uk_now(now).date().isoformat()}")
     counts["expiry"] = dict(hotukdeals.EXPIRY)
     counts["routes"] = route_table()
+    from . import guild_hooks
+    counts["webhook_lookup"] = dict(guild_hooks.STATUS)
     counts["would_post"] = list(WOULD_POST)
     counts["planned"] = planned
     stats["flippers_hub"] = counts
