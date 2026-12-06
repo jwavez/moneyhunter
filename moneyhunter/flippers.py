@@ -87,12 +87,17 @@ def _age_text(m, now):
     except (KeyError, TypeError, ValueError): return "age unknown"
 
 
+def _cross_border(row):
+    from .scanners.hotukdeals import cross_border
+    return row.get("cross_border") or cross_border(row.get("title", ""), row.get("merchant", ""))
+
+
 def _delivery_text(row, m):
     d = m.get("inbound_delivery")
     basis = row.get("inbound_delivery_basis") or m.get("inbound_delivery_basis") or "stated in the deal"
     txt = ("Free" if d == 0 else f"£{d:.2f}") + " · " + basis.split(";")[0][:70]
     if row.get("click_collect") and not C.CLICK_AND_COLLECT_REALISTIC: txt += " · C&C not assumed"
-    if row.get("cross_border"): txt = f"🌍 Ships from {row['cross_border']} · " + txt
+    if _cross_border(row): txt = f"🌍 Ships from {_cross_border(row)} · " + txt
     return txt[:200]
 
 
@@ -149,7 +154,8 @@ def card(row, kind_, now=None, drop=None):
     fields.append({"name": "🔎 Full maths & comps (tap to reveal)", "value": ("||" + detail[:990] + "||"), "inline": False})
     e = {"author": {"name": f"{badge} · {CATEGORY_BADGE.get(cat, cat)} · {head}"},
          "title": row["title"][:250], "url": row["url"], "color": colour, "description": "\n".join(lines)[:4000], "fields": fields,
-         "footer": {"text": "Flippers Hub · eBay UK new asking prices, not sold · verify stock, exact item and checkout before buying"},
+         "footer": {"text": "Flippers Hub · eBay UK new asking prices, not sold · verify stock, exact item and checkout before buying"
+                    + (" · 🌍 cross-border: check import charges and returns" if _cross_border(row) else "")},
          "timestamp": now.isoformat(timespec="seconds")}
     from .images import safe, metadata
     # Large verified product photo (same field the LEGO photo gate in discord.build_payload checks).
