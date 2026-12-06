@@ -237,6 +237,8 @@ class Card(unittest.TestCase):
         for s in ('BUY £', 'SELL £', 'PROFIT', 'ROI', '💡'): self.assertIn(s, emb['description'])
         self.assertTrue(any(f['value'].startswith('||') for f in emb['fields']))
         self.assertIn('France', json.dumps(emb, ensure_ascii=False))
+        e2 = flippers.card(row(5, 50, merchant='Amazon Germany'), 'deal', NOW)   # flag derived even when not pre-set
+        self.assertIn('Germany', e2['fields'][3]['value']); self.assertIn('import charges', e2['footer']['text'])
         self.assertNotIn('_mh_', json.dumps(p))
 
     def test_details_button_only_when_page_base_set(self):
