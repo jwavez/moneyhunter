@@ -5,7 +5,7 @@ import datetime as dt
 import re
 from . import research_budget, variants
 from .scanners import ebay
-LIMIT=10
+LIMIT=25  # MON-5: was 10; 38 supported-price candidates sat in detail_check_pending with ~80% of the daily cap unused
 TTL_MINUTES=90  # must exceed the ~34-minute scan cadence, or verifications expire before reuse
 
 # Read-only slot allocation log for diagnostics. Never drives decisions.

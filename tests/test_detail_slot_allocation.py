@@ -222,7 +222,7 @@ class DiagnosticLabels(unittest.TestCase):
 class LimitUnchanged(unittest.TestCase):
     def test_detail_limit_raised_and_ttl_outlives_scan_cadence(self):
         # Hub upgrade: 10 slots per scan; a 90-minute TTL outlives the ~34-minute cadence.
-        self.assertEqual(details.LIMIT, 10)
+        self.assertEqual(details.LIMIT, 25)
         self.assertGreaterEqual(details.TTL_MINUTES, 90)
 
 

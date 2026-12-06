@@ -145,11 +145,13 @@ def run_scan():
     DELIVERY_RESOLUTION.update(checked=0, resolved=0)
     ebay_health = ebay_status()
     print(f"[ebay] {ebay_health}")
-    br = bankroll(); tier = C.tier_for(br); cap = min(br * tier.max_pct / 100, E.community_cap())
+    br = bankroll(); tier = C.tier_for(br)
+    # Flippers Hub: one maximum purchase (config.MAX_PURCHASE) for research lanes, counts and watch-only.
+    # The legacy £60 community cap no longer splits research slots or labels anything "over cap".
+    cap = C.MAX_PURCHASE
     errors = []
     warnings = []
     if "FAILED" in ebay_health: errors.append("eBay authentication failed; competition context unavailable")
-    if os.getenv("MH_TIER_WARNING"): warnings.append("Using starter policy: £60 cap, £8 net + 40% ROI Strong threshold")
     operational = RT.load(OPERATIONAL)
     rate_limit_health = probe_rate_limits(operational)
     from . import watchlist
@@ -539,7 +541,7 @@ def _public_deal(d, r):
             **{k:getattr(d,k,None) for k in ("image_status","image_verified_url","image_verified_until","image_basis","image_source_url","image_candidates")},
             "why": (["Deal expired"] if getattr(d, "expired", False) else []) + E.gates_failed(r)[:3], "thumb": getattr(d, "thumb", ""), "comp": (d.comp_note or "")[:200],
             "ebay_sold": E.ebay_sold_url(E.short_query(d.title)), "vinted": E.vinted_url(E.short_query(d.title)),
-            "delivery": d.delivery, "days_to_sell": d.days_to_sell, "under_cap": r.cost <= E.community_cap() and d.delivery_known,
+            "delivery": d.delivery, "days_to_sell": d.days_to_sell, "under_cap": r.cost <= C.MAX_PURCHASE and d.delivery_known,
             "identity_evidence":getattr(d,"identity_evidence",[]),"evidence_record_id":getattr(d,"evidence_record_id",None),"evidence_revision":getattr(d,"evidence_revision",None),"evidence_type": d.evidence_type, "sold_sources": getattr(d, "comp_urls", [])[:10],
             "floor_age_days": d.floor_age_days, "velocity_age_days": d.velocity_age_days,
             "offer_observed_at": getattr(d, "offer_observed_at", None), "delivery_known": d.delivery_known, "availability": d.availability,
@@ -566,7 +568,7 @@ def export_public(path, stats, graded):
                "automatic_sold_feed": False, "products": len(catalog),
                "sold_observations": stats["pricing_observations"],
                "blocker": None if catalog else "No fresh directly verified exact-product sold observations imported; active asks are not sold data"},
-           "generated_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "price_cap": E.community_cap(),
+           "generated_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "price_cap": C.MAX_PURCHASE, "budget_tiers": __import__("moneyhunter.tiers",fromlist=["summary"]).summary(),
            "schema_version": 3, "review_queue": review_export, "stats": stats, "deals": [_public_deal(d, r) for d, r in graded[:40]]}
     if os.getenv("MONEYHUNTER_DISABLE_SEND")=="1":
         from . import publication

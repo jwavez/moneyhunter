@@ -273,6 +273,23 @@ TECH_MODELS = [
     ('huawei', ['huawei'], r'\bfreebuds se 4\b', 'freebuds se 4'),
     # Retailer titles often omit the JLab brand ("JBuds Mini ANC ..."); JBuds is JLab's own line.
     ('jlab', ['jlab', 'jbuds'], r'\bjbuds mini anc\b', 'jbuds mini anc'),
+    # MON-5: exact single-model lines seen in live HUKD feeds (generation pinned where it changes the price).
+    ('bose', ['bose'], r'\bquietcomfort ultra earbuds\b.*\b(?:2nd gen|gen 2)\b', 'quietcomfort ultra earbuds 2nd gen'),
+    ('bose', ['bose'], r'\bquietcomfort ultra headphones\b.*\b(?:2nd gen|gen 2)\b', 'quietcomfort ultra headphones 2nd gen'),
+    ('bose', ['bose'], r'\bsoundlink flex\b.*\b(?:2nd gen|gen 2)\b', 'soundlink flex 2nd gen'),
+    ('bose', ['bose'], r'\bultra open (?:bluetooth )?earbuds\b', 'ultra open earbuds'),
+    ('bose', ['bose'], r'\bsoundlink max\b', 'soundlink max'),
+    ('bose', ['bose'], r'\bsoundlink plus\b', 'soundlink plus'),
+    ('jbl', ['jbl'], r'\btour pro 3\b', 'tour pro 3'),
+    ('samsung', ['samsung'], r'\bgalaxy buds ?fe\b(?! ?2)', 'galaxy buds fe'),
+    ('bowers wilkins', ['bowers wilkins'], r'\bpi6\b', 'pi6'),
+    ('bowers wilkins', ['bowers wilkins'], r'\bpx8 s2\b', 'px8 s2'),
+    ('bowers wilkins', ['bowers wilkins'], r'\bpx8\b(?! s2)(?!.*\b007\b)', 'px8'),
+    ('dyson', ['dyson'], r'\bontrac\b', 'ontrac'),
+    ('fitbit', ['fitbit'], r'\bcharge 6\b', 'charge 6'),
+    ('garmin', ['garmin'], r'\bvivoactive 5\b', 'vivoactive 5'),
+    ('garmin', ['garmin'], r'\bvenu 3\b', 'venu 3'),
+    ('sony', ['sony'], r'\bult field 1\b', 'ult field 1'),
 ]
 TECH_BAD = ('used', 'refurbished', 'refurb', 'renewed', 'open box', 'as new', 'opened', 'never used', 'ex display', 'damaged',
             'case only', 'charging case', 'replacement', 'compatible', 'grade', 'spares', 'parts', 'for parts', 'ear pads', 'earpads',
@@ -335,7 +352,7 @@ TOOL_CODE = {
     'makita': r'\b(?:[a-z]{2,4}\d{3,4}[a-z]{0,2}|bl\d{4}[a-z]?)\b',
     'milwaukee': r'\bm\d{2}[a-z]{2,4}-?\d{0,4}[a-z]{0,2}\b',
     'bosch': r'\b(?:g[a-z]{2}\s?\d{1,2}-?\d{0,3}[a-z]{0,2})\b',
-    'ryobi': r'\b(?:r[a-z]{2,3}\d{2,4}[a-z]{0,2})\b',
+    'ryobi': r'\b(?:r[a-z]{2,3}\d{2,4}[a-z]{0,2}|r18[a-z]{1,4}\d{0,2})\b',   # R18JS-0, R18PD3
     'hikoki': r'\b(?:[a-z]{2}\d{2,3}[a-z]{0,3})\b',
 }
 BATTERY_CODE = re.compile(r'^(?:dcb\d{3}[a-z]?|bl\d{4}[a-z]?)$')
