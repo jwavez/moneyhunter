@@ -170,7 +170,7 @@ def estimate(raw, snapshot, when=None):
         "estimated_opportunity":opportunity,"worth_reviewing":worth_reviewing,"above_budget":watch_only,"policy":p,
         "budget_tier":tier.key if tier else None,"tier_label":tier.label if tier else None,"tier_rule":TI.rule_text(tier) if tier else None,
         "tier_passed":money_ok,"tier_shortfall":TI.shortfall(breakdown.net, cost) if known else None,
-        "near_miss":bool(known and supported and dem["level"] != "low" and TI.near_miss(breakdown.net, cost)),
+        "near_miss":bool(known and supported and dem["level"] != "low" and confidence == "moderate" and TI.near_miss(breakdown.net, cost)),
         "demand":dem,"postage_band":post_quote["band"],"postage_service":post_quote["service"],"postage_basis":post_quote["why"],
         "postage_source":post_quote["source"],"cross_border":raw.get("cross_border"),
         "review_stress_sale":stress_sale,"review_stress_net":stress.net if stress else None,"review_stress_roi":round(stress.net/cost*100,1) if stress else None,

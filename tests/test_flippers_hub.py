@@ -247,3 +247,19 @@ class Card(unittest.TestCase):
 
 
 if __name__ == '__main__': unittest.main()
+
+
+class CaptureDelivery(unittest.TestCase):
+    def test_captured_very_cc_row_gets_home_delivery(self):
+        from moneyhunter.scanners import capture
+        now = dt.datetime.now(dt.timezone.utc)
+        item = {"kind": "feed_offer_only", "title": "LEGO City Classic Beach Tram 60506 - W/Code - Free C&C", "url": "https://www.hotukdeals.com/deals/lego-beach-tram-5056050",
+                "price": 43.2, "category": "lego", "merchant": "Very", "published_at": now.isoformat(), "last_seen": now.isoformat(), "first_seen": now.isoformat()}
+        payload = json.dumps({"schema_version": 1, "kind": "feed_capture_only", "items": [item]}).encode()
+        class R(io.BytesIO):
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+        with patch.dict(os.environ, {"MONEYHUNTER_CAPTURE_URL": capture.URL}), patch.object(capture, "urlopen", return_value=R(payload)):
+            rows = capture.scan(log=lambda m: None, when=now)
+        self.assertEqual(rows[0]["inbound_delivery"], 3.99); self.assertIn("C&C not assumed", rows[0]["inbound_delivery_basis"])
+        self.assertEqual(rows[0]["click_collect"]["cost"], 0.0)
