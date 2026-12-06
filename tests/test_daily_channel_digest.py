@@ -104,9 +104,10 @@ class DailyDigest(unittest.TestCase):
             with patch("moneyhunter.flippers.daily_due", return_value=True):
                 keys = hub.route([], [], stats, [], set(), dry=True, state=state)
             sends = [c.args[0] for c in hub.send.call_args_list]
+            authors = [(c.args[1][0].get("author") or {}).get("name", "") for c in hub.send.call_args_list]
         # Flippers Hub: one daily briefing + one summary per budget channel, keyed once per UK day.
         self.assertTrue(any(str(k).startswith("hubday:") for k in keys))
-        self.assertEqual(sends.count("daily-briefing"), 1)
+        self.assertEqual(sum("DAILY BRIEFING" in a for a in authors), 1)   # may resolve to a fallback key
         for t in ("under-100", "under-250", "under-500", "under-1000"):
             self.assertLessEqual(sends.count(t), 1)
         self.assertNotIn("research-watch", sends)

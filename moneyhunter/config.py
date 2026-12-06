@@ -208,3 +208,7 @@ HUB_TIER_BADGE = {"under-100": "🟢", "under-250": "🔵", "under-500": "🟣",
 HUB_NEAR_MISS_COLOUR = 0xF97316
 HUB_DROP_COLOUR = 0x14B8A6
 HUB_BRAND_COLOUR = 0xEAB308
+
+# Discord server for the Flippers Hub runtime webhook resolver (guild_hooks) and tools/flippers_hub_setup.py
+HUB_GUILD_ID = "1566899035883970691"
+HUB_CHANNEL_NAMES = {}   # webhook key -> Discord channel name when they differ (none for bot channels)
