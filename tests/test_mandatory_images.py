@@ -35,7 +35,7 @@ class MandatoryPhotos(unittest.TestCase):
   with tempfile.TemporaryDirectory() as td,patch.object(hub,'PRICES',td+'/prices.json'),patch.object(hub,'send',return_value=204) as send,patch.object(hub,'acquisition_status',return_value='live'),patch.object(hub,'read_prices',return_value={}),patch.object(hub,'price_drops',return_value=([],{})),contextlib.redirect_stdout(io.StringIO()):
    keys=hub.route([bad],[],stats,[],set(),dry=False)
    self.assertEqual(keys,set());self.assertFalse(any(c.args[1][0].get('_mh_hub_kind') for c in send.call_args_list))
-   good=priced({**ready(),"online_eligible":True});keys=hub.route([good],[],stats,[],set(),dry=False)
+   good=priced({**ready(),"online_eligible":True,"merchant":"Smyths Toys"});keys=hub.route([good],[],stats,[],set(),dry=False)
    self.assertTrue(any(k.startswith(('deal:v2:','nm:v1:')) for k in keys),keys)
  def test_final_webhook_serializer_fails_closed_even_if_router_bypassed(self):
   r=ready();e=hub.watch_card(r,{})
@@ -51,7 +51,7 @@ class MandatoryPhotos(unittest.TestCase):
   with patch.object(images,'probe',return_value=(False,'http_403')) as probe:
    state={};images.prepare([{**RAW}],state,NOW);images.prepare([{**RAW}],state,NOW+dt.timedelta(days=1));self.assertEqual(probe.call_count,1)
  def test_all_python_product_routes_have_final_serialized_images(self):
-  r=priced({**ready(),"online_eligible":True});payloads=[]
+  r=priced({**ready(),"online_eligible":True,"merchant":"Smyths Toys"});payloads=[]
   def capture(ch,cards,*a,**kw):
    p=discord.build_payload(cards);self.assertIsNotNone(p,ch)
    payloads.append((ch,p));return 204

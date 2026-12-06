@@ -72,7 +72,9 @@ def kind(row):
     """'deal' | 'near' | None (never a loss / SKIP / unsupported row)."""
     m = row.get("ask_estimate") or {}
     if not m or not publication.allowed(row) or not images.publishable(row): return None
-    if row.get("source") == "ebay_browse" and not C.EBAY_ACQUISITION_ENABLED: return None   # never source from eBay sellers
+    # Never source from eBay sellers: eBay is the sell-side price reference only (this includes
+    # HUKD deals whose merchant is eBay, e.g. a retailer's eBay outlet).
+    if not C.EBAY_ACQUISITION_ENABLED and (row.get("source") == "ebay_browse" or str(row.get("merchant") or "").strip().casefold().startswith("ebay")): return None
     if m.get("transport_validated") is False or not m.get("delivery_known") or not _num(m.get("net")) or m["net"] <= 0: return None
     if (m.get("demand") or {}).get("level") == "low": return None
     if routing.opportunity(row) and m.get("tier_passed"): return "deal"
@@ -212,9 +214,10 @@ def hub_summary(log, stats, now, tables=None):
     best_txt = (f"🏆 **Best flip:** [{best['title'][:70]}]({best['url']}) — +£{best['net']:.2f} ({best['roi']:.0f}% ROI), buy £{best['cost']:.2f}" if best
                 else "🏆 **Best flip:** none qualified in the last 24h — the scanner never forces a bad buy.")
     sup = [s.get("supported") for s in scans if isinstance(s.get("supported"), int)]
-    health = (f"🩺 {len(scans)} scans in 24h · supported prices now {sup[-1] if sup else stats.get('publication_stages', {}).get('supported_market_estimates', '?')}"
+    pl = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
+    health = (f"🩺 {pl(len(scans), 'scan')} in 24h · supported prices now {sup[-1] if sup else stats.get('publication_stages', {}).get('supported_market_estimates', '?')}"
               f" (24h low {min(sup) if sup else '?'}) · {stats.get('scanned', '?')} offers last scan · errors {sum(s.get('errors', 0) for s in scans)}")
-    desc = "\n".join([f"**{len(deals)} qualified flips** and **{len(near)} near-misses** in the last 24 hours.", "", tier_lines, "", best_txt,
+    desc = "\n".join([f"**{pl(len(deals), 'qualified flip')}** and **{len(near)} near-miss{'' if len(near) == 1 else 'es'}** in the last 24 hours.", "", tier_lines, "", best_txt,
                       f"🎯 Near-misses: {len(near)} in #near-misses (positive profit, below the tier rule)", health, "",
                       "New here? Read **#how-it-works** — every card shows BUY → SELL → PROFIT after fees, postage and delivery."])
     return {"author": {"name": "FLIPPERS HUB · DAILY BRIEFING"}, "title": f"☀️ {_uk_now(now):%A %d %B}", "color": C.HUB_BRAND_COLOUR,
