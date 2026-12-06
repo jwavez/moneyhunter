@@ -43,9 +43,13 @@ def scan(log=print, when=None):
                         or not -86400 <= (when-pub).total_seconds() <= 7*86400 or not 0 <= (when-seen).total_seconds() <= 7*86400
                         or not hotukdeals.online_status(x["title"])):
                     raise ValueError("invalid or stale captured offer")
+                merchant = str(x.get("merchant", ""))[:80]
+                # Same delivery rules as the live feed (stated delivery, Very home delivery when only C&C).
+                dl, cc, foreign = hotukdeals.resolve_delivery(x["title"], "", price, merchant)
                 out.append({"title": x["title"], "url": x["url"], "price": price, "category": x["category"],
-                    "merchant": str(x.get("merchant", ""))[:80], "delivery": "Captured RSS; delivery/current stock unverified",
-                    "inbound_delivery": None, "online_eligible": True, "desc": "", "heat": None,
+                    "merchant": merchant, "delivery": "Captured RSS; delivery/current stock unverified",
+                    "inbound_delivery": dl[0], "inbound_delivery_basis": dl[1], "click_collect": {"cost": cc[0], "basis": cc[1]} if cc else None,
+                    "cross_border": foreign, "online_eligible": True, "desc": "", "heat": None,
                     "thumb":safe(x.get("thumb","")),"pub": pub.isoformat(), "capture_first_seen": x.get("first_seen"), "capture_last_seen": seen.isoformat()})
             except (KeyError, ValueError, TypeError, OverflowError): LAST_DIAGNOSTICS["invalid"] += 1
         return out

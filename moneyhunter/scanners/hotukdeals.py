@@ -96,6 +96,19 @@ def click_collect_info(text):
     if m:return float(m[1]),"click & collect charge stated, collection required"
     return None
 
+def resolve_delivery(title, desc, price, merchant):
+    """((delivery £ or None, basis), click & collect or None, cross-border label or None).
+
+    Stated home delivery wins; when only click & collect is stated, a known retailer standard
+    home-delivery charge is used (C&C is never assumed for a reseller)."""
+    dl = delivery_info(title, desc, price)
+    cc = click_collect_info(title) or click_collect_info(desc)
+    foreign = cross_border(title, merchant)
+    if dl[0] is None and cc and not foreign:
+        home = retailer_home_delivery(merchant)
+        if home is not None: dl = (home, f"{merchant} standard home delivery £{home:.2f} (C&C not assumed); confirm at checkout")
+    return dl, cc, foreign
+
 def retailer_home_delivery(merchant):
     """Known standard home-delivery charge for a retailer (config.RETAILER_HOME_DELIVERY), else None."""
     key=(merchant or "").strip().casefold()
@@ -180,12 +193,7 @@ def scan(log=print) -> list:
                 except (TypeError, ValueError, OverflowError):
                     LAST_DIAGNOSTICS["age_unknown"] += 1
                 keys.add(k)
-                _dl = delivery_info(title, desc, price)
-                cc = click_collect_info(title) or click_collect_info(desc)
-                foreign = cross_border(title, merchant)
-                if _dl[0] is None and cc and not foreign:
-                    home = retailer_home_delivery(merchant)
-                    if home is not None: _dl = (home, f"{merchant} standard home delivery £{home:.2f} (C&C not assumed); confirm at checkout")
+                _dl, cc, foreign = resolve_delivery(title, desc, price, merchant)
                 by_link[link] = {}; out.append(by_link[link])
                 by_link[link].update({"title": title, "url": link, "price": price, "merchant": merchant,
                             "category": cat, "acquisition_urls": sorted(set(acquisition_urls)), "heat": heat, "thumb": thumb, "feed": p,
