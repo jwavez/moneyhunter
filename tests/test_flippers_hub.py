@@ -189,6 +189,10 @@ class Router(unittest.TestCase):
         self.assertEqual(kinds, [('near-misses', 'near')]); self.assertTrue(any(k.startswith('nm:v1:') for k in keys))
         self.assertIn('NEAR MISS', calls[0][1][0]['author']['name'])
 
+    def test_ebay_merchant_deals_are_never_posted(self):
+        r = row(5, 50, merchant='eBay', ebay_item_id='v1|1|0')
+        self.assertIsNone(flippers.kind(r))
+
     def test_dedupe_expiry_and_unknown_retry(self):
         r = row(5, 50)
         _, keys, _ = route([r]); self.assertTrue(keys)

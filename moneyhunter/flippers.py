@@ -72,7 +72,9 @@ def kind(row):
     """'deal' | 'near' | None (never a loss / SKIP / unsupported row)."""
     m = row.get("ask_estimate") or {}
     if not m or not publication.allowed(row) or not images.publishable(row): return None
-    if row.get("source") == "ebay_browse" and not C.EBAY_ACQUISITION_ENABLED: return None   # never source from eBay sellers
+    # Never source from eBay sellers: eBay is the sell-side price reference only (this includes
+    # HUKD deals whose merchant is eBay, e.g. a retailer's eBay outlet).
+    if not C.EBAY_ACQUISITION_ENABLED and (row.get("source") == "ebay_browse" or str(row.get("merchant") or "").strip().casefold().startswith("ebay")): return None
     if m.get("transport_validated") is False or not m.get("delivery_known") or not _num(m.get("net")) or m["net"] <= 0: return None
     if (m.get("demand") or {}).get("level") == "low": return None
     if routing.opportunity(row) and m.get("tier_passed"): return "deal"
