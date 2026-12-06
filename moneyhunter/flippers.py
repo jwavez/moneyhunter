@@ -83,6 +83,64 @@ def kind(row):
     return None
 
 
+GATE_LABELS = {
+    "qualifies": "qualifies", "near_miss": "near-miss", "below_tier_rule": "profit below its tier rule",
+    "loss": "loss after fees/postage", "delivery_unknown": "inbound delivery unknown", "low_demand": "low eBay demand",
+    "spread_or_undercut": "wide comp spread or a 3% undercut wipes the profit", "image_gate": "LEGO image not verified",
+    "ebay_merchant": "eBay seller (never sourced)", "no_costed_profit": "costs not verified (fragrance/transport)",
+}
+
+
+def gate(row, now=None):
+    """The first gate that stops this modelled row (same order as kind()); None without a model."""
+    m = row.get("ask_estimate") or {}
+    if not m: return None
+    pr = publication.proof(row, now)
+    if not pr.get("ok"): return "evidence:" + pr.get("reason", "unknown")
+    if not images.publishable(row, now): return "image_gate"
+    if not C.EBAY_ACQUISITION_ENABLED and (row.get("source") == "ebay_browse" or str(row.get("merchant") or "").strip().casefold().startswith("ebay")): return "ebay_merchant"
+    if m.get("transport_validated") is False: return "no_costed_profit"
+    if not m.get("delivery_known"): return "delivery_unknown"
+    if not _num(m.get("net")) or m["net"] <= 0: return "loss"
+    if (m.get("demand") or {}).get("level") == "low": return "low_demand"
+    if m.get("tier_passed"): return "qualifies" if routing.opportunity(row) else "spread_or_undercut"
+    if m.get("near_miss"): return "near_miss"
+    return "below_tier_rule"
+
+
+def gate_audit(rows, now=None, top=8):
+    """Aggregate + best-profit rows with the gate that stopped each (no URLs needed to read it)."""
+    out, counts = [], {}
+    for r in rows:
+        g = gate(r, now)
+        if g is None: continue
+        counts[g] = counts.get(g, 0) + 1
+        m = r["ask_estimate"]
+        net = m.get("net") if _num(m.get("net")) else m.get("net_before_unknown_delivery")
+        if not _num(net): continue
+        t = T.tier_for(m.get("landed_cost") if _num(m.get("landed_cost")) else m.get("item_price"))
+        out.append({"title": str(r.get("title", ""))[:90], "category": r.get("category"), "merchant": r.get("merchant"),
+                    "cost": m.get("landed_cost") if _num(m.get("landed_cost")) else m.get("item_price"), "cost_is_item_only": not m.get("delivery_known"),
+                    "sale": m.get("suggested_listing"), "net": round(net, 2), "roi_pct": m.get("roi"), "tier": t.key if t else None,
+                    "tier_rule": T.rule_text(t) if t else None, "tier_passed": bool(m.get("tier_passed")), "sellers": m.get("seller_count"),
+                    "demand": (m.get("demand") or {}).get("level"), "gate": g, "url": r.get("url")})
+    out.sort(key=lambda x: -x["net"])
+    return {"modelled": sum(counts.values()), "by_gate": dict(sorted(counts.items(), key=lambda kv: -kv[1])),
+            "tier_passed_any_gate": sum(1 for x in out if x["tier_passed"]), "best": out[:top]}
+
+
+def gate_text(audit):
+    """One plain-English line: what stopped the best-priced items."""
+    if not audit or not audit.get("modelled"): return "No priced research models this scan."
+    def lab(g): return GATE_LABELS.get(g, g.replace("evidence:", "evidence: ").replace("_", " "))
+    best = []
+    for x in audit["best"][:3]:
+        cost = f"£{x['cost']:.2f}" + (" item only" if x["cost_is_item_only"] else "")
+        best.append(f"{x['title'][:48]} {cost}, profit £{x['net']:.2f} ({x['tier_rule'] or 'above £1,000 max'}) → {lab(x['gate'])}")
+    top = ", ".join(f"{v} {lab(k)}" for k, v in list(audit["by_gate"].items())[:5])
+    return (f"{audit['modelled']} priced · {audit['tier_passed_any_gate']} meet a tier's profit+ROI before evidence gates. Stopped by: {top}. Best: " + " · ".join(best))[:1000]
+
+
 def _age_text(m, now):
     try:
         mins = int((now - dt.datetime.fromisoformat(m["observed_at"])).total_seconds() // 60)
@@ -330,6 +388,7 @@ def route(rows, stats, seen, send, ok, dry=False, max_cards=None, state=None, no
     counts["webhook_lookup"] = dict(guild_hooks.STATUS)
     counts["would_post"] = list(WOULD_POST)
     counts["planned"] = planned
+    counts["gate_audit"] = gate_audit(rows, now)
     stats["flippers_hub"] = counts
     stats["expiry_check"] = dict(hotukdeals.EXPIRY)
     return new

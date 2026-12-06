@@ -302,6 +302,8 @@ def route(raws, graded, stats, near, seen, dry=False, max_cards=5, state=None):
         e = E.scan_summary(stats, near)
         hubc = stats.get("flippers_hub", {})
         e["fields"].insert(0, {"name": "🏁 Flippers Hub this scan", "value": (f"Qualified {hubc.get('qualified', 0)} (" + ", ".join(f"{k} {v}" for k, v in hubc.get('per_tier', {}).items()) + f") · near-misses {hubc.get('near_miss', 0)} · loss/SKIP held internally {hubc.get('loss_or_skip_held', 0)} · low-demand research {hubc.get('low_demand_research', 0)} · expiry checks {stats.get('expiry_check', {})}")[:1024], "inline": False})
+        from . import flippers
+        e["fields"].insert(1, {"name": "🚦 Why priced items did not qualify", "value": flippers.gate_text(hubc.get("gate_audit"))[:1024], "inline": False})
         e["fields"].insert(0, {"name":"Evidence-state counts — NOT messages delivered", "value":routing.counts_text(stats.get('publication_stages') or routing.stages(original_raws,graded))[:1024],"inline":False})
         e["fields"].append({"name": "📉 price-drops", "value": f"{n_drops} new this scan" + ("" if n_drops or os.path.exists(PRICES) else " · fills after a few days of price history"), "inline": True})
         e["fields"].insert(0, {"name": "📈 Market pulse (deals this scan)", "value": market_pulse(original_raws, stats)[:1000], "inline": False})

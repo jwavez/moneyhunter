@@ -95,4 +95,4 @@ class BudgetAndRouting(unittest.TestCase):
         stats={'scanned':304,'priced':3,'unpriced':301,'without_any_pricing':280,'publication_stages':{'supported_market_estimates':24},'affordable':0,'A':0,'B':0,'R':3}
         text=str(embeds.scan_summary(stats,[]))
         self.assertIn('280 offers have no supported market estimate',text);self.assertIn('280 have no pricing lane at all',text);self.assertNotIn('301 offers have no supported',text)
-        self.assertIn('Legacy/reference-priced under',text)
+        self.assertIn('Legacy/reference-priced within the £1,000 max',text);self.assertNotIn('£60',text)

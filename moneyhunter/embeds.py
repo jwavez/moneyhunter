@@ -162,8 +162,12 @@ def sources_text(sources):
     return " · ".join(lines)[:1000] or "Not reported"
 
 def nearest_above(stats):
+    """Closest priced items against their Flippers Hub budget tier (the old £60-cap wording is retired)."""
+    from . import flippers
+    audit = (stats.get('flippers_hub') or {}).get('gate_audit')
+    if audit: return flippers.gate_text(audit)
     x=stats.get('nearest_above_cap')
-    return f"None under cap. Nearest fully priced above cap: {x['title'][:140]} at £{x['landed']:.2f}, £{x['gap']:.2f} over cap. Research only." if x else "None under cap; no fully priced above-cap candidate qualified this scan."
+    return f"Nearest fully priced item above the £{C.MAX_PURCHASE:,.0f} maximum: {x['title'][:140]} at £{x['landed']:.2f}. Watch only." if x else "No priced candidate met its budget tier this scan."
 
 def why_zero(stats):
     s=stats.get('publication_stages',{})
@@ -183,15 +187,15 @@ def scan_summary(stats: dict, near: list, preview: bool = False) -> dict:
             {"name": "New / rescanned", "value": f"{stats.get('new', '?')} / {stats.get('rescanned', '?')}", "inline": True},
             {"name": "Sold-valued / reference-only", "value": f"{stats.get('sold_valued', 0)} / {stats.get('reference_only', 0)}", "inline": True},
             {"name": "Legacy/reference-priced offers (separate ask lane)", "value": str(stats["priced"]), "inline": True},
-            {"name": f"Legacy/reference-priced under {gbp(community_cap())} cap (index {active_tier()}, {C.tier_for(TIER_BANKROLL[active_tier()]).name})", "value": str(stats["affordable"]), "inline": True},
-            {"name": "All offers: online physical / known inbound / landed under cap", "value": f"{stats.get('online_eligible', '?')} / {stats.get('delivery_known', '?')} / {stats.get('under_cap_known_delivery', '?')}", "inline": False},
+            {"name": f"Legacy/reference-priced within the £{C.MAX_PURCHASE:,.0f} max", "value": str(stats["affordable"]), "inline": True},
+            {"name": f"All offers: online physical / known inbound / landed ≤ £{C.MAX_PURCHASE:,.0f}", "value": f"{stats.get('online_eligible', '?')} / {stats.get('delivery_known', '?')} / {stats.get('under_cap_known_delivery', '?')}", "inline": False},
             {"name": "Source health", "value": sources_text(stats.get("sources", {})), "inline": False},
             {"name": "🟢 A", "value": str(stats["A"]), "inline": True},
             {"name": "🟡 B", "value": str(stats["B"]), "inline": True},
             {"name": "🔴 Rejected", "value": f"{stats['R']}: {stats.get('rejected_reference',stats['R'])} legacy/reference rows, {stats.get('rejected_sold',0)} reviewed-sold; not failed scans", "inline": True},
-            {"name": "Closest near-misses", "value": "\n".join(lines) if lines else nearest_above(stats), "inline": False},
-            {"name": "Safety filters", "value": f"{stats.get('uncertain', 0)} uncertain matches · {stats.get('stale', 0)} stale references · expiry checked {stats.get('expiry_checked', 0)}, expired {stats.get('expired', 0)}, unknown/not checked {stats.get('expiry_unknown', 0)}", "inline": False},
-            {"name": "Help price more deals", "value": f"{stats['scanned']-stats.get('publication_stages',{}).get('supported_market_estimates',0)} offers have no supported market estimate; {stats.get('without_any_pricing',stats['unpriced'])} have no pricing lane at all. {stats.get('review_candidates',0)} research candidates in review_queue. Submit exact competitor asking links for estimate research or actual sold links for evidence review; neither automatically becomes BUY. Above-budget remains WATCH ONLY.", "inline": False},
+            {"name": "Closest to qualifying (budget tiers)", "value": nearest_above(stats), "inline": False},
+            {"name": "Safety filters", "value": f"{stats.get('uncertain', 0)} uncertain matches · {stats.get('stale', 0)} stale references · deal-page expiry checks {(stats.get('expiry_check') or {}).get('checked', 0)} (live {(stats.get('expiry_check') or {}).get('live', 0)}, expired {(stats.get('expiry_check') or {}).get('expired', 0)}, unknown {(stats.get('expiry_check') or {}).get('unknown', 0)})", "inline": False},
+            {"name": "Help price more deals", "value": f"{stats['scanned']-stats.get('publication_stages',{}).get('supported_market_estimates',0)} offers have no supported market estimate; {stats.get('without_any_pricing',stats['unpriced'])} have no pricing lane at all. {stats.get('review_candidates',0)} research candidates in review_queue. Submit exact competitor asking links for estimate research or actual sold links for evidence review; neither automatically becomes BUY. Items above the £{C.MAX_PURCHASE:,.0f} maximum stay watch only.", "inline": False},
         ],
         "footer": {"text": f"Last prior successful scan: {stats.get('previous_success') or 'no history yet'} · gap {stats.get('gap_minutes', '?')} min"},
         "timestamp": dt.datetime.now(dt.timezone.utc).isoformat(),
